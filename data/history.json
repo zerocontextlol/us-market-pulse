@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T12:51:48Z",
+    "updatedAtHkt": "2026-12-23 20:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.20",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.20。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.56,
+    "qqqChangePct": 0.19,
+    "topSetup": "ASTS",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-23T11:40:31Z",
     "updatedAtHkt": "2026-12-23 19:40 HKT",
     "mode": "hourly",
