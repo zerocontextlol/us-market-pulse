@@ -7,7 +7,7 @@
     "IWM": 267.59,
     "TLT": 79.98,
     "GLD": 331.29,
-    "^VIX": 17.27,
+    "^VIX": 17.25,
     "AAPL": 342.01,
     "MSFT": 458.76,
     "NVDA": 141.44,
@@ -59,6 +59,6 @@
     "XLC": 115.23,
     "XLP": 87.26
   },
-  "lastFullUpdateUtc": "2026-12-23T09:49:05Z",
+  "lastFullUpdateUtc": "2026-12-23T10:46:18Z",
   "lastAlertUtc": ""
 }

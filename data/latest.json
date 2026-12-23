@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T09:49:05Z",
-  "updatedAtHkt": "2026-12-23 17:49 HKT",
+  "updatedAtUtc": "2026-12-23T10:46:18Z",
+  "updatedAtHkt": "2026-12-23 18:46 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-23 04:49 EST"
+    "etTime": "2026-12-23 05:46 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,10 +142,10 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 17.27,
+      "price": 17.25,
       "prevClose": 17.0,
-      "changePct": 1.59,
-      "change5dPct": -32.01,
+      "changePct": 1.47,
+      "change5dPct": -32.09,
       "dayHigh": 17.38,
       "dayLow": 17.15,
       "sma20": 21.99,
@@ -1067,10 +1067,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
-      "source": "Barron's",
-      "published": "Tue, 22 Dec 2026 21:10:00 GMT",
+      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Mon, 21 Dec 2026 08:55:19 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Wed, 23 Dec 2026 10:09:50 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1089,24 +1098,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
       "source": "CNBC",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Morgan Stanley says brace for AI to reignite the US-China trade war - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
-      "source": "Business Insider",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "World reacts to Trump’s new tariffs as US stocks tumble - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2xwNlNFeVhicVplSG9FSUZVd2xjOUxCcHd6QjFfeV9PV0VNTkNmOEVQWkN1S2JRbGd6WXBlZ2czdlRWT3hDcWlWclMzeVA0c09QZzVzRTY0VWhxZEJOMU1BNVhpRTNVLThIczAwODJjSzBka1lXVkFRc1pBWGZjRHRhakwxUTdhdllTYVJXUGg1cE9tbWg2clBQZXFBcWl00gGmAUFVX3lxTE1ManFzV2ItczJsaU1wc2t3Tkc3OXdMTlhsdF9tZVh2c29Ld2lLakRybW1sZEhzOXMwNUh5ZUVLd2prWTFSUFZpbm40alhZcEcxVFBIM1NTUzljU1dzdS1oZ2RxTlp6cGNSUzRTOGlxbE5GNGZORy1Da3diOS1NWExyM1RNQVZrZkJEMkhZREdZY1BickkyNE1pbWIzOHdhRFk3Zng2TWc?oc=5",
-      "source": "Al Jazeera",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1211,6 +1202,15 @@
     },
     {
       "category": "Fed & 息率",
+      "title": "Treasury yields are little changed ahead of PCE inflation data - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 23 Dec 2026 10:06:04 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
       "source": "Reuters",
@@ -1220,19 +1220,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Gold holds ground as markets await U.S. inflation data - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-      "source": "CNBC",
-      "published": "Wed, 23 Dec 2026 04:46:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
       "source": "Bloomberg",
       "published": "Wed, 23 Dec 2026 09:22:47 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Trump warns China chip curbs could trigger 'large-scale trade war' - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMW50bkZ2RWg1cjNweERWaEJudlNZS2V3UnRWcXB1WldkZjhOSDN3Y3R4cDlTTDQ4MGJjTmNUbTRwWkJpZ3FJLXBMZ052WGQ3Qzdac0g2cWpzUDlxU21CUHhvbW5FclV5bVdaVURaUU9nUVFJUjVPQTRoak04bnZrU2R5ZTl5d3JLUUZ5eVBDMTFvNWFJek10aldwSUlBYW1aVjBDTXl2Z2hlcEUtU2lyancxZUZMTkQ2VTdvSDI5TFVvT18wV1Y4bFY1ZVMxblpCbXhWbXFvNTdwS0ZaWWdMbzZyVlNYZkpEblVWeWpfRHlhUkpMSXJDcjdNdzFBT09fcDM00gGIAkFVX3lxTE9IYy1XWkN6b2E2MUV4OXVCbWFUaThURHBCUEhBSnBSbzhuMW1zYVVFRWtZMExuazZZQWVxelR1M2djRDR4dTVGd1RJVzRrNVVXMWo3M0JKOVBwNExib2FCamNya1FHMGdSaGlJdS03bUtpLWpuc1h2UjFYZ0Q3eWVIbDhaTFNhZXBfTDI2dmFoM0xzREZKNS1iWG1xVGZXZDhtQ1lUclhJZWtPTWpKMXA3eEpDd1lkczk3eGN6WVRrc3dpNnVBZElFTUo0XzlNWDZScjNCa3laQWhPV0hWaHdscUFTNjZJUmUyNHNxdXM4bkh2cXdfM1RVbEtuSV9nd21GZHdIc0lrRA?oc=5",
+      "source": "The Economic Times",
+      "published": "Wed, 23 Dec 2026 09:32:27 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
@@ -1256,6 +1256,15 @@
     },
     {
       "category": "美股大市",
+      "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/stock-market-flashed-rare-signal-big-move-coming-2027/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 10:32:01 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Is a Santa Claus Rally on the Way This Year? Here’s What History Says.",
       "link": "https://www.fool.com/investing/2026/12/23/is-a-santa-claus-rally-on-the-way-here-s-what-history-says/?.tsrc=rss",
       "source": "美股大市",
@@ -1273,15 +1282,6 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "This S&P 500 Stock Is Up 745% in 2026, and It Doesn't Make Chips",
-      "link": "https://beincrypto.com/best-sp-500-stock-2026-not-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 05:20:08 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks — Rocket Lab Takes Step Toward ‘Gas Stations’ In Space - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1dzSDB2czQyY3gxR3JiSnVZQ3dLWTAxQkRVT3ZpLTloRnlYVDJpQkdwMmRxZUdkSDRTR2J2STcwczJzWWRFbUdTMjBMUVpMZEwxRi1IYzA5OVB4QUJsSjZkTVRGWUt3REpONXNJVm83QVJESmx5N3VGYnozZUVoQnhBMWhVUkl0QXY4YXJ6bU1Vdw?oc=5",
@@ -1292,19 +1292,19 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOWlUWlhwRmI4bXNROU9mZXRUN3hfenFKVk81NldtbFNCTF9qbGx0Mlg2SjZ5WUM5MFA0MzF5Y09SVG9yMVZGLTVkN0lKM2lWblVVcC13RXlFRkRuQ0dzRldlSm9kYmlj?oc=5",
-      "source": "Business Insider",
-      "published": "Tue, 22 Dec 2026 21:37:12 GMT",
+      "title": "What's Going On With SpaceX Stock Wednesday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3JWa1RrWEtQMWtzeko3d0Zwek9iSy1Cc0tqN29XVElFMkE0U0dSZzQtNWpVVERoLTJiaFN2eDZkdEN4OW50RTMtdWtzUkRkVXB2LWptUzN0WnByUE41b3E0V1MxZ0tnM2xRS1RqTGFXbzJTZVVTLWU5M1hjaEJ2bk9wTjRIQnZuTS1RUzF6RXZudFVBSXBtOUVDd2ZLZw?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 23 Dec 2026 10:33:59 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "航太 & 衛星",
-      "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0M4NkVpeWdHTElPZ3pPS2tzVXhkR0VOcGJ1Qm56ck12cElpNVlNblV5R2k3bVp4UXAyV0h5NGlYU2Y0VGpGSWlpR1UtaVFzWGdOX1lYSEptNUEyZmo1UTZ2cGdRcUE1a0pkX0RKZ3A2SU5TTjBOT0p3alV5Y2V6Rkp0UnhXNldIWThXdV8xM0o3b2drbFpjdng1MUFueGJtbzVKMXRGSXpTVGdoMUVsbkFuTF80MEFKaXcwOUxWQThpRzVveHhCbUJ5TmV5RDR3d01LYk14RHRQNGduQzZFeGxmQ1JEWnFsdU1ZVg?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Tue, 22 Dec 2026 18:56:00 GMT",
+      "title": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVHF3YVJQdkx4OU8wNGt2V2dNeXg5ZFFReFlLbVN3X2pOZDRfdHVDUlh0ZmZuWWctQnViSDVjcF9YUjlGVk9rNlFyR3JaSE43OEJmcFM4bnVkdVBWcU5vVnRmWWw3M19pV0Jtak4wUlVMX29qOG5QSnM1SkYxU0ctbWgzUllpYmlQZENOdnJqYmN5bEhWMjZKRmpNSEdaYzBKV0Y4Tmg4TFZiNWtXSElYdU85a0N4dHg1eEl2QmRqQU4yRG9KTklKMkRsNjJ6RjJlRy1yb1hJRnRRdUpXVDZPZlB5dldPQ2FUeEo0QnVn?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Wed, 23 Dec 2026 09:55:22 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1351,12 +1351,12 @@
     "model": "quantitative-fallback",
     "sentiment": "cautious",
     "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.27",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.27。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.25",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.25。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
       "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-      "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
-      "Rare earths stocks rip as US chip curbs revive trade war fears - AFR"
+      "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+      "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha"
     ],
     "sectorHighlights": [
       "最強板塊：航太 / 衛星（平均 +4.13%）",
