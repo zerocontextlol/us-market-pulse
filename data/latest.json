@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T08:58:04Z",
-  "updatedAtHkt": "2026-12-23 16:58 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2026-12-23T09:49:05Z",
+  "updatedAtHkt": "2026-12-23 17:49 HKT",
+  "mode": "hourly",
   "marketSession": {
-    "status": "closed",
-    "label": "休市",
-    "etTime": "2026-12-23 03:58 EST"
+    "status": "pre",
+    "label": "盤前交易",
+    "etTime": "2026-12-23 04:49 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,14 +142,14 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 17.36,
+      "price": 17.27,
       "prevClose": 17.0,
-      "changePct": 2.12,
-      "change5dPct": -31.65,
+      "changePct": 1.59,
+      "change5dPct": -32.01,
       "dayHigh": 17.38,
-      "dayLow": 17.24,
+      "dayLow": 17.15,
       "sma20": 21.99,
-      "rsi14": 48.1,
+      "rsi14": 47.9,
       "atr14": 3.26,
       "volRatio": 1.0,
       "trend": "偏弱整理"
@@ -333,6 +333,24 @@
       "atr14": 11.75,
       "volRatio": 1.12,
       "trend": "偏強超買"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "type": "Stock",
+      "categoryId": "ai_semi",
+      "categoryName": "AI / 晶片",
+      "price": 504.94,
+      "prevClose": 512.84,
+      "changePct": -1.54,
+      "change5dPct": 23.61,
+      "dayHigh": 514.3,
+      "dayLow": 494.18,
+      "sma20": 445.25,
+      "rsi14": 57.0,
+      "atr14": 31.4,
+      "volRatio": 0.61,
+      "trend": "上升趨勢"
     },
     {
       "symbol": "AVGO",
@@ -1057,15 +1075,6 @@
       "urgent": true
     },
     {
-      "category": "Fed & 息率",
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
-      "source": "PBS",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
       "category": "政治 & 外交",
       "title": "Rare earths stocks rip as US chip curbs revive trade war fears - AFR",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXhDcHBWRGo5MHJjVHE5WDl6ZkJhc2FyanRqYUhvTm0ycHVfQ3lnWWFaMEUxM1phOTFyazZDVlhXSGIzaVotTVFGejhnN3R5N0E5UG5vOE1Fak1JcHd4S19PRTNVTXhuclhSUGFxLUFEMXZXclFpdWJtX2ZrbFliUU5ULWVFWTI1ZTIwVWxaZldhNVdhY2gtcFJQdklBZzlnMWpoLU1wU3JQSFhWUk94U2g3TDRqU1RFeGFab1ln?oc=5",
@@ -1102,13 +1111,13 @@
       "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlBEaC1iN2ZlRFBNRnBMbXJTMEhVbkJjMTFDNUcxOHVZMmE0c1kwVE93TGh5RzRsajhOVGQzdldsaGRVU2Q1U0Z2Sk4ySXZkTVV5NDdEeXVBaVNlQ0VDczVQNXBSdjVoYTlHUWUwWF9DNEdrQ2FtWjgyWTEwTDVkMTJxUDhXSWRp?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 22 Dec 2026 18:44:01 GMT",
-      "sentiment": "neutral",
-      "urgent": false
+      "category": "美股大市",
+      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
+      "link": "https://www.fool.com/investing/2026/12/23/if-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 09:35:02 +0000",
+      "sentiment": "bearish",
+      "urgent": true
     },
     {
       "category": "AI & 晶片",
@@ -1116,6 +1125,15 @@
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
       "source": "Yahoo Finance",
       "published": "Tue, 22 Dec 2026 19:47:42 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlBEaC1iN2ZlRFBNRnBMbXJTMEhVbkJjMTFDNUcxOHVZMmE0c1kwVE93TGh5RzRsajhOVGQzdldsaGRVU2Q1U0Z2Sk4ySXZkTVV5NDdEeXVBaVNlQ0VDczVQNXBSdjVoYTlHUWUwWF9DNEdrQ2FtWjgyWTEwTDVkMTJxUDhXSWRp?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 22 Dec 2026 18:44:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1193,6 +1211,15 @@
     },
     {
       "category": "Fed & 息率",
+      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 21 Dec 2026 22:58:03 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Gold holds ground as markets await U.S. inflation data - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
       "source": "CNBC",
@@ -1202,10 +1229,10 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 21 Dec 2026 22:58:03 GMT",
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+      "source": "Bloomberg",
+      "published": "Wed, 23 Dec 2026 09:22:47 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
@@ -1216,6 +1243,24 @@
       "source": "MarketWatch",
       "published": "Mon, 21 Dec 2026 22:07:00 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "link": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 09:30:00 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Is a Santa Claus Rally on the Way This Year? Here’s What History Says.",
+      "link": "https://www.fool.com/investing/2026/12/23/is-a-santa-claus-rally-on-the-way-here-s-what-history-says/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 09:22:01 +0000",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1233,33 +1278,6 @@
       "link": "https://beincrypto.com/best-sp-500-stock-2026-not-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "source": "美股大市",
       "published": "Wed, 23 Dec 2026 05:20:08 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 05:18:45 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 04:42:14 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 04:34:31 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1329,19 +1347,20 @@
     }
   ],
   "analysis": {
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "美股大市震盪觀望，地緣關稅憂慮與聯儲局息口去向牽動市場神經",
-    "summary": "截至2026年12月23日休市，美股大市於高位爭持，SPY與QQQ短線雖錄得升幅但面臨回吐壓力，VIX反彈至17.36反映市場避險情緒升溫。宏觀面上，市場關注2027年聯儲局（Fed）的息口去向及通脹數據，加上美國針對AI晶片的出口限制再度燃起中美貿易戰與關稅憂慮。AI巨頭如Anthropic（ANT）因估值及上市後利潤回吐大跌，Crypto相關股份（如MARA、IBIT）同步受壓，資金流向航太衛星（ASTS、ITA）等防守及概念板塊尋求突破。",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.27",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.27。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "聯儲局2027年利率路徑及通脹數據走向不明朗，市場加息預期升溫壓抑估值。",
-      "美國最新貿易限制與關稅政策出爐，再次挑動中美晶片及地緣政治神經。",
-      "AI概念股高位獲利回吐，ANT、NBIS等股份單日跌幅顯著，板塊資金輪動加速。"
+      "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
+      "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely - Barron's",
+      "Rare earths stocks rip as US chip curbs revive trade war fears - AFR"
     ],
     "sectorHighlights": [
-      "最強板塊：航太與衛星（ASTS +16.75%、ITA +1.94%），受惠於資金追捧具備獨立主題與國防防守屬性的標的。",
-      "最弱板塊：Crypto相關股份與部分高估值AI股（MARA -9.33%、ANT -4.24%、IBIT -2.13%），面臨獲利回吐與風險胃納收縮的壓力。",
-      "其他值得留意輪動：大型科技股（Mag 7）表現分化，防守性板塊與能源板塊（XLE）有資金流入跡象。"
+      "最強板塊：航太 / 衛星（平均 +4.13%）",
+      "最弱板塊：Crypto 相關（平均 -2.52%）"
     ],
     "shortTermSetups": [
       {
@@ -1349,74 +1368,72 @@
         "name": "AST SpaceMobile",
         "category": "航太 / 衛星",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$31.50 - $32.80",
-        "topProfit": "$37.50",
-        "stopLoss": "$29.80",
-        "riskReward": "1 : 2.4",
-        "timeframe": "1-5 個交易日",
-        "thesis": "單日飆升16.75%且量比高達3.48x，動能強勁，突破SMA20（$26.75）後呈強勢格局，短線有望挑戰更高阻力。",
-        "invalidation": "若跌穿 $29.80 或量比急縮並跌回 20天線以下則勢頭失效。"
-      },
-      {
-        "symbol": "ITA",
-        "name": "iShares U.S. Aerospace & Defense ETF",
-        "category": "航太 / 衛星",
-        "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$74.00 - $74.67",
-        "topProfit": "$77.00",
-        "stopLoss": "$73.00",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治與貿易戰憂慮升溫下，航太及國防ETF展現資金避風港特性，RSI（58.4）健康，企穩SMA20（$71.74）上方逐步走高。",
-        "invalidation": "若失守 $73.00 支撐則需先行止損。"
-      },
-      {
-        "symbol": "AMZN",
-        "name": "Amazon",
-        "category": "Mag 7",
-        "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$267.00 - $269.62",
-        "topProfit": "$282.00",
-        "stopLoss": "$261.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "2-5 個交易日",
-        "thesis": "Mag 7 中相對強勢，RSI 57.4 處於合理上升通道，企穩 SMA20（$256.28）上方，回調吸納風險可控。",
-        "invalidation": "若跌穿 $261.00 或大市轉弱向下則形態破壞。"
+        "entryZone": "$31.67 - $32.83",
+        "topProfit": "$37.97",
+        "stopLoss": "$29.23",
+        "riskReward": "1 : 1.4",
+        "timeframe": "1-5 個交易日",
+        "thesis": "股價站穩 20 日均線（$26.75）上方，量比 3.48x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $29.23 或放量跌破關鍵支撐"
       },
       {
         "symbol": "MARA",
-        "name": "Marathon Digital",
+        "name": "MARA Holdings",
         "category": "Crypto 相關",
-        "direction": "WATCH",
+        "direction": "LONG",
         "confidence": "中低",
-        "entryZone": "$4.40 - $4.57",
-        "topProfit": "$5.20",
-        "stopLoss": "$4.20",
-        "riskReward": "1 : 1.7",
-        "timeframe": "1-3 個交易日",
-        "thesis": "單日急跌9.33%，比特幣相關情緒疲弱，RSI 處於 34.2 接近超賣區，適宜觀察能否在近期低位構築 Support 進行超跌反彈。",
-        "invalidation": "若放量跌穿 $4.20 則恐進一步尋底。"
+        "entryZone": "$4.52 - $4.59",
+        "topProfit": "$5.80",
+        "stopLoss": "$3.95",
+        "riskReward": "1 : 1.9",
+        "timeframe": "1-5 個交易日",
+        "thesis": "RSI 34.2 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
+        "invalidation": "有效跌穿 $3.95 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
-        "category": "其他板塊",
+        "symbol": "NBIS",
+        "name": "Nebius Group",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$92.05 - $96.62",
+        "topProfit": "$113.09",
+        "stopLoss": "$83.81",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$95.47），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $83.81 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$139.10 - $144.97",
+        "topProfit": "$166.12",
+        "stopLoss": "$128.53",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$116.7），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $128.53 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "RKLB",
+        "name": "Rocket Lab",
+        "category": "航太 / 衛星",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$60.00 - $60.55",
-        "topProfit": "$63.00",
-        "stopLoss": "$59.00",
-        "riskReward": "1 : 1.6",
-        "timeframe": "3-5 個交易日",
-        "thesis": "能源板塊緊貼 SMA20（$60.51）窄幅整理，在整體市場面臨宏觀及關稅擾動時，傳統能源具備防守及輪動補漲機會。",
-        "invalidation": "若跌破 $59.00 則放棄部署。"
+        "confidence": "中",
+        "entryZone": "$59.33 - $61.12",
+        "topProfit": "$69.06",
+        "stopLoss": "$55.56",
+        "riskReward": "1 : 1.4",
+        "timeframe": "1-5 個交易日",
+        "thesis": "股價站穩 20 日均線（$55.42）上方，量比 1.68x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $55.56 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "需密切留意美國通脹數據公佈、聯儲局 2027 年息口動向預期，以及美國對外貿易關稅與晶片禁令引發的地緣政治升溫，同時防範 VIX 於 17 附近波動加劇引發的大市震盪。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }
