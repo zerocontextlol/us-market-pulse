@@ -36,6 +36,7 @@
       "tickers": [
         { "symbol": "SMH", "name": "VanEck Semiconductor ETF", "type": "ETF" },
         { "symbol": "SOXX", "name": "iShares Semiconductor ETF", "type": "ETF" },
+        { "symbol": "ANT", "name": "Anthropic", "type": "Stock" },
         { "symbol": "AMD", "name": "AMD", "type": "Stock" },
         { "symbol": "AVGO", "name": "Broadcom", "type": "Stock" },
         { "symbol": "TSM", "name": "TSMC ADR", "type": "Stock" },
