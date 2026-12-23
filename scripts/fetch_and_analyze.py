@@ -570,24 +570,27 @@ def build_discord_payload(report: dict[str, Any], is_alert: bool = False) -> dic
 
     fields = []
     if report.get("alerts"):
-        alert_lines = "\n".join(f"• {a['message']}" for a in report["alerts"][:4])
-        fields.append({"name": "⚡ 異動偵測", "value": alert_lines[:1024], "inline": False})
+        alert_lines = "\n\n".join(f"• {a['message']}" for a in report["alerts"][:4])
+        fields.append({"name": "⚡ 異動偵測", "value": f"{alert_lines}\n\u200b"[:1024], "inline": False})
 
     setups = analysis.get("shortTermSetups", [])[:4]
     if setups:
         setup_lines = []
         for s in setups:
             setup_lines.append(
-                f"**{s['symbol']}** `{s['direction']}`｜入手 `{s['entryZone']}`｜止賺 `{s['topProfit']}`｜止蝕 `{s['stopLoss']}`\n"
+                f"**{s['symbol']}** `{s['direction']}`\n"
+                f"入手 `{s['entryZone']}`｜止賺 `{s['topProfit']}`｜止蝕 `{s['stopLoss']}`\n"
                 f"_{s.get('thesis', '')[:85]}_"
             )
-        fields.append({"name": "🎯 短炒觀察名單（參考）", "value": "\n".join(setup_lines)[:1024], "inline": False})
+        setup_text = "\n\n".join(setup_lines)
+        fields.append({"name": "🎯 短炒觀察名單（參考）", "value": f"{setup_text}\n\u200b"[:1024], "inline": False})
 
     drivers = analysis.get("keyDrivers", [])[:3]
     if drivers:
+        driver_lines = "\n\n".join(f"• {d[:110]}" for d in drivers)
         fields.append({
             "name": "🌍 宏觀 & 新聞焦點",
-            "value": "\n".join(f"• {d[:110]}" for d in drivers)[:1024],
+            "value": driver_lines[:1024],
             "inline": False,
         })
 
