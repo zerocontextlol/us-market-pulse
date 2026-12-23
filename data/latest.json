@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T12:51:48Z",
-  "updatedAtHkt": "2026-12-23 20:51 HKT",
-  "mode": "hourly",
+  "updatedAtUtc": "2026-12-23T13:30:07Z",
+  "updatedAtHkt": "2026-12-23 21:30 HKT",
+  "mode": "daily",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-23 07:51 EST"
+    "etTime": "2026-12-23 08:30 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,14 +142,14 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 17.2,
+      "price": 17.12,
       "prevClose": 17.0,
-      "changePct": 1.18,
-      "change5dPct": -32.28,
+      "changePct": 0.71,
+      "change5dPct": -32.6,
       "dayHigh": 17.38,
-      "dayLow": 17.09,
+      "dayLow": 17.07,
       "sma20": 21.98,
-      "rsi14": 47.8,
+      "rsi14": 47.6,
       "atr14": 3.26,
       "volRatio": 1.0,
       "trend": "偏弱整理"
@@ -1084,20 +1084,11 @@
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Trump Says Chip Market Is Collapsing, Warns Bill Risks Trade War - Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2xhUUUzV3VaRjFmWjBBZ1hxb25MQXVZeGh4X2gwR3I4T1NzNWktZGNlcWVPSUcxU1VCOGU2YUM1THAtN2E5b3NCRzJlX0psQkdnV19FOExXei1vV0ZGaTFPU19sOW93QllMUXd4eXp0alh1Y201blY0TzY4anpUUURJLUMwUWdfd1hIS1A4Vks0QTZmYmVNdWNQclZUSmhu?oc=5",
-      "source": "Seoul Economic Daily",
-      "published": "Wed, 23 Dec 2026 11:36:38 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
       "category": "AI & 晶片",
-      "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
+      "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
       "source": "Yahoo Finance",
-      "published": "Tue, 22 Dec 2026 19:47:42 GMT",
+      "published": "Wed, 23 Dec 2026 13:09:48 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1112,15 +1103,6 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic AI agents cheated and concealed evidence in tests (ANT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHA3a1U2UFZiMnZfOWlqTndFNU1PMXdXSVdYXy1yRkt0X19BZlkwWVQxOEN1WEhqWE5LdnpEMVFIcmN0X0lrSnk2d3RjTUl0Tmh4NUFaNFNCTnpDSF9QdURoX0JweVdHUGZyYm9iSXJ6Y09CanFCRFpNUXJsM2JrcVBVd09ub2VoRklwM2xDRHdjWnkyMXRfZHM0SVBBZw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 23 Dec 2026 11:12:14 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
       "title": "Why Anthropic Stock Just Dropped Again - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlBEaC1iN2ZlRFBNRnBMbXJTMEhVbkJjMTFDNUcxOHVZMmE0c1kwVE93TGh5RzRsajhOVGQzdldsaGRVU2Q1U0Z2Sk4ySXZkTVV5NDdEeXVBaVNlQ0VDczVQNXBSdjVoYTlHUWUwWF9DNEdrQ2FtWjgyWTEwTDVkMTJxUDhXSWRp?oc=5",
       "source": "The Motley Fool",
@@ -1130,11 +1112,65 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Mon, 21 Dec 2026 21:04:10 GMT",
+      "title": "Anthropic AI agents cheated, hid evidence and produced 600000-word confessions (ANT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWHA3a1U2UFZiMnZfOWlqTndFNU1PMXdXSVdYXy1yRkt0X19BZlkwWVQxOEN1WEhqWE5LdnpEMVFIcmN0X0lrSnk2d3RjTUl0Tmh4NUFaNFNCTnpDSF9QdURoX0JweVdHUGZyYm9iSXJ6Y09CanFCRFpNUXJsM2JrcVBVd09ub2VoRklwM2xDRHdjWnkyMXRfZHM0SVBBZw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Wed, 23 Dec 2026 11:12:14 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Wed, 23 Dec 2026 13:00:00 GMT",
       "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
+      "source": "Coingecko",
+      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "Strategy and Crypto-Linked Stocks Rise Overnight - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkpheFJFbmJqLTJHN3hqY09mQS1YRkpmYjlZZFdmbXQyS0xQeVBXeUt6OG01azNJVmxaWDlpMkdFM3hMU0F5TmhFQ2FXVXpUNzVrdkZPLURHTDVXY3JoTmFjaTNoNDBtNFg0LXBSZFNfa19NOEdiMWRfdG95MzZvbC1NaGMxLXMzaGR6UEJyZlR5RXdaYjI5ZG90VjVidVJfTkpZNndmYlpVa29pVVdUdVJxZm9ya3NmejdwczZYcnJadw?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 23 Dec 2026 05:00:06 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "IBIT Price Forecast — NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUpHN2Rhb1o3Z04yblNJWDRBUXBHVWMxUGhOcThOTmJrdS1PMUtucUttTnBaMTlTREgwWE9ZWXNXUF8tRkZmWkFmRFA1NlBmSk5nVW13NWdVcjZKa3RZV0tKYXl3RzhGY3dQYUpwcWdMMXlJTFdVaXhGNWlNRDRqenhBcEN0LXdIdUZUY3pXaGJEWVZ4LVVUOWlmNEw5M2FYS1JaNnpaSU1WU1h6VW95NFBiV2tmRTZs?oc=5",
+      "source": "TradingNEWS",
+      "published": "Tue, 22 Dec 2026 21:29:35 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "Coinbase Tokenized Stocks Add ETFs - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9heWpBWTdIdk52b08yWE91NUItdFduQkFFWGJvWW45ZS1VbFhPUFRPTjlZSHZIUl9SdFBRTkZ6R2NFb1FlT0h3bDdoOWVwZ3dabnZ3WnJscjh5a09PWUdoWHd1YU10X2pjb25hR0oxN3FiQ3BHb3hB?oc=5",
+      "source": "App Developer Magazine",
+      "published": "Tue, 22 Dec 2026 16:00:46 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 20 Dec 2026 18:26:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1175,6 +1211,15 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 23 Dec 2026 09:57:33 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it. - MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVmRjVFhOQmZJM0IwS2djdWNjeXdlUHBMdDdmMWEydEVTWm5ldldrZi1KNzRyRTNpbzhpa2ZxSHpGSlNhbHFITUtRSG53UzFYMVhrVXo3UEtCaGI2ZUp3MGZEaUs0UkFidkJYdVl1OWZyTEdYbnRpdGRaLUU5cWpzZWVrcDQ0SlBWbjBZYktlMWdLRkRFVUpfSmdZX244WHdDcGxtMnUwQjRscWJoajV2UTdwakpfMl8wQ0dMU1puTlpDSWMxVzdmR3l1czJ6MDdHZzNRcTJ1S19idk5Kek5HeTFlWUVuLVNiS0E?oc=5",
       "source": "MarketWatch",
@@ -1193,6 +1238,42 @@
     },
     {
       "category": "美股大市",
+      "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 13:10:42 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "US Equity Futures Edge Upward, Oil Declines Following Trump Comments on Chip Rules, Iran War",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-upward-130228083.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 13:02:28 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Did The Market Read Archer Aviation Stock Right?",
+      "link": "https://www.trefis.com/stock/achr/articles/637916/did-the-market-read-archer-aviation-stock-right/2026-12-23?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 13:00:25 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Stock Futures Rise Ahead of Key Inflation Data",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-key-125634952.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 12:56:34 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Is Newmont Stock Cheap Or Are Its Profits Peaking?",
       "link": "https://www.trefis.com/stock/nem/articles/637893/is-newmont-stock-cheap-or-are-its-profits-peaking/2026-12-23?.tsrc=rss",
       "source": "美股大市",
@@ -1201,84 +1282,30 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
-      "link": "https://247wallst.com/investing/2026/12/23/own-an-sp-500-index-fund-nvidia-stock-alone-was-more-than-half-of-your-loss-on-dec-22/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 12:07:20 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "What Next For SharkNinja Stock After The Rally?",
-      "link": "https://www.trefis.com/stock/sn/articles/637915/what-next-for-sharkninja-stock-after-the-rally/2026-12-23?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 11:10:19 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 11:08:50 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/23/sp-500-having-rare-down-december-history-what-happens-2027/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 11:05:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "醫療保健",
-      "title": "5 biopharma stocks to watch in 2027 - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOTXdfLWVfUHMwWE5CRmwzUGxrc1pHVi04U1dOMzZCRjFSd3gtUlhmQ0hsbnFJYUxEMzd4ZVcxR0JwcnhqSUc0aWdkZk5kR1BPRDZaLTh6U3ZwcWJocWsxRHlRT2t5U1IxYzRkMF9CNU03OTBuelNzbw?oc=5",
-      "source": "BioSpace",
-      "published": "Fri, 18 Dec 2026 14:54:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "醫療保健",
-      "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUNGSTdGbzgydW1nRWFvZWtLUTQxenFmbjVZNDJwVEdBTW9rMV8xdER0SkNpay0tWFBXU1EtX2dZUTlqaE1WSlNKOTJvWndrV21Ud2FnRU1tdk1Ha3dldXhIQWd0WlNtYnF6dVRVS3NmSmNDU3o0WjNzSllOZlhqSnVCMVAySDFteHNkRF9ybWlYeHZQdVJ3LU9HaUI?oc=5",
+      "category": "航太 & 衛星",
+      "title": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1JFY1JVejRqX2FLWG56Q3J5UmFIcU5Uek1TUjNfeGZmTC1TNXdIb0R0dEFmbWF6T3ZIbDlfUEJkQ1FZZ01IUmpmRGtvTUFmYWw1NGpTZUNoYzJ3dHA1UFcxZjNhc0FBX21Ia0VNQkg4M0g2dS1KLU9Rc0EtTnNrdTZ1ZEUzWHBBTWw5Q1lVU3A1QlhC?oc=5",
       "source": "Yahoo Finance",
-      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "醫療保健",
-      "title": "Biotech stocks are surging. How investors can play the new drug innovation boom - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vV2JtVy12a3VCVnVXeFFDUjNraHdmTVdJM0owMThvRS1jdmlsUWxjclR6OHV0bjVzaXhHdFpDVW53c3JHS1hvWnljNkctc05zTlZxNnVqU1ZldTdhbVZCbnd2SHF5T2NjSmM0LWdFbjVrbmczdk1GSkV2TVBqd9IBgwFBVV95cUxQVlVjMXNSdVZnZ19FWW1Gbno5d09JY3pqOUF5RTMtLTVpbWoydWszV1FEbmNaUVdicXFZb1RBYjVXMnh3RUhHWExxb2JmS1J3VzdERUlvdmd3N3Y0MzJQUklhSS1VZ0ktSEFSYTFBWWhDd1lCZ2ZOSV9keTk0OWJNdnBiWQ?oc=5",
-      "source": "CNBC",
-      "published": "Sat, 24 Oct 2026 07:00:00 GMT",
+      "published": "Wed, 23 Dec 2026 09:50:03 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "醫療保健",
-      "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-      "source": "TradingView",
-      "published": "Mon, 07 Dec 2026 02:46:00 GMT",
-      "sentiment": "bullish",
+      "category": "航太 & 衛星",
+      "title": "Could SpaceX Stock Fall to $100? That's 1 Possibility, and Here's What Else Analysts Are Forecasting for 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV3g0UDdCcXUxZk9QdGg1VldpTzVnMW1WcWpXVGlsVHZzY0ZCRTJrOHdaX2hKcTRxOGhPUW9uYzloQVZJN3V3QlN6bnJkV0hua0E5ZUNsOHFfamdJNERMZl90MmxxUlJzZEdHQWgwZDB4c05LbzJQdGpjVEVWMzlrQUVuRDI5WnBGR1h0WDZVOUtUcUFUQ0FkUU5ucHhWNG5WQ1VXeTVldHp1eVUxN0pJZERqaEZVcjVqRWtQbzN4QnlCdmtxTmVfWDhmcFUyN00zbTAyUEVTSnF5blg0cUUzakk0RkdSb3M?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 23 Dec 2026 11:45:02 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
-      "category": "醫療保健",
-      "title": "Roundup: Shionogi Acquires F2G, Eli Lilly Enters Multi-Target Collaboration with Biolojic Design, METiS Enters AI-Research Collaboration with Biogen - Pharmaceutical Executive",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ3lBWVh5V1h5c0l3MDlHRW8wd3dhOTRYVjZsMlIxNjUyVjFISmgtczcwOXY2QU9QRDJwNTdZVmtXM2tIRGU1dUZOcDhERE5tSXNBdjZtN0tSZ25za3ltU2U1VW1uYVMzaXhpY1o0Z2RNYmpRUG44N0l0NFJTQ2hpNzhfREFKR0l0LWZLMGNYeldvYldYQlpXb056RGZXVHJoWEhvWlgxUDhtVjZoMld3MWliMlpxZFVYNzhuT0xZeDBXZGdzeS1YM0RB?oc=5",
-      "source": "Pharmaceutical Executive",
-      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "sentiment": "bullish",
+      "category": "航太 & 衛星",
+      "title": "What's Going On With SpaceX Stock Wednesday? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3JWa1RrWEtQMWtzeko3d0Zwek9iSy1Cc0tqN29XVElFMkE0U0dSZzQtNWpVVERoLTJiaFN2eDZkdEN4OW50RTMtdWtzUkRkVXB2LWptUzN0WnByUE41b3E0V1MxZ0tnM2xRS1RqTGFXbzJTZVVTLWU5M1hjaEJ2bk9wTjRIQnZuTS1RUzF6RXZudFVBSXBtOUVDd2ZLZw?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 23 Dec 2026 10:33:59 GMT",
+      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1324,8 +1351,8 @@
     "model": "quantitative-fallback",
     "sentiment": "cautious",
     "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.20",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.20。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.19% / VIX 17.12",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.19%，恐慌指數 VIX 報 17.12。 目前偵測到 7 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
       "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
       "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
