@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T22:24:09Z",
-  "updatedAtHkt": "2026-12-24 06:24 HKT",
-  "mode": "check",
+  "updatedAtUtc": "2026-12-23T22:37:32Z",
+  "updatedAtHkt": "2026-12-24 06:37 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-23 17:24 EST"
+    "etTime": "2026-12-23 17:37 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -477,24 +477,6 @@
       "atr14": 10.89,
       "volRatio": 0.43,
       "trend": "上升趨勢"
-    },
-    {
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "type": "Stock",
-      "categoryId": "ai_semi",
-      "categoryName": "AI / 晶片",
-      "price": 231.83,
-      "prevClose": 230.67,
-      "changePct": 0.5,
-      "change5dPct": 21.71,
-      "dayHigh": 232.39,
-      "dayLow": 223.88,
-      "sma20": 196.54,
-      "rsi14": 74.5,
-      "atr14": 10.72,
-      "volRatio": 0.59,
-      "trend": "偏強超買"
     },
     {
       "symbol": "ARM",
@@ -1075,15 +1057,6 @@
       "urgent": true
     },
     {
-      "category": "Fed & 息率",
-      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "Mon, 21 Dec 2026 08:55:19 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
       "category": "政治 & 外交",
       "title": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
@@ -1112,19 +1085,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
+      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 23 Dec 2026 19:25:02 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
-      "source": "The Motley Fool",
-      "published": "Wed, 23 Dec 2026 19:25:02 GMT",
+      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1193,10 +1166,10 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Coinbase Tokenized Stocks Add ETFs - App Developer Magazine",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9heWpBWTdIdk52b08yWE91NUItdFduQkFFWGJvWW45ZS1VbFhPUFRPTjlZSHZIUl9SdFBRTkZ6R2NFb1FlT0h3bDdoOWVwZ3dabnZ3WnJscjh5a09PWUdoWHd1YU10X2pjb25hR0oxN3FiQ3BHb3hB?oc=5",
-      "source": "App Developer Magazine",
-      "published": "Tue, 22 Dec 2026 16:00:46 GMT",
+      "title": "Bitcoin ETF short interest hits record high as bearish bets rise - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORExoQmdZZjhIaE9rWDdMbkU5bGo5a0hpM25MdGNQdEFQV1BjZThUdW9idlhDMElacjlTdFZtb3p6ZkxjWjJ0RWJwdjdZVTNQZWZkc09rNUNpQVBUblV3d2taUFRoVm9JblNFVGRFMDFmQmx3MXZ3UE1iYXphRUZCeTJPeWRPQk1jVGxILVc3Tm91NDVWR3hyVXpuajgtdWc5SVlNSA?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 21 Dec 2026 13:55:20 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1216,6 +1189,15 @@
       "source": "PBS",
       "published": "Wed, 23 Dec 2026 15:38:28 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 23 Dec 2026 21:08:22 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1353,18 +1335,18 @@
   ],
   "analysis": {
     "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "通脹黏性與晶片關稅陰霾夾擊，美股高位震盪、AI半導體板塊回吐",
-    "summary": "截至2026年12月23日盤後，大市在通脹數據偏高及聯儲局2027年息率預期受壓下表現分化，SPY靠穩而QQQ微跌，VIX顯著回落至15.68。政治面因特朗普晶片法案與關稅警告引發貿易戰擔憂，拖累SMH、SOXX及MRVL、ARM等AI晶片股顯著向下。資金轉向Crypto相關股份（IBIT、MSTR）及傳統板塊防守，整體市場短線處於高位消化消息期。",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性與地緣晶片禁令夾擊，AI晶片回吐而Crypto回暖",
+    "summary": "美國11月核心通脹高企加強聯儲局2027年加息預期，加上特朗普關稅與晶片出口法案引發貿易戰憂慮，拖累美股大市表現。資金在盤後出現明顯板塊輪動，AI/晶片股（如 SMH、MRVL、ARM）受壓重挫，單日錄得 3% 至 6% 唔等跌幅；相反，Crypto相關資產（如 IBIT、MSTR）受惠資金短暫換手而逆市反彈。VIX 急跌至 15.68 但短線宏觀變數未除，操作上宜嚴控倉位、保持靈活。",
     "keyDrivers": [
-      "美國通脹數據持續頑固，市場憂慮聯儲局2027年利率路徑維持緊縮",
-      "特朗普擬推動晶片出口法案及汽車關稅，觸發中美貿易戰與供應鏈憂慮，拖累半導體板塊",
-      "資金避險與輪動並存，Crypto板塊逆市造好，大型科企表現分化"
+      "美國11月CPI等通脹指標偏黏，市場定價聯儲局2027年維持加息路徑",
+      "特朗普擬推行激進關稅及新AI晶片出口限制，引發中美貿易戰與供應鏈憂慮",
+      "資金由前期急升嘅AI晶片股獲利回吐，流向落後嘅Crypto與防守/價值板塊"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關 (MSTR +5.92%, IBIT +5.54%)，受ETF資金流及市場情緒推動短期反彈",
-      "最弱板塊：AI / 晶片 (MRVL -5.90%, ARM -4.87%)，受出口限制及關稅政策不確定性打擊",
-      "其他值得留意輪動：防守與傳統板塊（如XLE能源、XLF金融）展現抗跌力，資金呈結構性輪動"
+      "Crypto相關板塊（強勢回彈）：IBIT與MSTR錄得超5%升幅，短線有資金低吸博反彈",
+      "AI / 晶片板塊（重挫回吐）：SMH、SOXX、MRVL及ARM受政策與沽壓拖累，錄得接近3%至6%顯著跌幅",
+      "其他板塊輪動：醫療生科（如 LLY、MRNA）及能源板塊（XLE）相對展現韌性"
     ],
     "shortTermSetups": [
       {
@@ -1373,58 +1355,58 @@
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$26.00 - $26.70",
-        "topProfit": "$29.50",
+        "entryZone": "$26.20 - $26.70",
+        "topProfit": "$28.80",
         "stopLoss": "$25.00",
         "riskReward": "1 : 1.7",
         "timeframe": "1-5 個交易日",
-        "thesis": "短期資金回流Crypto資產，IBIT單日急彈+5.54%，RSI處於超賣區邊緣，有技術性修復空間。",
-        "invalidation": "若跌穿 $25.00 支持位則表示升勢失效"
+        "thesis": "RSI偏低（27.3）超賣反彈，盤後強勢漲逾5%，短期有動能挑戰SMA20（$28.77）附近阻力。",
+        "invalidation": "若失守 $25.00 支撐則代表跌勢持續，應果斷止損。"
       },
       {
-        "symbol": "AMZN",
-        "name": "Amazon",
-        "category": "Mag 7",
-        "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$270.00 - $273.50",
-        "topProfit": "$290.00",
-        "stopLoss": "$262.00",
-        "riskReward": "1 : 2.1",
+        "symbol": "QQQ",
+        "name": "Invesco QQQ ETF",
+        "category": "大市 ETF",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$670.00 - $677.20",
+        "topProfit": "$695.00",
+        "stopLoss": "$655.00",
+        "riskReward": "1 : 1.5",
         "timeframe": "3-7 個交易日",
-        "thesis": "企穩於SMA20 ($257.17) 上方，RSI 60.4展現強勢，在大市震盪中維持穩健向上動能。",
-        "invalidation": "若失守 $262.00 則轉趨弱勢"
+        "thesis": "科技股受晶片股拖累微跌，但5日累積升幅仍強，關注於SMA20（$652.11）上方尋找Support回穩機會。",
+        "invalidation": "若跌穿 $655.00 且量比放大，顯示科技板塊調整加深。"
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$248.00 - $253.00",
+        "topProfit": "$275.00",
+        "stopLoss": "$233.00",
+        "riskReward": "1 : 1.5",
+        "timeframe": "2-5 個交易日",
+        "thesis": "5日表現強勢（+15.3%），企穩SMA20（$239.88）之上，資金轉入醫療板塊作防守兼具爆發力。",
+        "invalidation": "若跌穿 $233.00 或 ATR14 下軌即告形態破壞。"
       },
       {
         "symbol": "XLE",
-        "name": "Energy Select Sector SPDR",
+        "name": "Energy Select Sector SPDR Fund",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$61.00 - $61.60",
-        "topProfit": "$64.50",
-        "stopLoss": "$59.80",
-        "riskReward": "1 : 2.2",
-        "timeframe": "2-5 個交易日",
-        "thesis": "傳統板塊資金流入，配合5日升幅表現強勁，回測SMA20 ($60.61) 後有買盤承接。",
-        "invalidation": "若跌穿 $59.80 ATR防守底線則止損"
-      },
-      {
-        "symbol": "MRVL",
-        "name": "Marvell Technology",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$158.00 - $164.50",
-        "topProfit": "$178.00",
-        "stopLoss": "$152.00",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-8 個交易日",
-        "thesis": "受政策消息影響單日重挫 -5.9%，但處於SMA20 ($152.88) 上方，關注能否在重要Support水平築底反彈。",
-        "invalidation": "若跌穿SMA20及 $152.00 代表沽壓持續"
+        "entryZone": "$61.00 - $61.54",
+        "topProfit": "$63.50",
+        "stopLoss": "$60.00",
+        "riskReward": "1 : 1.6",
+        "timeframe": "3-7 個交易日",
+        "thesis": "油價高企推動通脹憂慮，同時帶動能源板塊走強，突破SMA20（$60.61）後呈穩步上升軌道。",
+        "invalidation": "若跌回 $60.00 以下並失守20天線，多頭邏輯失效。"
       }
     ],
-    "riskWatch": "需密切留意美國通脹數據對聯儲局未來息率走向的暗示，以及特朗普關於晶片出口與關稅政策的進一步言論，隨時可能放大半導體與大市波動。",
+    "riskWatch": "須密切留意特朗普後續關於晶片法案與關稅的正式行政命令，以及通脹數據對聯儲局利率路徑的實質影響，慎防VIX從低位（15.68）突然抽升。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

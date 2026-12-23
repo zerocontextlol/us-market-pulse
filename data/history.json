@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T22:37:32Z",
+    "updatedAtHkt": "2026-12-24 06:37 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性與地緣晶片禁令夾擊，AI晶片回吐而Crypto回暖",
+    "summary": "美國11月核心通脹高企加強聯儲局2027年加息預期，加上特朗普關稅與晶片出口法案引發貿易戰憂慮，拖累美股大市表現。資金在盤後出現明顯板塊輪動，AI/晶片股（如 SMH、MRVL、ARM）受壓重挫，單日錄得 3% 至 6% 唔等跌幅；相反，Crypto相關資產（如 IBIT、MSTR）受惠資金短暫換手而逆市反彈。VIX 急跌至 15.68 但短線宏觀變數未除，操作上宜嚴控倉位、保持靈活。",
+    "spyChangePct": 0.4,
+    "qqqChangePct": -0.11,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T22:24:09Z",
     "updatedAtHkt": "2026-12-24 06:24 HKT",
     "mode": "check",
