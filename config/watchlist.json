@@ -7,6 +7,7 @@
       "tickers": [
         { "symbol": "SPY", "name": "SPDR S&P 500 ETF", "type": "ETF" },
         { "symbol": "QQQ", "name": "Invesco Nasdaq 100 ETF", "type": "ETF" },
+        { "symbol": "VOO", "name": "Vanguard S&P 500 ETF", "type": "ETF" },
         { "symbol": "DIA", "name": "SPDR Dow Jones ETF", "type": "ETF" },
         { "symbol": "IWM", "name": "iShares Russell 2000 ETF", "type": "ETF" },
         { "symbol": "TLT", "name": "iShares 20+ Year Treasury Bond", "type": "ETF" },
@@ -38,7 +39,10 @@
         { "symbol": "AMD", "name": "AMD", "type": "Stock" },
         { "symbol": "AVGO", "name": "Broadcom", "type": "Stock" },
         { "symbol": "TSM", "name": "TSMC ADR", "type": "Stock" },
-        { "symbol": "MU", "name": "Micron Technology", "type": "Stock" }
+        { "symbol": "MU", "name": "Micron Technology", "type": "Stock" },
+        { "symbol": "SNDK", "name": "Sandisk Corp", "type": "Stock" },
+        { "symbol": "MRVL", "name": "Marvell Technology", "type": "Stock" },
+        { "symbol": "NBIS", "name": "Nebius Group", "type": "Stock" }
       ]
     },
     {
@@ -60,6 +64,7 @@
         { "symbol": "XLV", "name": "Health Care Select Sector SPDR", "type": "ETF" },
         { "symbol": "LLY", "name": "Eli Lilly", "type": "Stock" },
         { "symbol": "UNH", "name": "UnitedHealth Group", "type": "Stock" },
+        { "symbol": "MRNA", "name": "Moderna", "type": "Stock" },
         { "symbol": "NVO", "name": "Novo Nordisk ADR", "type": "Stock" },
         { "symbol": "ISRG", "name": "Intuitive Surgical", "type": "Stock" },
         { "symbol": "ABBV", "name": "AbbVie", "type": "Stock" }
@@ -70,6 +75,7 @@
       "name": "其他板塊輪動",
       "shortName": "其他板塊",
       "tickers": [
+        { "symbol": "SPCX", "name": "SpaceX", "type": "Stock" },
         { "symbol": "XLF", "name": "Financial Select Sector SPDR", "type": "ETF" },
         { "symbol": "XLE", "name": "Energy Select Sector SPDR", "type": "ETF" },
         { "symbol": "XLI", "name": "Industrial Select Sector SPDR", "type": "ETF" },

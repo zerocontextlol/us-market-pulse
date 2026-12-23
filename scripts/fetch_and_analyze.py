@@ -42,8 +42,9 @@ RSS_FEEDS = [
     ("Fed & 息率", "https://news.google.com/rss/search?q=Federal+Reserve+interest+rate+OR+FOMC+OR+CPI+inflation&hl=en-US&gl=US&ceid=US:en"),
     ("政治 & 外交", "https://news.google.com/rss/search?q=US+tariffs+OR+trade+war+OR+geopolitics+stock+market&hl=en-US&gl=US&ceid=US:en"),
     ("美股大市", "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY,QQQ,^GSPC&region=US&lang=en-US"),
-    ("AI & 晶片", "https://news.google.com/rss/search?q=NVDA+OR+AMD+OR+semiconductor+AI+chips+stock&hl=en-US&gl=US&ceid=US:en"),
-    ("醫療保健", "https://news.google.com/rss/search?q=Eli+Lilly+OR+UnitedHealth+OR+FDA+healthcare+stocks&hl=en-US&gl=US&ceid=US:en"),
+    ("AI & 晶片", "https://news.google.com/rss/search?q=NVDA+OR+AMD+OR+MU+OR+SNDK+OR+MRVL+OR+NBIS+semiconductor+AI+stock&hl=en-US&gl=US&ceid=US:en"),
+    ("醫療保健", "https://news.google.com/rss/search?q=MRNA+OR+Eli+Lilly+OR+UnitedHealth+OR+FDA+healthcare+stocks&hl=en-US&gl=US&ceid=US:en"),
+    ("航太 & SpaceX", "https://news.google.com/rss/search?q=SpaceX+SPCX+stock&hl=en-US&gl=US&ceid=US:en"),
     ("Crypto 相關", "https://news.google.com/rss/search?q=Bitcoin+ETF+IBIT+OR+Coinbase+COIN+OR+MSTR+stock&hl=en-US&gl=US&ceid=US:en"),
 ]
 
