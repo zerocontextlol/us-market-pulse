@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T08:58:04Z",
+    "updatedAtHkt": "2026-12-23 16:58 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "美股大市震盪觀望，地緣關稅憂慮與聯儲局息口去向牽動市場神經",
+    "summary": "截至2026年12月23日休市，美股大市於高位爭持，SPY與QQQ短線雖錄得升幅但面臨回吐壓力，VIX反彈至17.36反映市場避險情緒升溫。宏觀面上，市場關注2027年聯儲局（Fed）的息口去向及通脹數據，加上美國針對AI晶片的出口限制再度燃起中美貿易戰與關稅憂慮。AI巨頭如Anthropic（ANT）因估值及上市後利潤回吐大跌，Crypto相關股份（如MARA、IBIT）同步受壓，資金流向航太衛星（ASTS、ITA）等防守及概念板塊尋求突破。",
+    "spyChangePct": 0.56,
+    "qqqChangePct": 0.19,
+    "topSetup": "ASTS",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T08:47:44Z",
     "updatedAtHkt": "2026-12-23 16:47 HKT",
     "mode": "daily",
