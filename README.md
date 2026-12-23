@@ -16,7 +16,7 @@
   - 常規每小時更新
   - 每日盤前簡報與收市後總結報告（含 Summary、短炒入手價 / Top Profit 止賺位 / 止蝕位 / 風險提示）
 - **雙引擎分析**：
-  - 已設定 `GEMINI_API_KEY` 時自動用 Gemini（預設 `gemini-2.5-flash`）生成結構化繁體中文分析
+  - 已設定 `GEMINI_API_KEY` 時自動用 Gemini（預設 `gemini-3.5-flash-lite`）生成結構化繁體中文分析
   - 未設定 Key 或臨時超額時自動降級至量化規則版（SMA20 / RSI14 / ATR14）
 
 ## 設定步驟（推上 GitHub 後做一次就搞掂）
@@ -36,7 +36,7 @@
 | `DISCORD_ALERT_WEBHOOK_URL` | （可選）分開推播「即時異動警報」去 `#urgent-alerts` | 可選 |
 | `DISCORD_DAILY_WEBHOOK_URL` | （可選）分開推播「每日報告」去 `#daily-summary` | 可選 |
 
-*(可選)* 想轉 Gemini 模型可以喺 **Variables** 分頁加 `GEMINI_MODEL`（例如 `gemini-2.5-flash`）。
+*(可選)* 想轉 Gemini 模型可以喺 **Variables** 分頁加 `GEMINI_MODEL`（例如 `gemini-3.5-flash-lite`）。
 
 ### 3. 測試第一次執行
 1. 打開 Repo → **Actions** → 揀 **US Market Pulse** → 撳 **Run workflow**（揀 `daily` + `force: true`）。
