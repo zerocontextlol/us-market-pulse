@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T11:40:31Z",
+    "updatedAtHkt": "2026-12-23 19:40 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市連升後遇上晶片股回吐及地緣貿易局勢升溫，短線維持高位震盪。",
+    "summary": "美股盤前維持震盪觀望。雖然大市ETF如SPY與QQQ近5日錄得強勁升幅，並企穩在SMA20之上，但市場正消化川普對中國晶片出口法案可能引發貿易戰的警告。同時，聯準會利率路徑及通膨預期繼續主導宏觀氣氛，科技股與AI板塊（如Anthropic相關股份ANT、NBIS）出現明顯回吐壓力，加密貨幣相關股（如MARA、IBIT）亦見沽壓。資金短線轉向國防航太（如ASTS、ITA）及防守板塊尋找避風港，整體交投氣氛轉趨謹慎。",
+    "spyChangePct": 0.56,
+    "qqqChangePct": 0.19,
+    "topSetup": "ASTS",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T10:46:18Z",
     "updatedAtHkt": "2026-12-23 18:46 HKT",
     "mode": "hourly",
