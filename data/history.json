@@ -1,0 +1,15 @@
+[
+  {
+    "updatedAtUtc": "2026-12-23T08:07:20Z",
+    "updatedAtHkt": "2026-12-23 16:07 HKT",
+    "mode": "seed",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "範例快照：GitHub Actions 啟動後將自動更新即時數據",
+    "summary": "美股整體表現偏多樂觀，標普 ETF（SPY）變動 +0.72%，納指 ETF（QQQ）變動 +1.10%，恐慌指數 VIX 報 15.20。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.72,
+    "qqqChangePct": 1.1,
+    "topSetup": "COIN",
+    "engine": "rule-based"
+  }
+]

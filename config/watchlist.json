@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "id": "macro",
+      "name": "大市與宏觀 ETF",
+      "shortName": "大市 ETF",
+      "tickers": [
+        { "symbol": "SPY", "name": "SPDR S&P 500 ETF", "type": "ETF" },
+        { "symbol": "QQQ", "name": "Invesco Nasdaq 100 ETF", "type": "ETF" },
+        { "symbol": "DIA", "name": "SPDR Dow Jones ETF", "type": "ETF" },
+        { "symbol": "IWM", "name": "iShares Russell 2000 ETF", "type": "ETF" },
+        { "symbol": "TLT", "name": "iShares 20+ Year Treasury Bond", "type": "ETF" },
+        { "symbol": "GLD", "name": "SPDR Gold Shares", "type": "ETF" },
+        { "symbol": "^VIX", "name": "CBOE Volatility Index", "type": "Index" }
+      ]
+    },
+    {
+      "id": "mag7",
+      "name": "Mag 7 科技巨頭",
+      "shortName": "Mag 7",
+      "tickers": [
+        { "symbol": "AAPL", "name": "Apple", "type": "Stock" },
+        { "symbol": "MSFT", "name": "Microsoft", "type": "Stock" },
+        { "symbol": "NVDA", "name": "NVIDIA", "type": "Stock" },
+        { "symbol": "AMZN", "name": "Amazon", "type": "Stock" },
+        { "symbol": "GOOGL", "name": "Alphabet", "type": "Stock" },
+        { "symbol": "META", "name": "Meta Platforms", "type": "Stock" },
+        { "symbol": "TSLA", "name": "Tesla", "type": "Stock" }
+      ]
+    },
+    {
+      "id": "ai_semi",
+      "name": "AI 與半導體晶片",
+      "shortName": "AI / 晶片",
+      "tickers": [
+        { "symbol": "SMH", "name": "VanEck Semiconductor ETF", "type": "ETF" },
+        { "symbol": "SOXX", "name": "iShares Semiconductor ETF", "type": "ETF" },
+        { "symbol": "AMD", "name": "AMD", "type": "Stock" },
+        { "symbol": "AVGO", "name": "Broadcom", "type": "Stock" },
+        { "symbol": "TSM", "name": "TSMC ADR", "type": "Stock" },
+        { "symbol": "MU", "name": "Micron Technology", "type": "Stock" }
+      ]
+    },
+    {
+      "id": "crypto",
+      "name": "加密貨幣相關股",
+      "shortName": "Crypto 相關",
+      "tickers": [
+        { "symbol": "IBIT", "name": "iShares Bitcoin Trust ETF", "type": "ETF" },
+        { "symbol": "COIN", "name": "Coinbase Global", "type": "Stock" },
+        { "symbol": "MSTR", "name": "Strategy (MicroStrategy)", "type": "Stock" },
+        { "symbol": "MARA", "name": "MARA Holdings", "type": "Stock" }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "name": "醫療保健",
+      "shortName": "醫療",
+      "tickers": [
+        { "symbol": "XLV", "name": "Health Care Select Sector SPDR", "type": "ETF" },
+        { "symbol": "LLY", "name": "Eli Lilly", "type": "Stock" },
+        { "symbol": "UNH", "name": "UnitedHealth Group", "type": "Stock" },
+        { "symbol": "NVO", "name": "Novo Nordisk ADR", "type": "Stock" },
+        { "symbol": "ISRG", "name": "Intuitive Surgical", "type": "Stock" },
+        { "symbol": "ABBV", "name": "AbbVie", "type": "Stock" }
+      ]
+    },
+    {
+      "id": "sectors",
+      "name": "其他板塊輪動",
+      "shortName": "其他板塊",
+      "tickers": [
+        { "symbol": "XLF", "name": "Financial Select Sector SPDR", "type": "ETF" },
+        { "symbol": "XLE", "name": "Energy Select Sector SPDR", "type": "ETF" },
+        { "symbol": "XLI", "name": "Industrial Select Sector SPDR", "type": "ETF" },
+        { "symbol": "XLK", "name": "Technology Select Sector SPDR", "type": "ETF" },
+        { "symbol": "XLC", "name": "Communication Services SPDR", "type": "ETF" },
+        { "symbol": "XLP", "name": "Consumer Staples SPDR", "type": "ETF" }
+      ]
+    }
+  ],
+  "thresholds": {
+    "etfBigMovePct": 1.8,
+    "stockBigMovePct": 4.2,
+    "vixSpikePct": 8.0,
+    "deltaAlertPct": 1.2,
+    "alertCooldownMinutes": 45
+  }
+}

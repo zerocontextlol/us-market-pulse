@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="美股與 ETF 每日及定時分析儀表板：整合宏觀息率、政治外交新聞、Gemini AI 短炒部署（入手價 / 止賺 / 止蝕）與 Discord 即時警報。" />
+  <title>US Market Pulse｜美股與 ETF 智能監察面板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">MP</div>
+        <div>
+          <h1 class="brand-title">US Market Pulse</h1>
+          <p class="brand-subtitle">美股與 ETF 監察 · Gemini AI · Discord</p>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <div id="marketSessionBadge" class="status-chip status-closed">
+          <span class="status-dot"></span>
+          <span id="marketSessionText">載入中...</span>
+        </div>
+        <div id="engineBadge" class="meta-chip mono">—</div>
+        <button id="refreshBtn" class="icon-btn" type="button" title="重新載入最新數據">
+          重新整理
+        </button>
+      </div>
+    </header>
+
+    <div id="seedBanner" class="notice-banner hidden" role="status">
+      <strong>目前顯示初始化範例資料（Seed Data）</strong>：將 repo 推上 GitHub 並設定
+      <code>GEMINI_API_KEY</code> 與 <code>DISCORD_WEBHOOK_URL</code> Secrets 後，執行 GitHub Actions 即會自動更新即時行情與 AI 報告。
+    </div>
+
+    <div id="alertStrip" class="alert-strip hidden" role="alert">
+      <div class="alert-strip-title">異動警報</div>
+      <div id="alertStripList" class="alert-strip-list"></div>
+    </div>
+
+    <main class="main-content">
+      <!-- Executive Summary -->
+      <section class="summary-section" aria-label="每日市況總結">
+        <div class="summary-card">
+          <div class="summary-top">
+            <div>
+              <div class="section-eyebrow">
+                <span id="updatedAtText">最後更新：—</span>
+                <span class="sep">·</span>
+                <span id="etTimeText">—</span>
+              </div>
+              <h2 id="analysisHeadline" class="summary-headline">載入市場分析中...</h2>
+            </div>
+            <div id="sentimentPill" class="sentiment-pill sentiment-neutral">
+              <span id="sentimentLabel">—</span>
+            </div>
+          </div>
+          <p id="analysisSummary" class="summary-body"></p>
+          <div class="summary-grid">
+            <div class="summary-box">
+              <h3>宏觀與新聞焦點</h3>
+              <ul id="keyDriversList" class="clean-list"></ul>
+            </div>
+            <div class="summary-box">
+              <h3>板塊輪動重點</h3>
+              <ul id="sectorHighlightsList" class="clean-list"></ul>
+            </div>
+          </div>
+          <div class="risk-row">
+            <span class="risk-label">風險提示</span>
+            <span id="riskWatchText" class="risk-text">—</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benchmark KPI Strip -->
+      <section class="kpi-section" aria-label="大市指標">
+        <div id="kpiGrid" class="kpi-grid"></div>
+      </section>
+
+      <!-- Navigation Tabs -->
+      <nav class="tab-bar" role="tablist" aria-label="分析分頁">
+        <button id="tabSetups" class="tab-btn active" role="tab" aria-selected="true" data-tab="setups">
+          短炒部署
+        </button>
+        <button id="tabMarkets" class="tab-btn" role="tab" aria-selected="false" data-tab="markets">
+          板塊報價
+        </button>
+        <button id="tabNews" class="tab-btn" role="tab" aria-selected="false" data-tab="news">
+          宏觀新聞
+        </button>
+        <button id="tabHistory" class="tab-btn" role="tab" aria-selected="false" data-tab="history">
+          歷史報告
+        </button>
+      </nav>
+
+      <!-- Tab: Short-Term Setups -->
+      <section id="panel-setups" class="tab-panel active" role="tabpanel" aria-labelledby="tabSetups">
+        <div class="panel-header">
+          <div>
+            <h2>短炒候選名單</h2>
+            <p class="panel-desc">結合新聞催化、20 日均線、RSI14 與 ATR14 波幅計算嘅參考入手價、Top Profit 止賺位與止蝕位。</p>
+          </div>
+        </div>
+        <div id="setupsGrid" class="setups-grid"></div>
+      </section>
+
+      <!-- Tab: Sector Quotes -->
+      <section id="panel-markets" class="tab-panel" role="tabpanel" aria-labelledby="tabMarkets">
+        <div class="panel-header markets-controls">
+          <div id="categoryFilterBar" class="filter-bar"></div>
+          <div class="search-wrap">
+            <input id="tickerSearch" class="search-input" type="search" placeholder="搜尋代號或名稱（例如 NVDA, LLY）" aria-label="搜尋股票或 ETF" />
+          </div>
+        </div>
+        <div id="quotesGrid" class="quotes-grid"></div>
+      </section>
+
+      <!-- Tab: Macro & News -->
+      <section id="panel-news" class="tab-panel" role="tabpanel" aria-labelledby="tabNews">
+        <div class="panel-header">
+          <div>
+            <h2>財經 / 息率 / 政治外交新聞</h2>
+            <p class="panel-desc">優先顯示涉及 FOMC、加/減息、通脹、關稅及地緣風險嘅焦點報道。</p>
+          </div>
+          <div id="newsFilterBar" class="filter-bar"></div>
+        </div>
+        <div id="newsList" class="news-list"></div>
+      </section>
+
+      <!-- Tab: History -->
+      <section id="panel-history" class="tab-panel" role="tabpanel" aria-labelledby="tabHistory">
+        <div class="panel-header">
+          <div>
+            <h2>過往報告紀錄</h2>
+            <p class="panel-desc">自動保留最近 60 份每日/定時分析快照，方便回顧市場情緒與短炒部署表現。</p>
+          </div>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>免責聲明：本頁面及 Discord 推播之數據與 AI 分析僅供學習與參考，<strong>並不構成任何投資建議</strong>。市場有風險，請自行做好風險管理及止蝕。</p>
+      <p class="footer-meta">Powered by GitHub Pages · GitHub Actions · Gemini API · Discord Webhook</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
