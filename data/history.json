@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T22:44:48Z",
+    "updatedAtHkt": "2026-12-24 06:44 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹數據頑固兼中美晶片戰陰霾浮現，科技股受壓但Crypto與防守板塊見資金輪動",
+    "summary": "今日美股盤後市場受熱通脹數據（CPI/PCE 顯示價格上行壓力）及特朗普警告中國晶片出口法案可能引發貿易戰影響，納指與AI晶片相關 ETF（SMH、SOXX）顯著回落。SPY 與 QQQ 表現分化，VIX 回落至15.68。資金由高估值半導體及晶片股（如 MRVL、AMD、ARM）流出，轉向 Crypto 相關標的（如 IBIT、MSTR）及防守與能源板塊（XLE、XLF）進行短線避險與輪動。",
+    "spyChangePct": 0.4,
+    "qqqChangePct": -0.11,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T22:37:32Z",
     "updatedAtHkt": "2026-12-24 06:37 HKT",
     "mode": "hourly",

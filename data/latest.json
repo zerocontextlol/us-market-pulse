@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T22:37:32Z",
-  "updatedAtHkt": "2026-12-24 06:37 HKT",
-  "mode": "hourly",
+  "updatedAtUtc": "2026-12-23T22:44:48Z",
+  "updatedAtHkt": "2026-12-24 06:44 HKT",
+  "mode": "daily",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-23 17:37 EST"
+    "etTime": "2026-12-23 17:44 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -218,7 +218,7 @@
       "prevClose": 269.62,
       "changePct": 1.34,
       "change5dPct": 8.92,
-      "dayHigh": 273.3,
+      "dayHigh": 273.33,
       "dayLow": 270.01,
       "sma20": 257.17,
       "rsi14": 60.4,
@@ -362,11 +362,11 @@
       "prevClose": 399.79,
       "changePct": -0.04,
       "change5dPct": 14.41,
-      "dayHigh": 400.68,
+      "dayHigh": 400.58,
       "dayLow": 384.0,
       "sma20": 341.07,
       "rsi14": 72.5,
-      "atr14": 18.26,
+      "atr14": 18.25,
       "volRatio": 0.49,
       "trend": "偏強超買"
     },
@@ -479,6 +479,24 @@
       "trend": "上升趨勢"
     },
     {
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "type": "Stock",
+      "categoryId": "ai_semi",
+      "categoryName": "AI / 晶片",
+      "price": 231.83,
+      "prevClose": 230.67,
+      "changePct": 0.5,
+      "change5dPct": 21.71,
+      "dayHigh": 232.39,
+      "dayLow": 223.88,
+      "sma20": 196.54,
+      "rsi14": 74.5,
+      "atr14": 10.72,
+      "volRatio": 0.59,
+      "trend": "偏強超買"
+    },
+    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "type": "Stock",
@@ -578,7 +596,7 @@
       "prevClose": 96.83,
       "changePct": 1.45,
       "change5dPct": 8.78,
-      "dayHigh": 98.43,
+      "dayHigh": 98.44,
       "dayLow": 95.19,
       "sma20": 98.97,
       "rsi14": 42.4,
@@ -885,7 +903,7 @@
       "changePct": -13.01,
       "change5dPct": 24.28,
       "dayHigh": 31.13,
-      "dayLow": 28.39,
+      "dayLow": 28.4,
       "sma20": 26.89,
       "rsi14": 46.5,
       "atr14": 2.74,
@@ -1058,10 +1076,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Wed, 23 Dec 2026 11:00:34 GMT",
+      "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Wed, 23 Dec 2026 10:09:50 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1071,15 +1089,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
       "source": "Yahoo! Finance Canada",
       "published": "Tue, 22 Dec 2026 17:40:55 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 23 Dec 2026 10:09:50 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1130,7 +1139,7 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "IBIT Price Forecast: $26.71, $28.92 Target as ETF Outflows Slow - TradingNEWS",
+      "title": "IBIT ETF Holds $26.71 as Bitcoin ETF Outflows Slow; Close Above $27.17 Opens $28.92 - TradingNEWS",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbF9XeGZqZC1STV80d0NrSkZiRFRmM1BFQWNmMkN3aHpYa0xjY0lGM2txLW1uNWNfVVpvOEh0RGFVRWVWVHBpV0E3Rmc5Z29nX3dzWVFjcU9vVF9aeUwzQ0N5ZkJYZmR0S3NFY2VuNUlja19XM3VrTF85c3FEOWlac1JrMVZwOTJ0S0JHWHkxYkNzREdid1lDNHNrbDBleFpLM2RNR1pqTkJwUUV5TlQyaTdBMk9Xc21DS2JuNVlSd20xdw?oc=5",
       "source": "TradingNEWS",
       "published": "Wed, 23 Dec 2026 21:31:33 GMT",
@@ -1214,7 +1223,16 @@
       "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
       "source": "WSJ",
-      "published": "Wed, 23 Dec 2026 19:12:00 GMT",
+      "published": "Wed, 23 Dec 2026 22:08:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "US and China Agree to Extend Trade Truce by Six Months - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazNpalJpR3hUcFBYcGo5M01ZTndHTUs5aTl3cVhqU2JDMl8wSDJWSlk5SzZnVGhiOEl2c0o5S2RvQWRDSmZvWTk2UE5QbDlTcWtWMkhHb0NFOHNRejc0SjVxV3pELWE0TFhHWTZuQlM5blRjbkxsdEFCQlk4TThlWFY0RzYxaWNtc3Y1RjVkZ01iZ3p3VlU0RDJHeks5dDZuT2JwdC1VdzdiNlZw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 23 Dec 2026 21:36:41 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1335,18 +1353,18 @@
   ],
   "analysis": {
     "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹黏性與地緣晶片禁令夾擊，AI晶片回吐而Crypto回暖",
-    "summary": "美國11月核心通脹高企加強聯儲局2027年加息預期，加上特朗普關稅與晶片出口法案引發貿易戰憂慮，拖累美股大市表現。資金在盤後出現明顯板塊輪動，AI/晶片股（如 SMH、MRVL、ARM）受壓重挫，單日錄得 3% 至 6% 唔等跌幅；相反，Crypto相關資產（如 IBIT、MSTR）受惠資金短暫換手而逆市反彈。VIX 急跌至 15.68 但短線宏觀變數未除，操作上宜嚴控倉位、保持靈活。",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹數據頑固兼中美晶片戰陰霾浮現，科技股受壓但Crypto與防守板塊見資金輪動",
+    "summary": "今日美股盤後市場受熱通脹數據（CPI/PCE 顯示價格上行壓力）及特朗普警告中國晶片出口法案可能引發貿易戰影響，納指與AI晶片相關 ETF（SMH、SOXX）顯著回落。SPY 與 QQQ 表現分化，VIX 回落至15.68。資金由高估值半導體及晶片股（如 MRVL、AMD、ARM）流出，轉向 Crypto 相關標的（如 IBIT、MSTR）及防守與能源板塊（XLE、XLF）進行短線避險與輪動。",
     "keyDrivers": [
-      "美國11月CPI等通脹指標偏黏，市場定價聯儲局2027年維持加息路徑",
-      "特朗普擬推行激進關稅及新AI晶片出口限制，引發中美貿易戰與供應鏈憂慮",
-      "資金由前期急升嘅AI晶片股獲利回吐，流向落後嘅Crypto與防守/價值板塊"
+      "美國通脹數據高企，市場預期 Fed 利率路徑維持緊縮，債市與大市受壓",
+      "特朗普警告中國晶片出口法案及關稅政策，拖累 SMH 及半導體股顯著回調",
+      "加密貨幣相關概念（IBIT、MSTR）逆市走強，吸引部分風險偏好資金"
     ],
     "sectorHighlights": [
-      "Crypto相關板塊（強勢回彈）：IBIT與MSTR錄得超5%升幅，短線有資金低吸博反彈",
-      "AI / 晶片板塊（重挫回吐）：SMH、SOXX、MRVL及ARM受政策與沽壓拖累，錄得接近3%至6%顯著跌幅",
-      "其他板塊輪動：醫療生科（如 LLY、MRNA）及能源板塊（XLE）相對展現韌性"
+      "最強板塊：Crypto 相關（IBIT +5.54%, MSTR +5.92%），受惠盤面短線資金回流炒作",
+      "最弱板塊：AI / 晶片（MRVL -5.90%, ARM -4.87%, AMD -3.43%），受貿易戰憂慮及高檔獲利回吐拖累",
+      "其他輪動：能源與金融（XLE +1.64%, XLF +1.04%）展現防守韌性"
     ],
     "shortTermSetups": [
       {
@@ -1356,40 +1374,12 @@
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$26.20 - $26.70",
-        "topProfit": "$28.80",
-        "stopLoss": "$25.00",
+        "topProfit": "$29.00",
+        "stopLoss": "$24.90",
         "riskReward": "1 : 1.7",
         "timeframe": "1-5 個交易日",
-        "thesis": "RSI偏低（27.3）超賣反彈，盤後強勢漲逾5%，短期有動能挑戰SMA20（$28.77）附近阻力。",
-        "invalidation": "若失守 $25.00 支撐則代表跌勢持續，應果斷止損。"
-      },
-      {
-        "symbol": "QQQ",
-        "name": "Invesco QQQ ETF",
-        "category": "大市 ETF",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$670.00 - $677.20",
-        "topProfit": "$695.00",
-        "stopLoss": "$655.00",
-        "riskReward": "1 : 1.5",
-        "timeframe": "3-7 個交易日",
-        "thesis": "科技股受晶片股拖累微跌，但5日累積升幅仍強，關注於SMA20（$652.11）上方尋找Support回穩機會。",
-        "invalidation": "若跌穿 $655.00 且量比放大，顯示科技板塊調整加深。"
-      },
-      {
-        "symbol": "MRNA",
-        "name": "Moderna",
-        "category": "醫療 / 生科",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$248.00 - $253.00",
-        "topProfit": "$275.00",
-        "stopLoss": "$233.00",
-        "riskReward": "1 : 1.5",
-        "timeframe": "2-5 個交易日",
-        "thesis": "5日表現強勢（+15.3%），企穩SMA20（$239.88）之上，資金轉入醫療板塊作防守兼具爆發力。",
-        "invalidation": "若跌穿 $233.00 或 ATR14 下軌即告形態破壞。"
+        "thesis": "RSI 處於偏低水平（27.3），今日強勢反彈 +5.54%，量比配合，短線具備超跌反彈動能。",
+        "invalidation": "若跌穿 $24.90 或跌破近期支持位則顯示買盤消散"
       },
       {
         "symbol": "XLE",
@@ -1397,16 +1387,44 @@
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$61.00 - $61.54",
+        "entryZone": "$60.80 - $61.50",
         "topProfit": "$63.50",
-        "stopLoss": "$60.00",
-        "riskReward": "1 : 1.6",
+        "stopLoss": "$59.80",
+        "riskReward": "1 : 1.8",
+        "timeframe": "1-5 個交易日",
+        "thesis": "通脹頑固帶動油價與能源板塊走強，突破 SMA20 ($60.61)，短線資金避險首選。",
+        "invalidation": "失守 SMA20 且跌穿 $59.80"
+      },
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$155.00 - $160.00",
+        "topProfit": "$175.00",
+        "stopLoss": "$150.00",
+        "riskReward": "1 : 2.5",
         "timeframe": "3-7 個交易日",
-        "thesis": "油價高企推動通脹憂慮，同時帶動能源板塊走強，突破SMA20（$60.61）後呈穩步上升軌道。",
-        "invalidation": "若跌回 $60.00 以下並失守20天線，多頭邏輯失效。"
+        "thesis": "單日大跌 -5.90% 但 5d 升幅仍有 10.34%，接近 SMA20 ($152.88) 尋求強力 Support。",
+        "invalidation": "放量跌穿 SMA20 及 $150 關口"
+      },
+      {
+        "symbol": "XLF",
+        "name": "Financial Select Sector SPDR Fund",
+        "category": "其他板塊",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$55.00 - $55.50",
+        "topProfit": "$57.00",
+        "stopLoss": "$54.20",
+        "riskReward": "1 : 1.6",
+        "timeframe": "1-5 個交易日",
+        "thesis": "企穩 SMA20 ($55.35) 上方，板塊輪動下防守力較強，適合穩健部署。",
+        "invalidation": "失守 $54.20 ATR 下限"
       }
     ],
-    "riskWatch": "須密切留意特朗普後續關於晶片法案與關稅的正式行政命令，以及通脹數據對聯儲局利率路徑的實質影響，慎防VIX從低位（15.68）突然抽升。",
+    "riskWatch": "需密切留意中美貿易戰及晶片出口限制之進一步消息，加上通脹數據頑固可能令 Fed 利率預期持續牽動大市神經，高估值科技股波動性仍然偏高。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
