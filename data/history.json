@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T13:57:10Z",
+    "updatedAtHkt": "2026-12-23 21:57 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "美股盤前承壓震盪，中美貿易戰憂慮與2027年加息預期成焦點",
+    "summary": "今日盤前美股受地緣政治及宏觀貨幣政策夾擊。川普警告晶片出口限制恐引發大型貿易戰，加上中國考慮稀土出口禁令，拖累部分AI晶片股（如ANT、NBIS）回落。聯準會（Fed）2027年利率動向及通膨數據備受關注，聯準會近期重啟加息預期令市場情緒轉趨審慎。資金在防守性板塊與強勢科技股之間輪動，VIX微升至17.22，短線操作宜控制倉位，留意Key Support及關稅後續發展。",
+    "spyChangePct": 0.56,
+    "qqqChangePct": 0.19,
+    "topSetup": "ASTS",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T13:30:07Z",
     "updatedAtHkt": "2026-12-23 21:30 HKT",
     "mode": "daily",
