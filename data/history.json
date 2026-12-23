@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T20:59:02Z",
+    "updatedAtHkt": "2026-12-24 04:59 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "晶片股受地緣政治與出口管制憂慮拖累回吐，大市高位震盪",
+    "summary": "美股開市中，大市 ETF 如 SPY 與 QQQ 表現分化，VIX 大幅回落至 15.86。然而，由於市場憂慮中美晶片出口管制法案可能引發貿易戰，加上最新 11 月 PCE 通脹按年升 3.8% 顯示黏性持續，令聯儲局 2027 年息率路徑受關注。資金明顯由 AI 晶片股（如 SMH、SOXX、MRVL、ARM 顯著下挫）流出，轉入能源、金融及加密貨幣相關股份尋求短線機會，整體市況偏向謹慎防守。",
+    "spyChangePct": 0.42,
+    "qqqChangePct": -0.05,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T20:12:25Z",
     "updatedAtHkt": "2026-12-24 04:12 HKT",
     "mode": "check",
