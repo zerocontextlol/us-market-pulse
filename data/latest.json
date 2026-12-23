@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-23T22:44:48Z",
-  "updatedAtHkt": "2026-12-24 06:44 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2026-12-23T23:35:23Z",
+  "updatedAtHkt": "2026-12-24 07:35 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-23 17:44 EST"
+    "etTime": "2026-12-23 18:35 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1076,20 +1076,20 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 23 Dec 2026 10:09:50 GMT",
+      "title": "Trump says chip export control bill could ignite a trade war - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTZROWtwWFY4bGZ3QkN0VVV5NVJ1X0FMS1Ntb2NYWlRZV2pOLVB2OFMya2Y3WDdJckNoM3c1YklNVVpvWUxFZ2txck9leXZwaUthZXJBZU10SElVUUpTbmJkWXpyRE1XSG9ieTJYZGVob1lNalJsRGxLQ2o5RXNTY0JaSlBNdWR2bHlqZ09VR1VVZG5zMHQzdG05QzFRSXZINUZZekxYT19DZWJuZDBSMVl1SUNCUG05?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 11:13:45 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "Tue, 22 Dec 2026 17:40:55 GMT",
-      "sentiment": "bearish",
+      "category": "美股大市",
+      "title": "Does FDL Protect Your Stocks In A Crash?",
+      "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 22:58:33 +0000",
+      "sentiment": "neutral",
       "urgent": true
     },
     {
@@ -1166,19 +1166,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Strategy and Crypto-Linked Stocks Rise Overnight - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkpheFJFbmJqLTJHN3hqY09mQS1YRkpmYjlZZFdmbXQyS0xQeVBXeUt6OG01azNJVmxaWDlpMkdFM3hMU0F5TmhFQ2FXVXpUNzVrdkZPLURHTDVXY3JoTmFjaTNoNDBtNFg0LXBSZFNfa19NOEdiMWRfdG95MzZvbC1NaGMxLXMzaGR6UEJyZlR5RXdaYjI5ZG90VjVidVJfTkpZNndmYlpVa29pVVdUdVJxZm9ya3NmejdwczZYcnJadw?oc=5",
-      "source": "Benzinga",
-      "published": "Wed, 23 Dec 2026 05:00:06 GMT",
+      "title": "Bitcoin ETF short interest hits record high as bearish bets rise - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORExoQmdZZjhIaE9rWDdMbkU5bGo5a0hpM25MdGNQdEFQV1BjZThUdW9idlhDMElacjlTdFZtb3p6ZkxjWjJ0RWJwdjdZVTNQZWZkc09rNUNpQVBUblV3d2taUFRoVm9JblNFVGRFMDFmQmx3MXZ3UE1iYXphRUZCeTJPeWRPQk1jVGxILVc3Tm91NDVWR3hyVXpuajgtdWc5SVlNSA?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 21 Dec 2026 13:55:20 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "Crypto 相關",
-      "title": "Bitcoin ETF short interest hits record high as bearish bets rise - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORExoQmdZZjhIaE9rWDdMbkU5bGo5a0hpM25MdGNQdEFQV1BjZThUdW9idlhDMElacjlTdFZtb3p6ZkxjWjJ0RWJwdjdZVTNQZWZkc09rNUNpQVBUblV3d2taUFRoVm9JblNFVGRFMDFmQmx3MXZ3UE1iYXphRUZCeTJPeWRPQk1jVGxILVc3Tm91NDVWR3hyVXpuajgtdWc5SVlNSA?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Mon, 21 Dec 2026 13:55:20 GMT",
+      "title": "Strategy and Crypto-Linked Stocks Rise Overnight - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkpheFJFbmJqLTJHN3hqY09mQS1YRkpmYjlZZFdmbXQyS0xQeVBXeUt6OG01azNJVmxaWDlpMkdFM3hMU0F5TmhFQ2FXVXpUNzVrdkZPLURHTDVXY3JoTmFjaTNoNDBtNFg0LXBSZFNfa19NOEdiMWRfdG95MzZvbC1NaGMxLXMzaGR6UEJyZlR5RXdaYjI5ZG90VjVidVJfTkpZNndmYlpVa29pVVdUdVJxZm9ya3NmejdwczZYcnJadw?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 23 Dec 2026 05:00:06 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1211,29 +1211,47 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Trump and Congress Might Be Stumbling Into a China Trade War. Which Stocks Could Get Hurt. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1JpVUh4TVhGMWZscE0ydF9CNG5JVnkzWFlaV1dyNENzVE1IcmZOWnRxOFk5RFVSaUV1WXRsUGt6Yk5Jd1JjZXRYWFFuWm9IS3JSOTY1dl8tdTlQcmVfOEZ6Wjc0blVLTUZ6Q3ZzZlQxQzdhVFR5Zy1UQXZ3WURUamNJeTZ0VVBzdEd6WkJwZFlqY2tXQmc?oc=5",
-      "source": "Barron's",
-      "published": "Wed, 23 Dec 2026 21:53:00 GMT",
+      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 23 Dec 2026 12:58:00 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 23 Dec 2026 22:08:00 GMT",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 23 Dec 2026 09:57:33 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
+      "source": "MarketWatch",
+      "published": "Wed, 23 Dec 2026 22:03:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "US and China Agree to Extend Trade Truce by Six Months - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazNpalJpR3hUcFBYcGo5M01ZTndHTUs5aTl3cVhqU2JDMl8wSDJWSlk5SzZnVGhiOEl2c0o5S2RvQWRDSmZvWTk2UE5QbDlTcWtWMkhHb0NFOHNRejc0SjVxV3pELWE0TFhHWTZuQlM5blRjbkxsdEFCQlk4TThlWFY0RzYxaWNtc3Y1RjVkZ01iZ3p3VlU0RDJHeks5dDZuT2JwdC1VdzdiNlZw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Wed, 23 Dec 2026 21:36:41 GMT",
-      "sentiment": "neutral",
+      "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
+      "source": "Fox Business",
+      "published": "Wed, 23 Dec 2026 12:21:00 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Why Did SharkNinja Stock Fall?",
+      "link": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 23 Dec 2026 22:52:23 +0000",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1264,24 +1282,6 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Is The GARP ETF Riskier Than The S&P 500?",
-      "link": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 20:40:05 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Is It Too Late To Buy The RSPT Tech ETF?",
-      "link": "https://www.trefis.com/stock/rspt/articles/638118/is-it-too-late-to-buy-the-rspt-tech-etf/2026-12-23?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 20:30:03 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOWlUWlhwRmI4bXNROU9mZXRUN3hfenFKVk81NldtbFNCTF9qbGx0Mlg2SjZ5WUM5MFA0MzF5Y09SVG9yMVZGLTVkN0lKM2lWblVVcC13RXlFRkRuQ0dzRldlSm9kYmlj?oc=5",
@@ -1301,11 +1301,11 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here's What the Gift Means for Shareholders - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNY3FzWmp4QnRxMWY3cHlyX2dVZ2Q3Z2tSWElSUEpzeEk3WmpLOGhtamk5WFBSR2F2MERsT3A2STRrR2pIN1RscS1xRGI1OHhTNEF2TWRwUGdFZXpkN3VCMkJ0VHdnRjktLTFBQUdoYkFzMXlwUDU5ZkllVS15R1RRc2Q2eUVNMXV1RDBXV1JxQWQ1bkh6U0JvT0lValFwNWZrRzFoM2lJWkN5MTdrbk9xMDRfZmZvSjdEVmhicEZSd29hN3hpV2F2OTItbGZhZ0YycDNDSUpwa2E1OUNGaXRSeGtESkVkTlRTTl9xWUpUc25XbE1VaHRGUnpyZk1TMkV5RGFrcg?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Wed, 23 Dec 2026 18:53:00 GMT",
-      "sentiment": "bullish",
+      "title": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMkl6cVMtVVVFTlN4Vmhmcmo4MUZmb1Qyekt6aGlZaUNKdktXYkdFaHAta0Fmc1dOaUxMejJkSjFvMFRrRHRsSi1nLW1IQXVEb19nUWRwYUk3d3FNdWJpUGVNay1ub240amI1SXY0aFNUdHpEbzFFcm1VVF9rMmU2aG1LaUgycFNzOU85Z3poZVVyam1BRXc?oc=5",
+      "source": "Nasdaq",
+      "published": "Wed, 23 Dec 2026 09:50:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1354,17 +1354,17 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "通脹數據頑固兼中美晶片戰陰霾浮現，科技股受壓但Crypto與防守板塊見資金輪動",
-    "summary": "今日美股盤後市場受熱通脹數據（CPI/PCE 顯示價格上行壓力）及特朗普警告中國晶片出口法案可能引發貿易戰影響，納指與AI晶片相關 ETF（SMH、SOXX）顯著回落。SPY 與 QQQ 表現分化，VIX 回落至15.68。資金由高估值半導體及晶片股（如 MRVL、AMD、ARM）流出，轉向 Crypto 相關標的（如 IBIT、MSTR）及防守與能源板塊（XLE、XLF）進行短線避險與輪動。",
+    "headline": "晶片股受地緣政治壓力回吐，大市高位整固，資金局部流向Crypto與防守板塊。",
+    "summary": "今日美股受特朗普警告晶片出口管制法案恐引發貿易戰影響，AI/晶片股（如SMH、MRVL、ARM）顯著受壓回吐。宏觀面上，美國通脹數據持續頑固（Sticky Inflation），令市場對Fed未來息率路徑保持警惕。大市ETF表現分化，標普500（SPY）與道指（DIA）微升，但科技股納指（QQQ）略軟。資金短線由高位AI晶片流出，轉入Crypto相關股（如IBIT、MSTR）及部分防守/能源板塊，VIX急跌後在15.68低位徘徊，反映市場觀望氣氛濃厚，短線操作宜控制倉位。",
     "keyDrivers": [
-      "美國通脹數據高企，市場預期 Fed 利率路徑維持緊縮，債市與大市受壓",
-      "特朗普警告中國晶片出口法案及關稅政策，拖累 SMH 及半導體股顯著回調",
-      "加密貨幣相關概念（IBIT、MSTR）逆市走強，吸引部分風險偏好資金"
+      "特朗普警告晶片出口管制恐觸發中美貿易戰，拖累半導體與AI硬件股表現。",
+      "美國通脹數據高企（Sticky Inflation），市場憂慮Fed 2027年息率路徑及宏觀壓力的滯後影響。",
+      "Crypto相關資產（IBIT、MSTR）逆市獲資金追捧，展現強勁短線反彈韌性。"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關（IBIT +5.54%, MSTR +5.92%），受惠盤面短線資金回流炒作",
-      "最弱板塊：AI / 晶片（MRVL -5.90%, ARM -4.87%, AMD -3.43%），受貿易戰憂慮及高檔獲利回吐拖累",
-      "其他輪動：能源與金融（XLE +1.64%, XLF +1.04%）展現防守韌性"
+      "最強板塊與原因：Crypto相關板塊（IBIT、MSTR）受比特幣ETF及相關股份買盤推動，單日錄得逾5%強勁反彈。",
+      "最弱板塊與原因：AI / 晶片板塊（SMH、MRVL、ARM）受貿易戰憂慮及出口限制新聞打擊，捱沽最重。",
+      "其他值得留意輪動：能源（XLE）與傳統工業板塊展現抗跌力，資金呈局部高低位輪動跡象。"
     ],
     "shortTermSetups": [
       {
@@ -1374,57 +1374,71 @@
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$26.20 - $26.70",
-        "topProfit": "$29.00",
-        "stopLoss": "$24.90",
-        "riskReward": "1 : 1.7",
+        "topProfit": "$28.50",
+        "stopLoss": "$25.50",
+        "riskReward": "1 : 2.2",
         "timeframe": "1-5 個交易日",
-        "thesis": "RSI 處於偏低水平（27.3），今日強勢反彈 +5.54%，量比配合，短線具備超跌反彈動能。",
-        "invalidation": "若跌穿 $24.90 或跌破近期支持位則顯示買盤消散"
+        "thesis": "短線資金回流Crypto板塊，IBIT放量大漲突破短線阻力，動能有望延續挑戰前高。",
+        "invalidation": "若失守 $25.50 支撐則短線勢頭轉弱"
       },
       {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
-        "category": "其他板塊",
+        "symbol": "AMZN",
+        "name": "Amazon",
+        "category": "Mag 7",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$60.80 - $61.50",
-        "topProfit": "$63.50",
-        "stopLoss": "$59.80",
-        "riskReward": "1 : 1.8",
+        "entryZone": "$270.00 - $273.50",
+        "topProfit": "$285.00",
+        "stopLoss": "$263.00",
+        "riskReward": "1 : 1.9",
         "timeframe": "1-5 個交易日",
-        "thesis": "通脹頑固帶動油價與能源板塊走強，突破 SMA20 ($60.61)，短線資金避險首選。",
-        "invalidation": "失守 SMA20 且跌穿 $59.80"
+        "thesis": "Mag 7中相對強勢，股價企穩SMA20上方並錄得穩健升幅，RSI處於60.4健康水平。",
+        "invalidation": "若失守 $263.00 或跌穿 SMA20 需即時止損"
       },
       {
         "symbol": "MRVL",
-        "name": "Marvell Technology",
+        "name": "Marvell",
         "category": "AI / 晶片",
         "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$155.00 - $160.00",
+        "entryZone": "$158.00 - $164.50",
         "topProfit": "$175.00",
-        "stopLoss": "$150.00",
-        "riskReward": "1 : 2.5",
+        "stopLoss": "$152.00",
+        "riskReward": "1 : 1.6",
         "timeframe": "3-7 個交易日",
-        "thesis": "單日大跌 -5.90% 但 5d 升幅仍有 10.34%，接近 SMA20 ($152.88) 尋求強力 Support。",
-        "invalidation": "放量跌穿 SMA20 及 $150 關口"
+        "thesis": "受行業負面消息拖累單日急回5.9%，但靠近SMA20（$152.88）附近有望出現超賣反彈。",
+        "invalidation": "跌穿 $152.00 顯示下行趨勢加劇"
       },
       {
-        "symbol": "XLF",
-        "name": "Financial Select Sector SPDR Fund",
+        "symbol": "XLE",
+        "name": "Energy Select Sector SPDR",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$55.00 - $55.50",
-        "topProfit": "$57.00",
-        "stopLoss": "$54.20",
-        "riskReward": "1 : 1.6",
+        "entryZone": "$61.00 - $61.60",
+        "topProfit": "$63.50",
+        "stopLoss": "$60.00",
+        "riskReward": "1 : 1.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "企穩 SMA20 ($55.35) 上方，板塊輪動下防守力較強，適合穩健部署。",
-        "invalidation": "失守 $54.20 ATR 下限"
+        "thesis": "通脹升溫背景下油價支撐能源股，XLE逆市造好，走勢穩定並企穩SMA20上方。",
+        "invalidation": "若失守 $60.00 支撐位"
+      },
+      {
+        "symbol": "SPCX",
+        "name": "SpaceX Related / Aerospace",
+        "category": "航太 / 衛星",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$152.00 - $155.00",
+        "topProfit": "$165.00",
+        "stopLoss": "$146.50",
+        "riskReward": "1 : 1.8",
+        "timeframe": "1-5 個交易日",
+        "thesis": "航太板塊近期強勢，RSI 66 顯示買盤動能充沛，回調即為吸納機會。",
+        "invalidation": "跌破 $146.50 或 20天線則形態破壞"
       }
     ],
-    "riskWatch": "需密切留意中美貿易戰及晶片出口限制之進一步消息，加上通脹數據頑固可能令 Fed 利率預期持續牽動大市神經，高估值科技股波動性仍然偏高。",
+    "riskWatch": "須密切留意特朗普針對晶片出口管制法案的最新言論及貿易戰發展，同時通脹數據（Sticky Inflation）對聯儲局未來利率路徑的潛在壓力亦不容忽視。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
