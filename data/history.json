@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-23T22:24:09Z",
+    "updatedAtHkt": "2026-12-24 06:24 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹黏性與晶片關稅陰霾夾擊，美股高位震盪、AI半導體板塊回吐",
+    "summary": "截至2026年12月23日盤後，大市在通脹數據偏高及聯儲局2027年息率預期受壓下表現分化，SPY靠穩而QQQ微跌，VIX顯著回落至15.68。政治面因特朗普晶片法案與關稅警告引發貿易戰擔憂，拖累SMH、SOXX及MRVL、ARM等AI晶片股顯著向下。資金轉向Crypto相關股份（IBIT、MSTR）及傳統板塊防守，整體市場短線處於高位消化消息期。",
+    "spyChangePct": 0.4,
+    "qqqChangePct": -0.11,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T20:59:02Z",
     "updatedAtHkt": "2026-12-24 04:59 HKT",
     "mode": "check",
