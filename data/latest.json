@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-24T03:47:57Z",
-  "updatedAtHkt": "2026-12-24 11:47 HKT",
+  "updatedAtUtc": "2026-12-24T04:51:02Z",
+  "updatedAtHkt": "2026-12-24 12:51 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-23 22:47 EST"
+    "etTime": "2026-12-23 23:51 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -332,24 +332,6 @@
       "rsi14": 65.2,
       "atr14": 12.11,
       "volRatio": 0.85,
-      "trend": "上升趨勢"
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "type": "Stock",
-      "categoryId": "ai_semi",
-      "categoryName": "AI / 晶片",
-      "price": 487.62,
-      "prevClose": 475.64,
-      "changePct": 2.52,
-      "change5dPct": 7.3,
-      "dayHigh": 490.21,
-      "dayLow": 467.4,
-      "sma20": 450.08,
-      "rsi14": 49.5,
-      "atr14": 32.27,
-      "volRatio": 0.55,
       "trend": "上升趨勢"
     },
     {
@@ -1075,21 +1057,12 @@
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Trump warns China chip export bill could spark trade war - report (SPY) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRThVTnhDemw1UkZCT3Q4N1BtRFNNR1JUemFxa0t3dGE4bWRtUTFoN0pvbGx6M1lob29nRERmSW0tczBRT3ozR2xiWW9TSTBidDVwdFhSZm5GQzMwZ2NGWExBQnh3YkZfa0ZiTVZLZkJZSkFENkJrem8wQ3VDQU8wUEpxeVJWTk0tQ2FTVTFJbTVGckQ5U3pvSjdCbnc1blR1YzlPbnRB?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 23 Dec 2026 10:09:50 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Taking stock of the trade war: Here’s where things stand as Trump’s 50% auto tariffs loom - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaThNTDJwS2JrV2JzYjdJcEk3TlJEcXliOEY4UnJXUzRGYUFaRGtGVnM2SklTVmYwTWQwV0RIalA3TXdGQ2xScUhNZEk4XzRVT3FKUnV2bF9JejJpblNONXpCT0xxMDdZSzd1SVZ3UlZIZ2dhOWlrY3NOZkhWVi0ySFUxQQ?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "published": "Tue, 22 Dec 2026 17:40:55 GMT",
-      "sentiment": "bearish",
+      "category": "美股大市",
+      "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
+      "link": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 24 Dec 2026 04:26:00 +0000",
+      "sentiment": "bullish",
       "urgent": true
     },
     {
@@ -1238,11 +1211,29 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "Super Micro Rises 4% as Trump Warns Chip Export Bill Risks “A Serious Trade War” - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHZqUnhwN1FPM0ctc3dqdFpVYmZIWlAtWHJVY3hVYVk3M01zTFRuUUFDYmdVMEVjRlFLWWJXN2RQVnZSbjRtWTVLX3VvY2JGc2Y5aU1VQU95SDlzYW0zZ0Iyc25Bcnkxc09GdUlUQzlmS1RGbnV6WmJWdm5jX3g1cVl0OUxhMVp4UWJ0cXdiU1RPXzVI?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 20:15:24 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "The U.S.-China Trade Truce Has Been Extended. These Stocks Still Face Risks. - Barron's",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1JpVUh4TVhGMWZscE0ydF9CNG5JVnkzWFlaV1dyNENzVE1IcmZOWnRxOFk5RFVSaUV1WXRsUGt6Yk5Jd1JjZXRYWFFuWm9IS3JSOTY1dl8tdTlQcmVfOEZ6Wjc0blVLTUZ6Q3ZzZlQxQzdhVFR5Zy1UQXZ3WURUamNJeTZ0VVBzdEd6WkJwZFlqY2tXQmc?oc=5",
       "source": "Barron's",
       "published": "Wed, 23 Dec 2026 22:31:00 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 23 Dec 2026 19:40:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1273,20 +1264,11 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Update: Wall Street Advances Following US-China Trade Truce Extension",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-following-us-214531400.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 23 Dec 2026 21:45:31 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
-      "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnVZQ09rdG9lcGUwMmg0VExIckFpWjNGLWNjQzlVM1J4ZkdLQWg1NGFfS05yT0lfYVJRRFl6Y2NpZlZfaXdtUFpBcjN0Y1l0czBqZWRqcnREd2Q5YnNfZnFpMU1zZlMyeVdsLW9rYXVySW9WYzVHdjNUaUVPSDlBeklhSXFFRTRpUmlNTGZZNUxaNmd3ZmFQM0ZCNXNNSzg?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 02:56:00 GMT",
+      "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajVvNHJMTDZkU2ZabjRoOEgtN1JURUtjZkxXZVNJT1hjaUJ5Zl9qLXFvRlVBRk5aQ1NmTlFjNXBEcnJuMGRxbmNkdHd3QXZpOUxVTnBrVk04Q195TnFTWUdscnQ2NjIxTkFRMGtqbFRIMHdLRzBrVkk5N0FlNVJNM01oQ0dnZnQ0WTAyV2wwbWs3UERPNVZoWXp3TUc3UHhycWdoVjdXT3FqU2VDbjU3cXh6aEpDOTZBdmItZGc3SngwOXk0SFBnOU0yZnBlRmEwYl9rR0g2RVVuUE5SWUYtU0YxTmlQVURWSW1NQ0F3ZldDcUU5TGRSaUZWMl9DY2c?oc=5",
+      "source": "Stocktwits",
+      "published": "Thu, 24 Dec 2026 03:02:38 GMT",
       "sentiment": "bullish",
       "urgent": false
     },
@@ -1301,11 +1283,11 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Not SpaceX. Not Rocket Lab. The Space Stock I'd Buy With $1,000 Right Now. - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMkl6cVMtVVVFTlN4Vmhmcmo4MUZmb1Qyekt6aGlZaUNKdktXYkdFaHAta0Fmc1dOaUxMejJkSjFvMFRrRHRsSi1nLW1IQXVEb19nUWRwYUk3d3FNdWJpUGVNay1ub240amI1SXY0aFNUdHpEbzFFcm1VVF9rMmU2aG1LaUgycFNzOU85Z3poZVVyam1BRXc?oc=5",
-      "source": "Nasdaq",
-      "published": "Wed, 23 Dec 2026 09:50:00 GMT",
-      "sentiment": "neutral",
+      "title": "Elon Musk Gifted $1.5 Billion of SpaceX Stock for Trump Accounts. Today SPCX Is Gaining 5%. Here’s What the Gift Means for Shareholders - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3ZfWE5wQWZ3RWlBLVRhazVSMlN6c2RDc09TSmIyb2lHNXc2cDA3SktVeVBzRmtQOFJ5NVJHSVNYMWpPQVB5LXNWVFhSOHhVOHplaTRHMFR4Mk5qX0JKcU5GZFV5eUdsQ0xXbXVCbzRMc3YtYXFlSTlObW5nenp2QlQ5VWhTRWs4MEh2OU1n?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 18:53:59 GMT",
+      "sentiment": "bullish",
       "urgent": false
     }
   ],
@@ -1354,91 +1336,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市連升後遇上晶片法案與通脹黏性隱憂，短線高位震盪觀望",
-    "summary": "美股大市近期連錄升幅，SPY與QQQ 5天升幅顯著，但VIX回落至15.68反映市場避險情緒暫緩。宏觀上，美國通脹數據持續展現黏性，市場預期Fed在2027年維持加息路徑，配合特朗普對晶片出口法案及關稅政策的警告，為科技股帶來回調壓力。資金在板塊間快速輪動，AI晶片股如ANT、SNDK、ARM及VRT錄得較大回吐，而防守性板塊與部分工業、通訊服務板塊（如XLC、XLI）相對硬淨，投資者宜控制注碼並關注Support位表現。",
+    "headline": "大市連升後遇黏性通脹與晶片政策陰霾，短線轉趨高位震盪",
+    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ連升5日後升勢放緩。宏觀面上，美國最新通脹數據維持黏性，市場預期Fed於2027年維持利率路徑，加上特朗普對晶片法案與出口政策表態引發外交及板塊震盪（ANT、SNDK、ARM等顯著回吐），VIX急跌至15.68。資金在AI晶片、Crypto及航太板塊間快速輪動，短線大市面臨高位回調壓力，建議逢高控制倉位、嚴守Support位。",
     "keyDrivers": [
-      "美國通脹數據持穩但高於目標，聯儲局2027年加息預期升溫",
-      "特朗普警告晶片出口法案及關稅風險，引发AI晶片及相關硬體回吐",
-      "VIX跌破20至15.68，市場氣氛由恐慌轉為高位消化獲利"
+      "美國通脹數據持續展現黏性，影響Fed 2027年利率預期",
+      "特朗普對晶片法案與關稅之言論，拖累部分AI晶片股顯著回吐",
+      "VIX暴跌至15.68，市場波動風險暫緩但避險情緒仍存"
     ],
     "sectorHighlights": [
-      "最強板塊：通訊服務 (XLC) 與 航太防衛 (ITA)，受惠資金避險輪動及強勁5日動能。",
-      "最弱板塊：AI / 晶片硬體支援股，受ANT（-7.17%）、VRT（-6.85%）等獲利回吐拖累。",
-      "其他值得留意輪動：Crypto相關資產（如IBIT）波動加劇，短線資金博弈明顯。"
+      "最強板塊：航太 / 衛星（ITA +1.32%，LMT +0.95%）受國防需求與資金流入支撐",
+      "最弱板塊：AI / 晶片（ANT -7.17%、SNDK -6.00%）受政經政策不明朗及高位回吐打擊",
+      "其他值得留意輪動：Crypto相關（IBIT +5.22%）反彈，醫療生科板塊防守性浮現"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "QQQ",
-        "name": "納指100 ETF",
-        "category": "大市 ETF",
-        "direction": "WATCH",
-        "confidence": "中高",
-        "entryZone": "$670.00 - $677.26",
-        "topProfit": "$700.00",
-        "stopLoss": "$653.72",
-        "riskReward": "1 : 1.7",
-        "timeframe": "3-7 個交易日",
-        "thesis": "技術面企穩SMA20之上，5日升幅強勁，若能在現價附近築底有望挑戰前高。",
-        "invalidation": "失守SMA20（$653.72）"
-      },
       {
         "symbol": "NVDA",
         "name": "NVIDIA",
         "category": "Mag 7",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$138.00 - $140.81",
-        "topProfit": "$150.00",
-        "stopLoss": "$130.00",
-        "riskReward": "1 : 2.1",
-        "timeframe": "2-5 個交易日",
-        "thesis": "雖然板塊受壓，但NVDA逆市升4.36%，交投活躍，短線資金有重新流入龙头跡象。",
-        "invalidation": "跌穿$130.00重要Support"
-      },
-      {
-        "symbol": "XLV",
-        "name": "醫療保健 ETF",
-        "category": "醫療 / 生科",
-        "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$178.50 - $179.76",
-        "topProfit": "$185.00",
-        "stopLoss": "$175.50",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-10 個交易日",
-        "thesis": "大市高位震盪下，防守性板塊如醫療保健吸引避險資金，RSI處於合理區間等待補漲。",
-        "invalidation": "跌穿$175.50"
+        "entryZone": "$138.00 - $140.80",
+        "topProfit": "$152.00",
+        "stopLoss": "$132.00",
+        "riskReward": "1 : 2.5",
+        "timeframe": "3-7 個交易日",
+        "thesis": "雖然板塊受壓，但NVDA逆市升4.36%，重返SMA20（$137.90）之上，展現強勢抗跌力，短線有望挑戰上方Resistance。",
+        "invalidation": "若跌穿SMA20（$137.90）或ATR下限（$132.00）則圖表走壞"
       },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
-        "direction": "WATCH",
+        "direction": "LONG",
         "confidence": "中",
         "entryZone": "$25.80 - $26.59",
-        "topProfit": "$28.92",
-        "stopLoss": "$24.20",
+        "topProfit": "$28.90",
+        "stopLoss": "$24.50",
         "riskReward": "1 : 1.9",
         "timeframe": "2-5 個交易日",
-        "thesis": "單日反彈逾5%，RSI偏低顯示超賣後修復，企穩後有望上試$28.92阻力位。",
-        "invalidation": "跌破$24.20"
+        "thesis": "RSI處於26.9超賣區，單日急彈5.22%，低位有資金撈底，配合比特幣相關ETF成交活躍，博技術性反彈修復。",
+        "invalidation": "失守近期低位或跌穿$24.50"
       },
       {
         "symbol": "ITA",
-        "name": "美國航太國防 ETF",
+        "name": "iShares U.S. Aerospace & Defense ETF",
         "category": "航太 / 衛星",
         "direction": "LONG",
-        "confidence": "高",
+        "confidence": "中高",
         "entryZone": "$74.50 - $75.31",
-        "topProfit": "$78.00",
-        "stopLoss": "$72.41",
-        "riskReward": "1 : 1.8",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治消息頻出，國防板塊續強並企穩於SMA20（$72.41）之上，抗跌力極高。",
-        "invalidation": "跌穿SMA20（$72.41）"
+        "topProfit": "$78.50",
+        "stopLoss": "$73.00",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-8 個交易日",
+        "thesis": "穩步企穩於SMA20（$72.41）上方，RSI處於55.5健康水平，資金轉入防守兼備之國防板塊避險。",
+        "invalidation": "跌穿SMA20（$72.41）支撐"
+      },
+      {
+        "symbol": "XLF",
+        "name": "Financial Select Sector SPDR Fund",
+        "category": "其他板塊",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$55.00 - $55.52",
+        "topProfit": "$57.20",
+        "stopLoss": "$54.20",
+        "riskReward": "1 : 1.7",
+        "timeframe": "3-6 個交易日",
+        "thesis": "5日升幅近5%，企穩SMA20（$55.31）之上，利率環境維持下金融股表現相對穩健，適合逢低吸納。",
+        "invalidation": "跌破ATR14下限與$54.20"
       }
     ],
-    "riskWatch": "需高度防範華盛頓關於晶片法案與關稅的政策突發新聞，以及通脹數據黏性對利率預期的進一步擾動，同時留意VIX自低位反彈的風險。",
+    "riskWatch": "黏性通脹數據可能令聯儲局（Fed）政策維持緊縮，加上特朗普對晶片政策及關稅言論隨時引發科技股板塊劇烈波動，VIX低位反彈風險不容忽視。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

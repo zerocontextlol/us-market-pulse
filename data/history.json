@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T04:51:02Z",
+    "updatedAtHkt": "2026-12-24 12:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市連升後遇黏性通脹與晶片政策陰霾，短線轉趨高位震盪",
+    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ連升5日後升勢放緩。宏觀面上，美國最新通脹數據維持黏性，市場預期Fed於2027年維持利率路徑，加上特朗普對晶片法案與出口政策表態引發外交及板塊震盪（ANT、SNDK、ARM等顯著回吐），VIX急跌至15.68。資金在AI晶片、Crypto及航太板塊間快速輪動，短線大市面臨高位回調壓力，建議逢高控制倉位、嚴守Support位。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "NVDA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T03:47:57Z",
     "updatedAtHkt": "2026-12-24 11:47 HKT",
     "mode": "hourly",
