@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T22:41:33Z",
+    "updatedAtHkt": "2026-12-25 06:41 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪偏淡",
+    "headline": "PCE通脹黏性升溫加息預期，Crypto反彈但大市遇阻",
+    "summary": "最新PCE通脹數據顯示美國通脹持續有黏性，市場對聯儲局（Fed）2027年再度加息的憂慮升溫，美債（TLT）與黃金（GLD）受壓，VIX顯著回落至14.82。大市指數如SPY、QQQ微升，但AI晶片股普遍回調。同時，Crypto相關標的如IBIT與MSTR錄得強勁反彈，資金在不同板塊間快速輪動，短線操作需警惕利率路徑帶來的宏觀波動。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T22:09:11Z",
     "updatedAtHkt": "2026-12-25 06:09 HKT",
     "mode": "check",
