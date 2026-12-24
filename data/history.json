@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T02:48:24Z",
+    "updatedAtHkt": "2026-12-24 10:48 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市連升後遇上通脹與關稅陰霾，VIX急跌但板塊分化加劇",
+    "summary": "美股近期展現不俗韌性，SPY與QQQ在5天內錄得逾5%升幅，VIX更大幅回落至15.68。然而，宏觀面上美國黏性通脹持續，令FOMC在2027年的Rate Hikes預期升溫；加上特朗普警告對華晶片出口限制法案恐引發Trade War，為AI及晶片股增添不確定性。資金在板塊間輪動，防守與高增長股份表現交織，短線操作宜保持審慎，嚴控Risk/Reward比例。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "QQQ",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T01:57:44Z",
     "updatedAtHkt": "2026-12-24 09:57 HKT",
     "mode": "hourly",
