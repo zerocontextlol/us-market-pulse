@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T21:20:11Z",
+    "updatedAtHkt": "2026-12-25 05:20 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎震盪",
+    "headline": "通脹數據推高加息預期，大市造好但潛藏宏觀壓力",
+    "summary": "最新PCE通脹數據維持頑固，引發市場對聯儲局（Fed）進一步加息嘅憂慮，債市受壓，而美股在大型科技股及Crypto概念（如MSTR、IBIT）造好帶動下仍然逆市上升。VIX大跌近5.5%至14.82，反映市場恐慌情緒短暫消退，但通脹陰霾與中美晶片貿易摩擦仍然係後市潛在隱憂，資金呈現高位輪動。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T19:55:09Z",
     "updatedAtHkt": "2026-12-25 03:55 HKT",
     "mode": "check",
