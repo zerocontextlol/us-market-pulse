@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T08:02:14Z",
+    "updatedAtHkt": "2026-12-24 16:02 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹頑固牽動聯儲局減息預期，美股高位震盪AI股強勢",
+    "summary": "美國最新通脹數據維持頑固，市場憂慮Fed政策走向，同時特朗普對晶片出口法案之言論為中美關係增添變數。大市近期反彈後於休市前夕表現反覆，SPY與QQQ普遍企穩SMA20上方。板塊方面，AI晶片與科技股展現韌性，ANT及NVDA等領漲，但宏觀利率與地緣政治風險令短線投資者保持審慎，資金呈現輪動狀態。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T06:57:02Z",
     "updatedAtHkt": "2026-12-24 14:57 HKT",
     "mode": "hourly",
