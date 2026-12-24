@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-24T19:55:09Z",
-  "updatedAtHkt": "2026-12-25 03:55 HKT",
+  "updatedAtUtc": "2026-12-24T20:38:30Z",
+  "updatedAtHkt": "2026-12-25 04:38 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2026-12-24 14:55 EST"
+    "etTime": "2026-12-24 15:38 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -20,7 +20,7 @@
       "prevClose": 734.44,
       "changePct": 0.79,
       "change5dPct": 3.27,
-      "dayHigh": 740.46,
+      "dayHigh": 740.47,
       "dayLow": 736.28,
       "sma20": 720.7,
       "rsi14": 56.6,
@@ -182,11 +182,11 @@
       "prevClose": 460.21,
       "changePct": 1.4,
       "change5dPct": 6.25,
-      "dayHigh": 466.84,
+      "dayHigh": 466.79,
       "dayLow": 462.58,
       "sma20": 456.63,
       "rsi14": 56.6,
-      "atr14": 13.44,
+      "atr14": 13.43,
       "volRatio": 0.26,
       "trend": "上升趨勢"
     },
@@ -273,7 +273,7 @@
       "changePct": -0.13,
       "change5dPct": 4.65,
       "dayHigh": 399.41,
-      "dayLow": 393.03,
+      "dayLow": 393.0,
       "sma20": 385.5,
       "rsi14": 42.8,
       "atr14": 17.2,
@@ -314,6 +314,24 @@
       "rsi14": 53.6,
       "atr14": 6.75,
       "volRatio": 0.29,
+      "trend": "上升趨勢"
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "type": "Stock",
+      "categoryId": "ai_semi",
+      "categoryName": "AI / 晶片",
+      "price": 157.05,
+      "prevClose": 152.91,
+      "changePct": 2.71,
+      "change5dPct": 14.22,
+      "dayHigh": 161.87,
+      "dayLow": 154.52,
+      "sma20": 126.47,
+      "rsi14": 67.1,
+      "atr14": 11.82,
+      "volRatio": 0.55,
       "trend": "上升趨勢"
     },
     {
@@ -381,7 +399,7 @@
       "changePct": -1.41,
       "change5dPct": -11.59,
       "dayHigh": 783.12,
-      "dayLow": 755.34,
+      "dayLow": 755.28,
       "sma20": 744.08,
       "rsi14": 53.7,
       "atr14": 55.59,
@@ -398,7 +416,7 @@
       "prevClose": 87.32,
       "changePct": 0.17,
       "change5dPct": -9.41,
-      "dayHigh": 91.51,
+      "dayHigh": 91.5,
       "dayLow": 86.44,
       "sma20": 90.49,
       "rsi14": 36.4,
@@ -489,10 +507,10 @@
       "changePct": -1.5,
       "change5dPct": -4.06,
       "dayHigh": 187.08,
-      "dayLow": 183.35,
+      "dayLow": 183.42,
       "sma20": 171.92,
       "rsi14": 62.6,
-      "atr14": 10.95,
+      "atr14": 10.94,
       "volRatio": 0.34,
       "trend": "上升趨勢"
     },
@@ -974,11 +992,11 @@
       "prevClose": 168.57,
       "changePct": 0.65,
       "change5dPct": 4.02,
-      "dayHigh": 169.99,
+      "dayHigh": 169.98,
       "dayLow": 168.37,
       "sma20": 165.92,
       "rsi14": 49.3,
-      "atr14": 2.85,
+      "atr14": 2.84,
       "volRatio": 0.32,
       "trend": "上升趨勢"
     },
@@ -997,7 +1015,7 @@
       "sma20": 161.34,
       "rsi14": 58.1,
       "atr14": 4.61,
-      "volRatio": 0.27,
+      "volRatio": 0.28,
       "trend": "上升趨勢"
     },
     {
@@ -1058,19 +1076,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 23 Dec 2026 22:00:38 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
       "category": "Fed & 息率",
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Virginia Business",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXFUNjFwZk5DWWQ5dlNuVjNLcmhoekdfMGJnVFhkNFNoNUNQVHllVHpCODk2UzJqRWJNZXVMb3FxZzhtbnMwZFNKamVNeWdZMFA2Z013SjZEM2N4ZWxTVHZrSEViMkQtRTJ4dEIxZVh3dEVBX2VUOEJnclUwdF9wdHFwal9MLUhjc05hTVcyVkI5UQ?oc=5",
-      "source": "Virginia Business",
-      "published": "Wed, 23 Dec 2026 21:05:12 GMT",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1157,10 +1175,10 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
-      "source": "AP News",
-      "published": "Wed, 23 Dec 2026 14:52:00 GMT",
+      "title": "Fed’s preferred inflation metric held steady in November - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRlZFSGRtd0Zkang4eHU5aHlBaEM5ODJIQ3F5Mi1BU1dvRUxKTXZ0bFU4ZURoV19ObVVoRnZVekxvNy1Wam9BcGJncS1OZEZrWUZGaWFPcFR2aGU4aVNoNVR3TkNKTnQ5MHBjSEZERTMwd9IBd0FVX3lxTE5Rc0xERHVXNVRES09BSm1lX1ByZ1ZSQkFXdm1WRE93VHBCRXAtaGFOTkNCbjhZYWFjbGdwN0hzMVZjVHVFSmpsQXo5ZDJjaS0wczVOYXhVclBqanZpeFdiTHVaZkpjc0s1eTZxR1hDNmN1OXotT0sw?oc=5",
+      "source": "The Hill",
+      "published": "Wed, 23 Dec 2026 13:41:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1175,47 +1193,47 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
       "source": "WSJ",
-      "published": "Wed, 23 Dec 2026 12:58:00 GMT",
+      "published": "Thu, 24 Dec 2026 00:28:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 24 Dec 2026 19:41:31 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Rare Earth Stocks Sink As Trump, Congress Head To Showdown Over China - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzh0T0VhOGRESG1IRW9BeVRLTjVtUEYzTEdhQTRwYXNtaFRrMXBwX1ZCaV9WWHJ0dkwwcmd3SW15ZW14SXFLbFlkRWFTVFBmOTdrSUxCTU1MOEN3d2lrTHJTV3Z6MFRWNG40RE4wVnN2SHlhcFlxakxuZGxDQldwdlVQRENHN2Y5UFU0NjQ4LVVGS1RqTWdWMm8xZHFQVHBxZ0VELWdGVnl2Zy1RaGc?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Thu, 24 Dec 2026 14:40:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 24 Dec 2026 16:44:37 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "title": "Tech leads stocks higher as Trump weighs China trade risks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVlQeEVEdWVtbTJ2M1pkQ084NHB1ak1BX012bzNtVjRxR2pLTXY3RVhfS1NPODNFa3BlY3NuM1Y0Y3ZiWC1qT0I0U3NhWjVDcDJhRkZ3RUkyOW9xRFpMYW5RWVJGY2VySXNBY1k5TnhUOC1nSTB5QmsxbUo3dEVtaWZvMVRjd2FYZXBUR09ibHlfSlJFc2tOa09OMGZ5V3hab0hfQ0FpTlM?oc=5",
       "source": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 17:12:09 GMT",
+      "published": "Wed, 23 Dec 2026 21:12:12 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
-      "source": "Fox Business",
-      "published": "Wed, 23 Dec 2026 12:21:00 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "The U.S.-China Trade Truce Has Been Extended. These Stocks Still Face Risks. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1JpVUh4TVhGMWZscE0ydF9CNG5JVnkzWFlaV1dyNENzVE1IcmZOWnRxOFk5RFVSaUV1WXRsUGt6Yk5Jd1JjZXRYWFFuWm9IS3JSOTY1dl8tdTlQcmVfOEZ6Wjc0blVLTUZ6Q3ZzZlQxQzdhVFR5Zy1UQXZ3WURUamNJeTZ0VVBzdEd6WkJwZFlqY2tXQmc?oc=5",
-      "source": "Barron's",
-      "published": "Wed, 23 Dec 2026 22:31:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "U.S. Stock Futures Gain on U.S.-China Trade Truce Extension - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFhnQXZqU243dEJOVUFLbEUxV0VSaDR4SzE3azdxZF9nY2YyUXBkOFhBZ2xLWU9jejNodU5rcEtQeGQ3eHB3ekNiTFNndmZJX2Q5Smx4MHZyZDQ4bEozbzZHcThvYURnT0FGZFR4YjJtRHRfb2poTWdxYkxtVUwzZ3hDM1RnNWJpWGNoQjVNNWNwaXJDbFg3Qk9XNmgyNEFRZkcw?oc=5",
-      "source": "Barchart.com",
-      "published": "Thu, 24 Dec 2026 11:27:33 GMT",
-      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1224,6 +1242,24 @@
       "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 24 Dec 2026 18:19:47 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "The Stock Market's 3 Biggest Risks Heading Into 2027 -- and How Investors Can Prepare",
+      "link": "https://www.fool.com/investing/2026/12/24/the-stock-market-s-3-biggest-risks-heading-into-2027-and-how-investors-can-prepare/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 24 Dec 2026 20:10:01 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
+      "link": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 24 Dec 2026 19:41:47 +0000",
       "sentiment": "bullish",
       "urgent": false
     },
@@ -1243,24 +1279,6 @@
       "source": "美股大市",
       "published": "Thu, 24 Dec 2026 19:02:12 +0000",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 18:45:06 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 18:35:13 +0000",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
