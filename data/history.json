@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T01:57:44Z",
+    "updatedAtHkt": "2026-12-24 09:57 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性困擾聯儲局，加上晶片法案陰霾致科技股回吐",
+    "summary": "美國最新通脹數據顯示黏性持續，市場對2027年加息預期升溫，加上特朗普警告晶片出口法案或引發中美貿易戰，拖累納指及晶片板塊（SMH、SOXX）顯著受壓。NVDA及AMD等重磅AI股錄得明顯回調。資金短線流向能源（XLE）及防守型資產，整體大市於假期前夕呈震盪回吐格局，VIX急跌後投資者需提防潛在政策面波動。",
+    "spyChangePct": -0.38,
+    "qqqChangePct": -1.3,
+    "topSetup": "AMZN",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T00:52:39Z",
     "updatedAtHkt": "2026-12-24 08:52 HKT",
     "mode": "hourly",
