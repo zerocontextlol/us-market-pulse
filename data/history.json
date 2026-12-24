@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T22:09:11Z",
+    "updatedAtHkt": "2026-12-25 06:09 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "PCE通脹黏性強化聯儲局加息預期，大市於高位審慎震盪",
+    "summary": "最新PCE通脹數據顯示物價壓力持續，市場對Fed未來加息及維持高利率的憂慮升溫，配合特朗普擬簽署晶片出口限制法案，增添地緣貿易變數。大市ETF雖延續近期反彈，但VIX回落至14.82暗示市場或過於鬆懈。資金在科技股與防守板塊間輪動，Crypto概念股如IBIT及MSTR受短線資金追捧展現異動，整體策略宜保持靈活，嚴控注碼。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T21:20:11Z",
     "updatedAtHkt": "2026-12-25 05:20 HKT",
     "mode": "check",
