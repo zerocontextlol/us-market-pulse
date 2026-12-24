@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T09:49:55Z",
+    "updatedAtHkt": "2026-12-24 17:49 HKT",
+    "mode": "hourly",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "大市 偏多樂觀：SPY +0.79% / QQQ +1.21% / VIX 15.61",
+    "summary": "美股整體表現偏多樂觀，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +1.21%，恐慌指數 VIX 報 15.61。 目前偵測到 6 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-24T08:54:54Z",
     "updatedAtHkt": "2026-12-24 16:54 HKT",
     "mode": "hourly",
