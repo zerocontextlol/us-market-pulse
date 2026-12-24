@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T22:47:54Z",
+    "updatedAtHkt": "2026-12-25 06:47 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "美股平安夜造好但PCE通脹升溫引發加息憂慮，VIX回落短線觀望氣氛濃。",
+    "summary": "聖誕節前夕市場受中美貿易戰暫停消息支持，三大指數偏強震盪，SPY及QQQ企穩SMA20上方。然而，最新PCE通脹數據黏性高，市場對聯儲局（Fed）2027年再度加息的預期升溫，導致黃金受壓、TLT偏弱。VIX大跌逾5%至14.82，反映恐慌情緒暫緩，資金在大型科網股（Mag 7）與加密貨幣相關股份（如IBIT、MSTR、COIN）之間輪動，短線高位震盪加劇，需慎防利率預期反撲。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T22:41:33Z",
     "updatedAtHkt": "2026-12-25 06:41 HKT",
     "mode": "hourly",

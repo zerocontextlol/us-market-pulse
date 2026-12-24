@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-24T22:41:33Z",
-  "updatedAtHkt": "2026-12-25 06:41 HKT",
-  "mode": "hourly",
+  "updatedAtUtc": "2026-12-24T22:47:54Z",
+  "updatedAtHkt": "2026-12-25 06:47 HKT",
+  "mode": "daily",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-24 17:41 EST"
+    "etTime": "2026-12-24 17:47 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1061,7 +1061,7 @@
       "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
       "source": "Barron's",
-      "published": "Wed, 23 Dec 2026 15:29:28 GMT",
+      "published": "Wed, 23 Dec 2026 15:44:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1193,15 +1193,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 17:12:09 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
       "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill - WSJ",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
       "source": "WSJ",
@@ -1220,11 +1211,20 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "The U.S.-China Trade Truce Has Been Extended. These Stocks Still Face Risks. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa1JpVUh4TVhGMWZscE0ydF9CNG5JVnkzWFlaV1dyNENzVE1IcmZOWnRxOFk5RFVSaUV1WXRsUGt6Yk5Jd1JjZXRYWFFuWm9IS3JSOTY1dl8tdTlQcmVfOEZ6Wjc0blVLTUZ6Q3ZzZlQxQzdhVFR5Zy1UQXZ3WURUamNJeTZ0VVBzdEd6WkJwZFlqY2tXQmc?oc=5",
-      "source": "Barron's",
-      "published": "Wed, 23 Dec 2026 22:31:00 GMT",
+      "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGhvcTlIZUdpdEREUDVqeldzVnY2OFJib1BxRDdiWGx4NlF5WVh5SzZRcXd3djZwRzRfZk91dzJTeDdkU21LclRNajYxU3dXTGs3S21iLWZ0emFZb0UxZkJ0NklOREl0TkM3SzV5QlNWeDZoOThwS2tjekt2QVU2LVdPVVR1bUl4VDVidzZrYTZXcm5hV0pmRmV6Sk45bVREd185SUNFVjBtYS1KajdIZl9XSUtNNmhBeWg5ZGtHRmNYVjA?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 24 Dec 2026 01:16:27 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 24 Dec 2026 16:44:37 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1328,18 +1328,18 @@
   ],
   "analysis": {
     "sentiment": "cautious",
-    "sentimentLabel": "震盪偏淡",
-    "headline": "PCE通脹黏性升溫加息預期，Crypto反彈但大市遇阻",
-    "summary": "最新PCE通脹數據顯示美國通脹持續有黏性，市場對聯儲局（Fed）2027年再度加息的憂慮升溫，美債（TLT）與黃金（GLD）受壓，VIX顯著回落至14.82。大市指數如SPY、QQQ微升，但AI晶片股普遍回調。同時，Crypto相關標的如IBIT與MSTR錄得強勁反彈，資金在不同板塊間快速輪動，短線操作需警惕利率路徑帶來的宏觀波動。",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "美股平安夜造好但PCE通脹升溫引發加息憂慮，VIX回落短線觀望氣氛濃。",
+    "summary": "聖誕節前夕市場受中美貿易戰暫停消息支持，三大指數偏強震盪，SPY及QQQ企穩SMA20上方。然而，最新PCE通脹數據黏性高，市場對聯儲局（Fed）2027年再度加息的預期升溫，導致黃金受壓、TLT偏弱。VIX大跌逾5%至14.82，反映恐慌情緒暫緩，資金在大型科網股（Mag 7）與加密貨幣相關股份（如IBIT、MSTR、COIN）之間輪動，短線高位震盪加劇，需慎防利率預期反撲。",
     "keyDrivers": [
-      "PCE通脹數據高企，加劇市場對Fed 2027年加息及維持高息環境的擔憂",
-      "美中貿易休戰期延長，紓緩全球供應鏈及稀土板塊憂慮",
-      "Crypto相關資產（IBIT、MSTR、COIN）短線大幅反彈帶動投機情緒"
+      "美國最新PCE通脹數據顯示黏性仍高，加劇市場對Fed 2027年進一步加息的憂慮",
+      "中美貿易休兵延長及晶片法案相關消息提振風險偏好，美股平安夜窄幅偏強",
+      "加密貨幣相關資產如IBIT、MSTR、COIN迎來資金追捧，展現強勁短線動能"
     ],
     "sectorHighlights": [
-      "Crypto相關：受幣圈氣氛帶動及IBIT、MSTR強勢反彈，成為今日資金焦點",
-      "AI / 晶片：整體板塊相對滯後，SMH與SOXX微跌，部分資金轉流入Anthropic概念股（如ANT）",
-      "醫療 / 生科：防守型板塊如XLV、LLY錄得溫和升幅，反映資金避險需求仍在"
+      "最強板塊：Crypto 相關（受資金情緒刺激，IBIT +5.36%、MSTR +7.31% 表現搶眼）",
+      "最弱板塊：AI / 晶片（受川普晶片政策不確定性與獲利回吐影響，SMH、SOXX、AMD偏軟）",
+      "其他值得留意輪動：航太防衛（ITA/LMT受惠政策題材）與生科板塊（LLY獲資金低吸）"
     ],
     "shortTermSetups": [
       {
@@ -1349,57 +1349,57 @@
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$27.50 - $28.10",
-        "topProfit": "$30.00",
+        "topProfit": "$30.50",
         "stopLoss": "$26.80",
-        "riskReward": "1 : 2.2",
+        "riskReward": "1 : 2.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日反彈超5%，短線momentum強勁，企穩SMA20上方，有望測試上方阻力。",
-        "invalidation": "若跌穿 $26.50 則形態失效"
+        "thesis": "單日大漲逾5%，突破近排悶局，量比回升至0.78x，短線momentum強勁，有望延續強勢挑戰近期阻力。",
+        "invalidation": "若跌穿 $26.50 或失守 SMA20（$28.12）則作罷。"
       },
       {
-        "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF",
-        "category": "大市 ETF",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$735.00 - $740.00",
-        "topProfit": "$755.00",
-        "stopLoss": "$728.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "2-5 個交易日",
-        "thesis": "RSI處於56中性偏強，VIX回落有利大市維持震盪偏好，伺機回測Support吸納。",
-        "invalidation": "失守 $720.70（SMA20）轉為看淡"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic Concept",
-        "category": "AI / 晶片",
+        "symbol": "MSFT",
+        "name": "微軟",
+        "category": "Mag 7",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$152.00 - $157.00",
-        "topProfit": "$175.00",
-        "stopLoss": "$145.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-3 個交易日",
-        "thesis": "5日累計升幅達14.22%，市場情緒熱烈，動能延續至近高位區間。",
-        "invalidation": "跌穿 $140.00 顯示追高動力消退"
+        "entryZone": "$462.00 - $466.60",
+        "topProfit": "$488.00",
+        "stopLoss": "$450.00",
+        "riskReward": "1 : 1.9",
+        "timeframe": "3-7 個交易日",
+        "thesis": "Mag 7 中表現相對穩健，5日累積升幅逾6%，企穩 SMA20（$456.63）上方，RSI處於56.6健康水平。",
+        "invalidation": "跌穿 SMA20 支撐（約 $456）即判定失效。"
       },
       {
-        "symbol": "GLD",
-        "name": "SPDR Gold Shares",
-        "category": "大市 ETF",
-        "direction": "HEDGE",
-        "confidence": "中低",
-        "entryZone": "$330.00 - $332.50",
-        "topProfit": "$342.00",
-        "stopLoss": "$326.00",
+        "symbol": "LLY",
+        "name": "禮來",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$1335.00 - $1350.00",
+        "topProfit": "$1400.00",
+        "stopLoss": "$1305.00",
         "riskReward": "1 : 1.7",
-        "timeframe": "3-7 個交易日",
-        "thesis": "受加息憂慮影響金價連續受壓，但RSI跌至37.4超賣區，短線有技術性反彈需求作對沖。",
-        "invalidation": "若失守 $325.00 跌勢加劇"
+        "timeframe": "2-5 個交易日",
+        "thesis": "RSI14 處於 27.3 超賣區，股價小幅反彈 1.55%，具備防守性質之餘有技術性回歸 SMA20（$1369.58）的需求。",
+        "invalidation": "若跌破 $1295 則代表超賣尋底未完。"
+      },
+      {
+        "symbol": "LMT",
+        "name": "洛歇馬丁",
+        "category": "航太 / 衛星",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$618.00 - $624.79",
+        "topProfit": "$648.00",
+        "stopLoss": "$605.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "1-5 個交易日",
+        "thesis": "5日累升逾7%，板塊資金流向正面，突破 SMA20（$609.15）後呈高位企穩格局。",
+        "invalidation": "失守 $600 心理關口及 ATR 波動區間下限。"
       }
     ],
-    "riskWatch": "需密切留意通脹數據引發的FOMC加息預期變化，債息波動可能隨時打擊高估值科技股，同時VIX處於低位需防範突發消息引發的震盪回調。",
+    "riskWatch": "需高度警惕PCE通脹數據引發的鷹派FOMC預期，債息若進一步抽高隨時壓抑高估值科技股；同時注意假期交投清淡可能導致的假突破風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
