@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T00:52:39Z",
+    "updatedAtHkt": "2026-12-24 08:52 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹頑固牽動聯儲局減息預期，特朗普晶片法案言論增添市況變數",
+    "summary": "今日美股盤後受通脹數據黏性（Sticky inflation）影響，市場對聯儲局未來利率路徑保持警惕，加上特朗普警告晶片出口法案恐引發貿易戰，納指承壓。大市 ETF 如 SPY 與 QQQ 雖連日反彈，但 VIX 回落至 15.68。資金在 AI 概念如 Anthropic（ANT）暴漲及晶片股帶動下局部活躍，但宏觀政治與利率風險限制了整體升幅，短線操作宜採取敏捷策略，嚴控倉位。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-23T23:35:23Z",
     "updatedAtHkt": "2026-12-24 07:35 HKT",
     "mode": "hourly",
