@@ -11,7 +11,6 @@
     "AAPL": 345.67,
     "MSFT": 466.63,
     "NVDA": 141.83,
-    "AMZN": 274.21,
     "GOOGL": 292.91,
     "META": 736.89,
     "TSLA": 393.52,
@@ -59,6 +58,6 @@
     "XLC": 118.03,
     "XLP": 89.01
   },
-  "lastFullUpdateUtc": "2026-12-24T22:47:54Z",
+  "lastFullUpdateUtc": "2026-12-24T23:36:24Z",
   "lastAlertUtc": "2026-12-24T22:09:11Z"
 }

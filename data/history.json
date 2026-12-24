@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T23:36:24Z",
+    "updatedAtHkt": "2026-12-25 07:36 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "PCE通脹黏性升溫加息預期重燃，美股高位震盪觀望",
+    "summary": "最新PCE數據顯示通脹維持高位，市場憂慮Fed 2027年進一步加息，債市與金價受壓，但美股大市指數如SPY、QQQ仍守在SMA20上方。中美延長貿易休戰協議半年，短線紓緩晶片法案憂慮，AI概念及Crypto相關股份表現活躍，惟宏觀利率風險未除，VIX低企反映市場暫處於假期的平靜格局，短線操作宜保持靈活。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T22:47:54Z",
     "updatedAtHkt": "2026-12-25 06:47 HKT",
     "mode": "daily",
