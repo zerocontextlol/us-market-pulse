@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T12:50:35Z",
+    "updatedAtHkt": "2026-12-24 20:50 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "AI板塊狂飆迎聖誕，惟通脹黏性與關稅陰霾令大市受壓",
+    "summary": "美股盤前維持震盪，SPY與QQQ近期雖錄得不俗5日升幅，但受美國通脹黏性持續、Fed 2027年加息預期升溫，以及特朗普警告對華晶片出口法案恐觸發貿易戰影響，宏觀不確定性加劇。資金在AI晶片（如ANT、NVDA）及航太衛星板塊之間高速輪動，VIX處於15.58低位但避險情緒暗湧，投資者宜在聖誕假期前夕保持謹慎，嚴控倉位。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T11:44:03Z",
     "updatedAtHkt": "2026-12-24 19:44 HKT",
     "mode": "hourly",
