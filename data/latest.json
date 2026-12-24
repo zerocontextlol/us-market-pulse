@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-24T18:11:24Z",
-  "updatedAtHkt": "2026-12-25 02:11 HKT",
+  "updatedAtUtc": "2026-12-24T19:06:49Z",
+  "updatedAtHkt": "2026-12-25 03:06 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2026-12-24 13:11 EST"
+    "etTime": "2026-12-24 14:06 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -16,7 +16,7 @@
       "type": "ETF",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 740.21,
+      "price": 740.23,
       "prevClose": 734.44,
       "changePct": 0.79,
       "change5dPct": 3.27,
@@ -25,7 +25,7 @@
       "sma20": 720.7,
       "rsi14": 56.6,
       "atr14": 11.65,
-      "volRatio": 0.42,
+      "volRatio": 0.51,
       "trend": "上升趨勢"
     },
     {
@@ -43,7 +43,7 @@
       "sma20": 656.12,
       "rsi14": 60.2,
       "atr14": 14.67,
-      "volRatio": 0.35,
+      "volRatio": 0.38,
       "trend": "上升趨勢"
     },
     {
@@ -52,7 +52,7 @@
       "type": "ETF",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 680.67,
+      "price": 680.68,
       "prevClose": 675.39,
       "changePct": 0.78,
       "change5dPct": 3.3,
@@ -70,9 +70,9 @@
       "type": "ETF",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 504.57,
+      "price": 504.53,
       "prevClose": 500.17,
-      "changePct": 0.88,
+      "changePct": 0.87,
       "change5dPct": 3.16,
       "dayHigh": 504.79,
       "dayLow": 501.65,
@@ -88,14 +88,14 @@
       "type": "ETF",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 268.15,
+      "price": 268.07,
       "prevClose": 266.77,
-      "changePct": 0.52,
-      "change5dPct": 1.22,
+      "changePct": 0.49,
+      "change5dPct": 1.19,
       "dayHigh": 268.88,
       "dayLow": 266.73,
       "sma20": 267.84,
-      "rsi14": 41.3,
+      "rsi14": 41.2,
       "atr14": 4.32,
       "volRatio": 0.34,
       "trend": "上升趨勢"
@@ -115,7 +115,7 @@
       "sma20": 80.47,
       "rsi14": 44.7,
       "atr14": 0.61,
-      "volRatio": 0.41,
+      "volRatio": 0.42,
       "trend": "偏弱整理"
     },
     {
@@ -124,12 +124,12 @@
       "type": "ETF",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 332.45,
+      "price": 332.44,
       "prevClose": 331.31,
       "changePct": 0.34,
       "change5dPct": -1.99,
       "dayHigh": 334.11,
-      "dayLow": 332.19,
+      "dayLow": 332.05,
       "sma20": 337.62,
       "rsi14": 37.4,
       "atr14": 6.15,
@@ -142,15 +142,15 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 14.9,
+      "price": 14.82,
       "prevClose": 15.68,
-      "changePct": -4.97,
-      "change5dPct": -26.89,
+      "changePct": -5.48,
+      "change5dPct": -27.28,
       "dayHigh": 15.69,
-      "dayLow": 14.88,
-      "sma20": 20.77,
-      "rsi14": 37.0,
-      "atr14": 2.95,
+      "dayLow": 14.69,
+      "sma20": 20.76,
+      "rsi14": 36.8,
+      "atr14": 2.97,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -169,7 +169,7 @@
       "sma20": 343.42,
       "rsi14": 49.8,
       "atr14": 6.44,
-      "volRatio": 0.26,
+      "volRatio": 0.28,
       "trend": "上升趨勢"
     },
     {
@@ -187,7 +187,7 @@
       "sma20": 456.63,
       "rsi14": 56.6,
       "atr14": 13.43,
-      "volRatio": 0.23,
+      "volRatio": 0.26,
       "trend": "上升趨勢"
     },
     {
@@ -205,7 +205,7 @@
       "sma20": 137.54,
       "rsi14": 52.3,
       "atr14": 7.06,
-      "volRatio": 0.4,
+      "volRatio": 0.42,
       "trend": "上升趨勢"
     },
     {
@@ -223,7 +223,7 @@
       "sma20": 259.69,
       "rsi14": 72.0,
       "atr14": 6.13,
-      "volRatio": 0.3,
+      "volRatio": 0.33,
       "trend": "偏強超買"
     },
     {
@@ -241,7 +241,7 @@
       "sma20": 282.66,
       "rsi14": 56.5,
       "atr14": 8.11,
-      "volRatio": 0.36,
+      "volRatio": 0.37,
       "trend": "上升趨勢"
     },
     {
@@ -259,7 +259,7 @@
       "sma20": 671.81,
       "rsi14": 78.5,
       "atr14": 24.1,
-      "volRatio": 0.34,
+      "volRatio": 0.36,
       "trend": "偏強超買"
     },
     {
@@ -277,7 +277,7 @@
       "sma20": 385.5,
       "rsi14": 42.8,
       "atr14": 17.2,
-      "volRatio": 0.37,
+      "volRatio": 0.39,
       "trend": "上升趨勢"
     },
     {
@@ -295,7 +295,7 @@
       "sma20": 441.57,
       "rsi14": 52.5,
       "atr14": 19.73,
-      "volRatio": 0.43,
+      "volRatio": 0.44,
       "trend": "上升趨勢"
     },
     {
@@ -313,7 +313,7 @@
       "sma20": 138.32,
       "rsi14": 53.6,
       "atr14": 6.75,
-      "volRatio": 0.28,
+      "volRatio": 0.29,
       "trend": "上升趨勢"
     },
     {
@@ -349,7 +349,7 @@
       "sma20": 453.83,
       "rsi14": 55.6,
       "atr14": 29.77,
-      "volRatio": 0.31,
+      "volRatio": 0.34,
       "trend": "上升趨勢"
     },
     {
@@ -367,7 +367,7 @@
       "sma20": 350.39,
       "rsi14": 82.6,
       "atr14": 17.32,
-      "volRatio": 0.26,
+      "volRatio": 0.28,
       "trend": "偏強超買"
     },
     {
@@ -376,13 +376,13 @@
       "type": "Stock",
       "categoryId": "ai_semi",
       "categoryName": "AI / 晶片",
-      "price": 348.22,
+      "price": 348.11,
       "prevClose": 349.85,
-      "changePct": -0.47,
-      "change5dPct": -2.48,
+      "changePct": -0.5,
+      "change5dPct": -2.51,
       "dayHigh": 352.81,
       "dayLow": 346.88,
-      "sma20": 347.83,
+      "sma20": 347.82,
       "rsi14": 46.2,
       "atr14": 13.2,
       "volRatio": 0.28,
@@ -403,7 +403,7 @@
       "sma20": 744.08,
       "rsi14": 53.7,
       "atr14": 55.59,
-      "volRatio": 0.38,
+      "volRatio": 0.39,
       "trend": "上升趨勢"
     },
     {
@@ -421,7 +421,7 @@
       "sma20": 90.49,
       "rsi14": 36.4,
       "atr14": 7.85,
-      "volRatio": 0.44,
+      "volRatio": 0.45,
       "trend": "偏弱整理"
     },
     {
@@ -439,7 +439,7 @@
       "sma20": 329.68,
       "rsi14": 61.9,
       "atr14": 21.7,
-      "volRatio": 0.4,
+      "volRatio": 0.42,
       "trend": "上升趨勢"
     },
     {
@@ -457,7 +457,7 @@
       "sma20": 559.39,
       "rsi14": 59.3,
       "atr14": 35.56,
-      "volRatio": 0.37,
+      "volRatio": 0.38,
       "trend": "上升趨勢"
     },
     {
@@ -475,7 +475,7 @@
       "sma20": 155.86,
       "rsi14": 55.6,
       "atr14": 9.97,
-      "volRatio": 0.26,
+      "volRatio": 0.27,
       "trend": "上升趨勢"
     },
     {
@@ -484,15 +484,15 @@
       "type": "Stock",
       "categoryId": "ai_semi",
       "categoryName": "AI / 晶片",
-      "price": 234.56,
+      "price": 234.54,
       "prevClose": 231.83,
-      "changePct": 1.18,
-      "change5dPct": 6.78,
-      "dayHigh": 236.19,
-      "dayLow": 231.46,
+      "changePct": 1.17,
+      "change5dPct": 6.77,
+      "dayHigh": 236.23,
+      "dayLow": 231.45,
       "sma20": 202.96,
       "rsi14": 76.9,
-      "atr14": 10.09,
+      "atr14": 10.1,
       "volRatio": 0.43,
       "trend": "偏強超買"
     },
@@ -511,7 +511,7 @@
       "sma20": 171.92,
       "rsi14": 62.6,
       "atr14": 10.94,
-      "volRatio": 0.32,
+      "volRatio": 0.34,
       "trend": "上升趨勢"
     },
     {
@@ -529,7 +529,7 @@
       "sma20": 96.14,
       "rsi14": 45.4,
       "atr14": 7.63,
-      "volRatio": 0.29,
+      "volRatio": 0.3,
       "trend": "偏弱整理"
     },
     {
@@ -547,7 +547,7 @@
       "sma20": 48.73,
       "rsi14": 62.5,
       "atr14": 4.16,
-      "volRatio": 0.49,
+      "volRatio": 0.5,
       "trend": "上升趨勢"
     },
     {
@@ -556,14 +556,14 @@
       "type": "Stock",
       "categoryId": "ai_semi",
       "categoryName": "AI / 晶片",
-      "price": 185.63,
+      "price": 185.55,
       "prevClose": 186.97,
-      "changePct": -0.71,
-      "change5dPct": -2.47,
+      "changePct": -0.76,
+      "change5dPct": -2.51,
       "dayHigh": 187.36,
       "dayLow": 184.62,
       "sma20": 185.1,
-      "rsi14": 46.9,
+      "rsi14": 46.8,
       "atr14": 10.09,
       "volRatio": 0.24,
       "trend": "上升趨勢"
@@ -583,7 +583,7 @@
       "sma20": 28.12,
       "rsi14": 52.6,
       "atr14": 1.24,
-      "volRatio": 0.76,
+      "volRatio": 0.77,
       "trend": "偏弱整理"
     },
     {
@@ -601,7 +601,7 @@
       "sma20": 98.6,
       "rsi14": 60.0,
       "atr14": 6.09,
-      "volRatio": 0.55,
+      "volRatio": 0.56,
       "trend": "上升趨勢"
     },
     {
@@ -619,7 +619,7 @@
       "sma20": 66.21,
       "rsi14": 52.0,
       "atr14": 4.51,
-      "volRatio": 0.86,
+      "volRatio": 0.89,
       "trend": "偏弱整理"
     },
     {
@@ -637,7 +637,7 @@
       "sma20": 5.06,
       "rsi14": 47.7,
       "atr14": 0.47,
-      "volRatio": 0.48,
+      "volRatio": 0.49,
       "trend": "偏弱整理"
     },
     {
@@ -646,14 +646,14 @@
       "type": "ETF",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 181.5,
+      "price": 181.48,
       "prevClose": 179.76,
-      "changePct": 0.97,
-      "change5dPct": 2.49,
+      "changePct": 0.96,
+      "change5dPct": 2.48,
       "dayHigh": 181.5,
       "dayLow": 180.1,
       "sma20": 180.3,
-      "rsi14": 40.1,
+      "rsi14": 40.0,
       "atr14": 2.57,
       "volRatio": 0.3,
       "trend": "上升趨勢"
@@ -664,15 +664,15 @@
       "type": "ETF",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 157.18,
+      "price": 157.14,
       "prevClose": 157.14,
-      "changePct": 0.02,
-      "change5dPct": -2.08,
-      "dayHigh": 158.51,
+      "changePct": 0.0,
+      "change5dPct": -2.11,
+      "dayHigh": 158.53,
       "dayLow": 156.5,
-      "sma20": 158.97,
+      "sma20": 158.96,
       "rsi14": 36.7,
-      "atr14": 3.47,
+      "atr14": 3.48,
       "volRatio": 0.41,
       "trend": "偏弱整理"
     },
@@ -682,14 +682,14 @@
       "type": "Stock",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 1350.55,
+      "price": 1349.81,
       "prevClose": 1329.23,
-      "changePct": 1.6,
-      "change5dPct": 1.93,
+      "changePct": 1.55,
+      "change5dPct": 1.87,
       "dayHigh": 1351.11,
       "dayLow": 1332.5,
-      "sma20": 1369.61,
-      "rsi14": 27.6,
+      "sma20": 1369.58,
+      "rsi14": 27.3,
       "atr14": 27.98,
       "volRatio": 0.29,
       "trend": "超賣反彈區"
@@ -700,14 +700,14 @@
       "type": "Stock",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 350.28,
+      "price": 350.35,
       "prevClose": 346.31,
-      "changePct": 1.15,
-      "change5dPct": 0.32,
+      "changePct": 1.17,
+      "change5dPct": 0.34,
       "dayHigh": 353.64,
       "dayLow": 346.0,
       "sma20": 349.89,
-      "rsi14": 41.1,
+      "rsi14": 41.2,
       "atr14": 9.2,
       "volRatio": 0.33,
       "trend": "上升趨勢"
@@ -727,7 +727,7 @@
       "sma20": 242.48,
       "rsi14": 48.5,
       "atr14": 18.51,
-      "volRatio": 0.36,
+      "volRatio": 0.38,
       "trend": "上升趨勢"
     },
     {
@@ -754,16 +754,16 @@
       "type": "Stock",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 26.72,
+      "price": 26.71,
       "prevClose": 26.45,
-      "changePct": 1.02,
-      "change5dPct": 2.73,
+      "changePct": 0.98,
+      "change5dPct": 2.69,
       "dayHigh": 26.75,
       "dayLow": 26.46,
       "sma20": 27.52,
-      "rsi14": 30.3,
+      "rsi14": 30.1,
       "atr14": 0.64,
-      "volRatio": 0.26,
+      "volRatio": 0.31,
       "trend": "超賣反彈區"
     },
     {
@@ -781,7 +781,7 @@
       "sma20": 1022.94,
       "rsi14": 60.8,
       "atr14": 23.36,
-      "volRatio": 0.28,
+      "volRatio": 0.31,
       "trend": "上升趨勢"
     },
     {
@@ -799,7 +799,7 @@
       "sma20": 528.7,
       "rsi14": 36.1,
       "atr14": 12.18,
-      "volRatio": 0.21,
+      "volRatio": 0.29,
       "trend": "偏弱整理"
     },
     {
@@ -808,14 +808,14 @@
       "type": "Stock",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 39.63,
+      "price": 39.61,
       "prevClose": 39.28,
-      "changePct": 0.89,
-      "change5dPct": -1.44,
+      "changePct": 0.84,
+      "change5dPct": -1.49,
       "dayHigh": 39.74,
-      "dayLow": 39.29,
+      "dayLow": 39.24,
       "sma20": 40.25,
-      "rsi14": 40.3,
+      "rsi14": 40.2,
       "atr14": 0.91,
       "volRatio": 0.36,
       "trend": "偏弱整理"
@@ -835,7 +835,7 @@
       "sma20": 418.65,
       "rsi14": 58.9,
       "atr14": 11.9,
-      "volRatio": 0.28,
+      "volRatio": 0.32,
       "trend": "上升趨勢"
     },
     {
@@ -844,15 +844,15 @@
       "type": "Stock",
       "categoryId": "healthcare",
       "categoryName": "醫療 / 生科",
-      "price": 292.81,
+      "price": 292.62,
       "prevClose": 290.74,
-      "changePct": 0.71,
-      "change5dPct": 2.78,
-      "dayHigh": 292.81,
+      "changePct": 0.65,
+      "change5dPct": 2.72,
+      "dayHigh": 292.85,
       "dayLow": 290.03,
-      "sma20": 288.28,
-      "rsi14": 55.7,
-      "atr14": 5.75,
+      "sma20": 288.27,
+      "rsi14": 55.4,
+      "atr14": 5.76,
       "volRatio": 0.19,
       "trend": "上升趨勢"
     },
@@ -871,7 +871,7 @@
       "sma20": 143.35,
       "rsi14": 77.5,
       "atr14": 6.68,
-      "volRatio": 0.37,
+      "volRatio": 0.38,
       "trend": "偏強超買"
     },
     {
@@ -889,7 +889,7 @@
       "sma20": 56.79,
       "rsi14": 51.0,
       "atr14": 3.9,
-      "volRatio": 0.37,
+      "volRatio": 0.41,
       "trend": "偏弱整理"
     },
     {
@@ -907,7 +907,7 @@
       "sma20": 27.31,
       "rsi14": 49.7,
       "atr14": 2.6,
-      "volRatio": 0.52,
+      "volRatio": 0.53,
       "trend": "上升趨勢"
     },
     {
@@ -934,14 +934,14 @@
       "type": "ETF",
       "categoryId": "space",
       "categoryName": "航太 / 衛星",
-      "price": 75.88,
+      "price": 75.85,
       "prevClose": 75.31,
-      "changePct": 0.76,
-      "change5dPct": 6.13,
+      "changePct": 0.72,
+      "change5dPct": 6.08,
       "dayHigh": 76.0,
       "dayLow": 75.13,
-      "sma20": 72.77,
-      "rsi14": 59.2,
+      "sma20": 72.76,
+      "rsi14": 59.1,
       "atr14": 1.44,
       "volRatio": 0.38,
       "trend": "上升趨勢"
@@ -952,14 +952,14 @@
       "type": "ETF",
       "categoryId": "sectors",
       "categoryName": "其他板塊",
-      "price": 56.08,
+      "price": 56.1,
       "prevClose": 55.52,
-      "changePct": 1.01,
-      "change5dPct": 3.78,
-      "dayHigh": 56.08,
+      "changePct": 1.04,
+      "change5dPct": 3.81,
+      "dayHigh": 56.1,
       "dayLow": 55.67,
-      "sma20": 55.3,
-      "rsi14": 49.0,
+      "sma20": 55.31,
+      "rsi14": 49.1,
       "atr14": 0.79,
       "volRatio": 0.3,
       "trend": "上升趨勢"
@@ -972,8 +972,8 @@
       "categoryName": "其他板塊",
       "price": 62.08,
       "prevClose": 61.54,
-      "changePct": 0.87,
-      "change5dPct": 6.47,
+      "changePct": 0.88,
+      "change5dPct": 6.48,
       "dayHigh": 62.22,
       "dayLow": 61.47,
       "sma20": 60.76,
@@ -988,15 +988,15 @@
       "type": "ETF",
       "categoryId": "sectors",
       "categoryName": "其他板塊",
-      "price": 169.68,
+      "price": 169.66,
       "prevClose": 168.57,
-      "changePct": 0.66,
-      "change5dPct": 4.03,
-      "dayHigh": 169.99,
+      "changePct": 0.65,
+      "change5dPct": 4.02,
+      "dayHigh": 169.98,
       "dayLow": 168.37,
       "sma20": 165.92,
       "rsi14": 49.3,
-      "atr14": 2.85,
+      "atr14": 2.84,
       "volRatio": 0.32,
       "trend": "上升趨勢"
     },
@@ -1010,7 +1010,7 @@
       "prevClose": 166.81,
       "changePct": 0.45,
       "change5dPct": 1.41,
-      "dayHigh": 168.26,
+      "dayHigh": 168.28,
       "dayLow": 166.79,
       "sma20": 161.34,
       "rsi14": 58.1,
@@ -1024,14 +1024,14 @@
       "type": "ETF",
       "categoryId": "sectors",
       "categoryName": "其他板塊",
-      "price": 117.97,
+      "price": 118.03,
       "prevClose": 116.62,
-      "changePct": 1.16,
-      "change5dPct": 6.51,
+      "changePct": 1.21,
+      "change5dPct": 6.56,
       "dayHigh": 118.09,
       "dayLow": 116.88,
       "sma20": 110.98,
-      "rsi14": 74.9,
+      "rsi14": 75.0,
       "atr14": 2.18,
       "volRatio": 0.49,
       "trend": "偏強超買"
@@ -1042,14 +1042,14 @@
       "type": "ETF",
       "categoryId": "sectors",
       "categoryName": "其他板塊",
-      "price": 89.0,
+      "price": 89.01,
       "prevClose": 88.37,
       "changePct": 0.72,
-      "change5dPct": 2.14,
+      "change5dPct": 2.15,
       "dayHigh": 89.02,
       "dayLow": 88.46,
       "sma20": 89.27,
-      "rsi14": 35.0,
+      "rsi14": 35.1,
       "atr14": 1.25,
       "volRatio": 0.26,
       "trend": "偏弱整理"
@@ -1085,7 +1085,7 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Gold rises as dollar eases; Fed rate hike concerns linger - CNBC",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
       "source": "CNBC",
       "published": "Thu, 24 Dec 2026 04:29:00 GMT",
@@ -1103,11 +1103,11 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
-      "source": "The Motley Fool",
-      "published": "Wed, 23 Dec 2026 19:25:02 GMT",
-      "sentiment": "neutral",
+      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+      "source": "Stocktwits",
+      "published": "Thu, 24 Dec 2026 16:24:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1121,11 +1121,11 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
-      "source": "TradingView",
-      "published": "Thu, 24 Dec 2026 16:24:41 GMT",
-      "sentiment": "bullish",
+      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 23 Dec 2026 19:25:02 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1157,19 +1157,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Why is Coinbase stock climbing today? - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHazFQZUR2TlFINDh1UEFkWjh1aDZNaUNDR3VWYS16REc3LXFyNW5yV1llNEpBTS1UeDVMMVdob2J0bzk3Z2g3Z3pUU0ZXT2FydTdpajVkalZYMDJsWnpkNWZ4Um13Wl9vTThweUlXZ0hBSlpydERWU2c5MmhxMzdnSmNxeXZ2d0NxWHZpNzNOMng0UUw2QmJ5ZGFVVU0?oc=5",
-      "source": "Investing.com",
-      "published": "Thu, 24 Dec 2026 15:05:00 GMT",
+      "title": "META_TITLE_QUOTE - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zaktoTG5FRnlHVGZqN3I5R0p6M3B1ZVdiUXdGbW83cTJKWXk2M05PT0otSDVKNzZOYm1WMUpqbmxMWFI2ZXZNV3YxcHU0Zw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 22 Dec 2026 18:49:06 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "Crypto 相關",
-      "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN0ZyN2owN2dKMGhDbktrTUxMR1h6THVNRWlUN2dMZHRoZ1pyOWY0SUJkU09EVjVublFzRjJWTEk5cXFNaHBpdWc2d0NON3hmMGlIVnlnajc2bWJ6SGg1aGR5SGZ5Z2hvVng3SnhnRVFzYTJ6X0VxREVlRVphVG9STVM3eEpobHVoZ0Q3emxTZEdhbkVSNGlYV2NRcXJDR08xNDByMm82QWVDNG9ZT0JDTTBkdElQYWUzZFdQVzI3d2hHUndzWllDTTRmbEdiWDBpMXN4a1hQaUxxU1NmcUVVMkpjZ1pTUnBURjVEb1ZCY3dma2ZvY2tsWQ?oc=5",
-      "source": "The Globe and Mail",
-      "published": "Thu, 24 Dec 2026 16:19:43 GMT",
+      "title": "Why is Coinbase stock climbing today? - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHazFQZUR2TlFINDh1UEFkWjh1aDZNaUNDR3VWYS16REc3LXFyNW5yV1llNEpBTS1UeDVMMVdob2J0bzk3Z2g3Z3pUU0ZXT2FydTdpajVkalZYMDJsWnpkNWZ4Um13Wl9vTThweUlXZ0hBSlpydERWU2c5MmhxMzdnSmNxeXZ2d0NxWHZpNzNOMng0UUw2QmJ5ZGFVVU0?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 24 Dec 2026 15:05:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1184,29 +1184,29 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Price Increases Kept Pressure on U.S. Consumers in November - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
-      "source": "The New York Times",
-      "published": "Thu, 24 Dec 2026 17:34:00 GMT",
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Thu, 24 Dec 2026 15:55:51 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 24 Dec 2026 17:12:09 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "Stocks Advance After U.S., China Extend Trade Truce - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5",
       "source": "WSJ",
-      "published": "Thu, 24 Dec 2026 15:34:00 GMT",
+      "published": "Thu, 24 Dec 2026 00:28:00 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
-      "source": "Fox Business",
-      "published": "Wed, 23 Dec 2026 12:21:00 GMT",
-      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1220,11 +1220,11 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTBNRFZWZE1ILTJYZWQxX2hsRHFtVG9nTHdlUHQxU1Fvc2p0Mjg0S1hmdmFkS0IyTjFFU1Q4V3F2UnBFUmtvQU14YjNHWXNMQy1xVXAzZkZ4ODI3MTdJZnYwcXpPNEdMazlZcm83UF83MGNIZmFWQ19zX2NwQVEyQUNiYm8zdVczRV9RNGFCTk9NVGNjSzRRVm9hMGxjLUM1WFlJYm0yR2JFVHNtcGNqenJaSWs2MUdFMGR1OUFMNTBIRm41R0E?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 15:29:24 GMT",
-      "sentiment": "bullish",
+      "title": "Rare Earth Stocks Sink As Trump, Congress Head To Showdown Over China - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzh0T0VhOGRESG1IRW9BeVRLTjVtUEYzTEdhQTRwYXNtaFRrMXBwX1ZCaV9WWHJ0dkwwcmd3SW15ZW14SXFLbFlkRWFTVFBmOTdrSUxCTU1MOEN3d2lrTHJTV3Z6MFRWNG40RE4wVnN2SHlhcFlxakxuZGxDQldwdlVQRENHN2Y5UFU0NjQ4LVVGS1RqTWdWMm8xZHFQVHBxZ0VELWdGVnl2Zy1RaGc?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Thu, 24 Dec 2026 14:40:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1238,47 +1238,47 @@
     },
     {
       "category": "美股大市",
-      "title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-extends-winning-streak-173759781.html?.tsrc=rss",
+      "title": "With a year-end rally in sight, what's in store for markets this January?",
+      "link": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 17:37:59 +0000",
+      "published": "Thu, 24 Dec 2026 18:19:47 +0000",
       "sentiment": "bullish",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html?.tsrc=rss",
+      "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 17:12:08 +0000",
+      "published": "Thu, 24 Dec 2026 18:45:06 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 24 Dec 2026 18:35:13 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-      "link": "https://www.trefis.com/stock/iusv/articles/638338/ishares-value-etf-iusv-over-10-years-what-100-000-became/2026-12-24?.tsrc=rss",
+      "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+      "link": "https://app.moby.co/home/news/news-santa-claus-is-finally-giving-wall-street-something-to-cheer-about?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 17:00:06 +0000",
+      "published": "Thu, 24 Dec 2026 18:11:50 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Does Invesco's SPHD ETF Really Protect A Stock Portfolio?",
-      "link": "https://www.trefis.com/stock/sphd/articles/638349/does-invesco-s-sphd-etf-really-protect-a-stock-portfolio/2026-12-24?.tsrc=rss",
+      "title": "What Next For Coherent Stock After The Jump?",
+      "link": "https://www.trefis.com/stock/cohr/articles/638319/what-next-for-coherent-stock-after-the-jump/2026-12-24?.tsrc=rss",
       "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 16:55:24 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Own EVTR At A Loss? Weigh Selling Before January",
-      "link": "https://www.trefis.com/stock/evtr/articles/638378/own-eaton-vance-evtr-at-a-loss-what-to-weigh/2026-12-24?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 24 Dec 2026 16:45:05 +0000",
-      "sentiment": "neutral",
+      "published": "Thu, 24 Dec 2026 17:55:03 +0000",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1311,21 +1311,6 @@
   ],
   "alerts": [
     {
-      "symbol": "MU",
-      "severity": "high",
-      "message": "MU 較上次更新快速變動 -1.24%（現報 $760.19）"
-    },
-    {
-      "symbol": "SNDK",
-      "severity": "high",
-      "message": "SNDK 較上次更新快速變動 -1.36%（現報 $87.46）"
-    },
-    {
-      "symbol": "CRWV",
-      "severity": "high",
-      "message": "CRWV 較上次更新快速變動 -1.50%（現報 $57.05）"
-    },
-    {
       "symbol": "IBIT",
       "severity": "high",
       "message": "IBIT（Crypto 相關）單日波動 +5.36%（現報 $28.1）"
@@ -1333,7 +1318,7 @@
     {
       "symbol": "MSTR",
       "severity": "high",
-      "message": "MSTR 單日異動 +7.31%（現報 $65.9，量比 0.86x）"
+      "message": "MSTR 單日異動 +7.31%（現報 $65.9，量比 0.89x）"
     },
     {
       "symbol": "MACRO",
@@ -1346,8 +1331,8 @@
     "model": "quantitative-fallback",
     "sentiment": "cautious",
     "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.90",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.90。 目前偵測到 6 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
       "Why Anthropic Stock Surged Today - Nasdaq",
       "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
@@ -1397,7 +1382,7 @@
         "stopLoss": "$93.19",
         "riskReward": "1 : 1.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$98.6）上方，量比 0.55x，順勢留意回踩承接。",
+        "thesis": "股價站穩 20 日均線（$98.6）上方，量比 0.56x，順勢留意回踩承接。",
         "invalidation": "有效跌穿 $93.19 或放量跌破關鍵支撐"
       },
       {
