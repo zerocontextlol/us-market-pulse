@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T08:54:54Z",
+    "updatedAtHkt": "2026-12-24 16:54 HKT",
+    "mode": "hourly",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "美股受AI晶片強勢與貿易氣氛支持向上，標指納指連袂造好",
+    "summary": "市場聚焦AI及晶片股嘅強勁爆發，尤其ANT暴漲帶動板塊氣氛，加上中美貿易摩擦憂慮紓緩及川普言論支持，推動大市向上。不過，最新通脹數據顯示物價仍具黏性，或牽動未來FOMC議息及2027年利率走向。資金積極流入科技與成長型ETF，大市短期維持偏多震盪格局。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T08:02:14Z",
     "updatedAtHkt": "2026-12-24 16:02 HKT",
     "mode": "hourly",
