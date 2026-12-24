@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T19:55:09Z",
+    "updatedAtHkt": "2026-12-25 03:55 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "美股大市窄幅上揚，通脹數據升溫與AI板塊分化主導大盤",
+    "summary": "今日美股開市中，SPY與QQQ維持溫和升勢，VIX跌逾半成反映市場恐慌情緒暫緩。然而，PCE通脹數據顯示物價按月攀升3.8%，加劇FOMC未來加息憂慮，長債與黃金受壓。AI與晶片股表現分化，Anthropic受惠新產品推出與融資消息急升，但傳統晶片股如AMD、MRVL偏軟；同時Crypto相關嘅IBIT與MSTR錄得顯著反彈。政治方面需留意特朗普對晶片出口限制法案嘅警告。資金流向偏向個別板塊輪動，短線投資者宜嚴控風險。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T19:06:49Z",
     "updatedAtHkt": "2026-12-25 03:06 HKT",
     "mode": "check",
