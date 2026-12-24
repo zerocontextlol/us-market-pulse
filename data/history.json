@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-24T13:29:38Z",
+    "updatedAtHkt": "2026-12-24 21:29 HKT",
+    "mode": "daily",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "美中貿易休戰延長推動科技股造好，Anthropic飆升帶動AI板塊強勢。",
+    "summary": "美股盤前維持漲勢，SPY及QQQ受惠中美貿易休戰協議延長及大型科技股5天強勁反彈而靠穩。宏觀方面，美國通脹數據黏性仍存，市場預期FOMC未來可能維持利率或加息路徑，但VIX回落至15.55反映市場恐慌情緒降溫。資金持續湧入AI及晶片股，Ant（Anthropic）單日爆升逾10%成市場焦點，帶動整體風險胃納改善。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-24T12:50:35Z",
     "updatedAtHkt": "2026-12-24 20:50 HKT",
     "mode": "hourly",
