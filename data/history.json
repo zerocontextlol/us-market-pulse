@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T06:58:40Z",
+    "updatedAtHkt": "2026-12-25 14:58 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "美股假期前夕企穩上揚，惟通脹黏性與2027年加息預期增添宏觀變數。",
+    "summary": "聖誕假期前夕美股大市靠穩，SPY與QQQ分別錄得溫和升幅，VIX跌至14.82反映市場恐慌情緒暫消退。然而，最新PCE通脹數據持平且顯示黏性，引發市場對Fed在2027年進一步加息嘅憂慮。板塊方面，AI板塊受Anthropic嘅Claude Opus 5.6表現亮眼及ANT股價破頂激勵，資金持續聚焦；同時Crypto相關股如IBIT與MSTR單日強彈，帶動市場風險偏好。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T05:50:29Z",
     "updatedAtHkt": "2026-12-25 13:50 HKT",
     "mode": "hourly",
