@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T02:47:35Z",
+    "updatedAtHkt": "2026-12-25 10:47 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市節節向上但受制通脹及晶片法案陰霾，資金輪動加快",
+    "summary": "截至2026年12月24日休市，美股在假期前夕表現保持韌性，SPY與QQQ延續5日升勢，VIX大跌逾27%至14.82，反映市場避險情緒降溫。然而，宏觀面上PCE通脹數據維持黏性，市場對聯儲局（Fed）2027年繼續加息的憂慮升溫，加上中美延長貿易休戰期及晶片法案變數，壓抑部分半導體股表現。資金轉向Anthropic生態（ANT強勢破頂）、加密貨幣相關概念（IBIT、MSTR）及防守與特定科技股（MSFT、GOOGL）。短線操作宜保持Selective，關注支撐位攻防。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSFT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T01:57:43Z",
     "updatedAtHkt": "2026-12-25 09:57 HKT",
     "mode": "hourly",
