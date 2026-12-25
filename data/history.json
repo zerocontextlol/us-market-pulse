@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T03:49:23Z",
+    "updatedAtHkt": "2026-12-25 11:49 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高企但通脹陰霾揮之不去，資金尋求AI應用與Crypto作結構性輪動",
+    "summary": "美股在假期前夕靠穩，SPY與QQQ企穩SMA20上方，VIX急跌至14.82顯示市場恐慌情緒暫消。然而，最新PCE通脹數據持平且市場預期2027年Fed或會加息，加上美國晶片法案與中美貿易休戰帶來政策不確定性，大市面臨高位震盪。資金流向方面，AI應用端（如Anthropic概念 ANT）表現強勢，Crypto相關標的（IBIT、MSTR）受惠資金流入而急彈，相反傳統半導體晶片股相對受壓。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T02:47:35Z",
     "updatedAtHkt": "2026-12-25 10:47 HKT",
     "mode": "hourly",

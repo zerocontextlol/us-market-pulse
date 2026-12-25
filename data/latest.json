@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-25T02:47:35Z",
-  "updatedAtHkt": "2026-12-25 10:47 HKT",
+  "updatedAtUtc": "2026-12-25T03:49:23Z",
+  "updatedAtHkt": "2026-12-25 11:49 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-24 21:47 EST"
+    "etTime": "2026-12-24 22:49 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1067,10 +1067,10 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
-      "source": "Barron's",
-      "published": "Wed, 23 Dec 2026 15:44:00 GMT",
+      "title": "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 13:43:40 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1085,19 +1085,10 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "Mon, 21 Dec 2026 08:55:19 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+      "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+      "source": "Barron's",
+      "published": "Wed, 23 Dec 2026 15:44:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1175,10 +1166,10 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Why is Coinbase stock climbing today? - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHazFQZUR2TlFINDh1UEFkWjh1aDZNaUNDR3VWYS16REc3LXFyNW5yV1llNEpBTS1UeDVMMVdob2J0bzk3Z2g3Z3pUU0ZXT2FydTdpajVkalZYMDJsWnpkNWZ4Um13Wl9vTThweUlXZ0hBSlpydERWU2c5MmhxMzdnSmNxeXZ2d0NxWHZpNzNOMng0UUw2QmJ5ZGFVVU0?oc=5",
-      "source": "Investing.com",
-      "published": "Thu, 24 Dec 2026 20:47:38 GMT",
+      "title": "IBIT ETF Price Forecast — IBIT ($28.02) $31.65 Upside Target on $58.7M Inflow and Bitcoin Near $50,000 - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLS1mdUFveVFKV1N5Z3NXTzR0eGZWMEJqM3JiS004c2Q1ckJNaGpTRTVEVjNlNGJKWFhEX1FDV1M4Sk5PWGJQdkdodEFBX1ZNVlBPdHU3a2s1dDZjN3Aza0Fob3RVY1NWZ2xrTGZtUHpqSkZHOFVlbl80Q245MFVlVF9HUnJfeVFuNGdSNElIUEM0M3U5eFJUcWdydzJod2trb3J0c05LZUhJZHBrNDlsV1N6Mmh1V0k0eVJKNWV3UDdzQ2JWeTJBamVqajBpTFhnMUJRVnpxNVowTWhOVTBVUlZB?oc=5",
+      "source": "TradingNEWS",
+      "published": "Thu, 24 Dec 2026 21:33:43 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1189,6 +1180,15 @@
       "source": "The Hill",
       "published": "Wed, 23 Dec 2026 13:41:00 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Thu, 24 Dec 2026 18:56:41 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1311,90 +1311,37 @@
   ],
   "alerts": [
     {
-      "symbol": "MSFT",
+      "symbol": "IBIT",
       "severity": "high",
-      "message": "MSFT 較上次更新快速變動 +1.40%（現報 $466.63）"
+      "message": "IBIT（Crypto 相關）單日波動 +5.36%（現報 $28.1）"
     },
     {
-      "symbol": "GOOGL",
+      "symbol": "MSTR",
       "severity": "high",
-      "message": "GOOGL 較上次更新快速變動 +1.21%（現報 $292.91）"
+      "message": "MSTR 單日異動 +7.31%（現報 $65.9，量比 0.89x）"
     },
     {
-      "symbol": "ANT",
-      "severity": "high",
-      "message": "ANT 較上次更新快速變動 +2.71%（現報 $157.05）"
-    },
-    {
-      "symbol": "AMD",
-      "severity": "high",
-      "message": "AMD 較上次更新快速變動 -1.34%（現報 $481.1）"
-    },
-    {
-      "symbol": "MU",
-      "severity": "high",
-      "message": "MU 較上次更新快速變動 -1.41%（現報 $760.19）"
-    },
-    {
-      "symbol": "MRVL",
-      "severity": "high",
-      "message": "MRVL 較上次更新快速變動 -2.41%（現報 $160.61）"
-    },
-    {
-      "symbol": "ARM",
-      "severity": "high",
-      "message": "ARM 較上次更新快速變動 -1.50%（現報 $184.79）"
-    },
-    {
-      "symbol": "CRWV",
-      "severity": "high",
-      "message": "CRWV 較上次更新快速變動 +2.35%（現報 $57.05）"
+      "symbol": "MACRO",
+      "severity": "medium",
+      "message": "重要宏觀/突發消息（AI & 晶片）：Why Anthropic Stock Surged Today - Nasdaq"
     }
   ],
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市節節向上但受制通脹及晶片法案陰霾，資金輪動加快",
-    "summary": "截至2026年12月24日休市，美股在假期前夕表現保持韌性，SPY與QQQ延續5日升勢，VIX大跌逾27%至14.82，反映市場避險情緒降溫。然而，宏觀面上PCE通脹數據維持黏性，市場對聯儲局（Fed）2027年繼續加息的憂慮升溫，加上中美延長貿易休戰期及晶片法案變數，壓抑部分半導體股表現。資金轉向Anthropic生態（ANT強勢破頂）、加密貨幣相關概念（IBIT、MSTR）及防守與特定科技股（MSFT、GOOGL）。短線操作宜保持Selective，關注支撐位攻防。",
+    "headline": "大市高企但通脹陰霾揮之不去，資金尋求AI應用與Crypto作結構性輪動",
+    "summary": "美股在假期前夕靠穩，SPY與QQQ企穩SMA20上方，VIX急跌至14.82顯示市場恐慌情緒暫消。然而，最新PCE通脹數據持平且市場預期2027年Fed或會加息，加上美國晶片法案與中美貿易休戰帶來政策不確定性，大市面臨高位震盪。資金流向方面，AI應用端（如Anthropic概念 ANT）表現強勢，Crypto相關標的（IBIT、MSTR）受惠資金流入而急彈，相反傳統半導體晶片股相對受壓。",
     "keyDrivers": [
-      "PCE通脹數據顯示黏性，Fed 2027年加息預期升溫壓抑債市及金價（TLT、GLD回落）",
-      "美中延長貿易休戰期半年，但川普對晶片法案的態度為科技供應鏈帶來不確定性",
-      "AI領域競爭白熱化，Anthropic（Claude Opus 5.6）表現亮眼帶動ANT急升，資金在AI晶片與應用之間快速輪動"
+      "通脹數據黏性高，市場定價2027年Fed加息路徑",
+      "川普晶片法案及中美延長貿易休戰6個月引發政策博弈",
+      "資金追捧AI應用端（Anthropic概念）與Crypto相關板塊"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關與AI應用（如 ANT、MSTR、IBIT），受惠於資金追逐高彈性資產及加密貨幣生態消息刺激",
-      "最弱板塊：AI晶片部分個股（如 MU、MRVL、ARM），受地緣政治及高檔回吐壓力拖累",
-      "其他值得留意輪動：航太與國防（ITA、LMT）受惠於地緣政治主題，醫療板塊（XLV）表現穩健"
+      "最強板塊：AI應用與Crypto相關，受惠Anthropic Claude Opus 5.6突破及比特幣相關ETF資金流入（ANT +2.71%, MSTR +7.31%）",
+      "最弱板塊：傳統半導體及晶片股，受政策不確定性及短期回吐壓力拖累（SMH -0.67%, AMD -1.34%）",
+      "其他輪動：醫療生科板塊（如LLY）有資金低吸跡象，防守性板塊表現平穩"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "MSFT",
-        "name": "微軟",
-        "category": "Mag 7",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$462.00 - $466.63",
-        "topProfit": "$485.00",
-        "stopLoss": "$452.00",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "現價 $466.63，穩守 SMA20 ($456.63) 之上，短線動能強勁（+1.40%），資金持續流入大型科技股避險兼顧增長。",
-        "invalidation": "若跌穿 SMA20 ($456.63) 支援位則短線勢頭失效"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic概念",
-        "category": "AI / 晶片",
-        "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$152.00 - $157.05",
-        "topProfit": "$175.00",
-        "stopLoss": "$145.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受惠 Claude Opus 5.6 基準測試擊敗競爭對手及破頂效應，5日累積升幅高達14.22%，動能極強，成交配合。",
-        "invalidation": "失守 $145.00 關鍵支撐或 ATR 下軌"
-      },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
@@ -1404,41 +1351,55 @@
         "entryZone": "$27.50 - $28.10",
         "topProfit": "$30.50",
         "stopLoss": "$26.80",
-        "riskReward": "1 : 2.3",
-        "timeframe": "3-8 個交易日",
-        "thesis": "單日急彈 5.36%，重返 SMA20 ($28.12) 附近，配合 Coinbase 對 2027 年鏈上交易與代幣化前景的樂觀展望，引發資金回補。",
-        "invalidation": "若跌穿 $26.80 則升勢暫告一段落"
+        "riskReward": "1 : 2.5",
+        "timeframe": "1-5 個交易日",
+        "thesis": "單日大升5.36%並重回SMA20水平，配合加密貨幣生態2027年前景樂觀及資金流入，短線動能強勁。",
+        "invalidation": "若跌穿 $26.80 且失守近期 Support 則轉弱"
       },
       {
-        "symbol": "LMT",
-        "name": "洛歇馬丁",
-        "category": "航太 / 衛星",
+        "symbol": "ANT",
+        "name": "Anthropic Concept / AI",
+        "category": "AI / 晶片",
+        "direction": "LONG",
+        "confidence": "高",
+        "entryZone": "$152.00 - $157.05",
+        "topProfit": "$175.00",
+        "stopLoss": "$145.00",
+        "riskReward": "1 : 2.6",
+        "timeframe": "3-7 個交易日",
+        "thesis": "Claude Opus 5.6 跑贏競爭對手，帶動股價連創新高，5日強勢漲幅達14.22%，買盤動能極佳。",
+        "invalidation": "跌破 $145.00 顯示短線爆發力完結"
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly",
+        "category": "醫療 / 生科",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$618.00 - $624.79",
-        "topProfit": "$650.00",
-        "stopLoss": "$605.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "5-10 個交易日",
-        "thesis": "地緣政治局勢緊張下防守資金流入，5日升幅超 7%，企穩 SMA20 ($609.15) 上方，形態健康。",
-        "invalidation": "失守 SMA20 ($609.15) 支撐"
+        "entryZone": "$1330.00 - $1349.81",
+        "topProfit": "$1400.00",
+        "stopLoss": "$1305.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "2-5 個交易日",
+        "thesis": "RSI14處於27.3超賣區，配合醫療板塊低吸資金回流，具備技術性反彈修復空間。",
+        "invalidation": "若再創近期新低並跌破 $1305 則放棄"
       },
       {
-        "symbol": "MRVL",
-        "name": "邁威爾科技",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
+        "symbol": "TLT",
+        "name": "20+ Year Treasury Bond ETF",
+        "category": "大市 ETF",
+        "direction": "HEDGE",
         "confidence": "中低",
-        "entryZone": "$155.00 - $160.61",
-        "topProfit": "$172.00",
-        "stopLoss": "$150.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "3-5 個交易日",
-        "thesis": "短線回落 2.41%，但仍處於 SMA20 ($155.86) 之上，屬於漲多後的技術性回調，需觀察能否在 SMA20 附近築底完成。",
-        "invalidation": "帶量跌破 $150.00 則轉弱"
+        "entryZone": "$79.20 - $79.67",
+        "topProfit": "$81.20",
+        "stopLoss": "$78.80",
+        "riskReward": "1 : 2.2",
+        "timeframe": "3-10 個交易日",
+        "thesis": "面對通脹黏性及加息預期，債市受壓但接近短期 Support，適合作為股市高位震盪之對沖配置。",
+        "invalidation": "跌破 $78.80 代表債息向上突破、債價失守"
       }
     ],
-    "riskWatch": "假期交投可能較為清淡，但需高度警惕宏觀通脹黏性引發的 FOMC 加息預期重估，以及川普對晶片法案與地緣政治政策的突發言論對半導體及大市造成的波動風險。",
+    "riskWatch": "需密切留意美國通脹數據對Fed 2027年加息路徑的進一步定價，以及川普政策與晶片關稅對科技股帶來的突發波動風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
