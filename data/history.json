@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T16:16:04Z",
+    "updatedAtHkt": "2026-12-26 00:16 HKT",
+    "mode": "check",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "美股開市中段造好，Anthropic熱潮帶動AI及Crypto反彈",
+    "summary": "美股於聖誕假期交易日中段持續向好，SPY與QQQ分別上升0.79%及0.53%，VIX回落逾5%至14.82，反映市場恐慌情緒消退。宏觀面上，雖然黏性通脹與PCE數據令市場憂慮聯儲局（Fed）2027年加息路徑，但資金未有卻步。AI板塊受Anthropic破頂及Opus熱潮激發，ANT（+2.71%）領漲；同時，Bitcoin相關股份如MSTR（+7.31%）與IBIT（+5.36%）強勢反彈，帶動市場風險偏好回暖。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T14:44:46Z",
     "updatedAtHkt": "2026-12-25 22:44 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.19,
     "topSetup": "ASTS",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T08:58:04Z",
-    "updatedAtHkt": "2026-12-23 16:58 HKT",
-    "mode": "daily",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "美股大市震盪觀望，地緣關稅憂慮與聯儲局息口去向牽動市場神經",
-    "summary": "截至2026年12月23日休市，美股大市於高位爭持，SPY與QQQ短線雖錄得升幅但面臨回吐壓力，VIX反彈至17.36反映市場避險情緒升溫。宏觀面上，市場關注2027年聯儲局（Fed）的息口去向及通脹數據，加上美國針對AI晶片的出口限制再度燃起中美貿易戰與關稅憂慮。AI巨頭如Anthropic（ANT）因估值及上市後利潤回吐大跌，Crypto相關股份（如MARA、IBIT）同步受壓，資金流向航太衛星（ASTS、ITA）等防守及概念板塊尋求突破。",
-    "spyChangePct": 0.56,
-    "qqqChangePct": 0.19,
-    "topSetup": "ASTS",
-    "engine": "gemini"
   }
 ]
