@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-25T04:52:58Z",
-  "updatedAtHkt": "2026-12-25 12:52 HKT",
+  "updatedAtUtc": "2026-12-25T05:50:29Z",
+  "updatedAtHkt": "2026-12-25 13:50 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-24 23:52 EST"
+    "etTime": "2026-12-25 00:50 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -119,6 +119,24 @@
       "trend": "偏弱整理"
     },
     {
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "type": "ETF",
+      "categoryId": "macro",
+      "categoryName": "大市 ETF",
+      "price": 332.44,
+      "prevClose": 331.31,
+      "changePct": 0.34,
+      "change5dPct": -1.99,
+      "dayHigh": 334.11,
+      "dayLow": 332.05,
+      "sma20": 337.62,
+      "rsi14": 37.4,
+      "atr14": 6.15,
+      "volRatio": 0.32,
+      "trend": "偏弱整理"
+    },
+    {
       "symbol": "^VIX",
       "name": "CBOE Volatility Index",
       "type": "Index",
@@ -128,11 +146,11 @@
       "prevClose": 15.68,
       "changePct": -5.48,
       "change5dPct": -27.28,
-      "dayHigh": 15.69,
-      "dayLow": 14.69,
+      "dayHigh": 0.0,
+      "dayLow": 0.0,
       "sma20": 20.76,
       "rsi14": 36.8,
-      "atr14": 2.97,
+      "atr14": 4.02,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -1039,15 +1057,6 @@
   ],
   "news": [
     {
-      "category": "AI & 晶片",
-      "title": "Why Anthropic Stock Surged Today - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NR083cW0yeFBVYXlBWWxRQXFHRzZ2cDROWVZPM2w4dWRJQmtVdGJyS21jMEQycWxnc1NIMEZVVzJfYVhPOHBEYXhwcmhxYXdBdW1WRi1jZy13N29ESWxpX2k1ZU5BRllTSzloMmdLbVhEQQ?oc=5",
-      "source": "Nasdaq",
-      "published": "Wed, 23 Dec 2026 22:32:00 GMT",
-      "sentiment": "bullish",
-      "urgent": true
-    },
-    {
       "category": "Fed & 息率",
       "title": "Traders bet on further Fed rate hikes in 2027 - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
@@ -1108,6 +1117,15 @@
       "source": "Stocktwits",
       "published": "Thu, 24 Dec 2026 16:24:00 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Thu, 24 Dec 2026 14:52:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1305,83 +1323,97 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（AI & 晶片）：Why Anthropic Stock Surged Today - Nasdaq"
+      "message": "重要宏觀/突發消息（Fed & 息率）：Traders bet on further Fed rate hikes in 2027 - Yahoo Finance"
     }
   ],
   "analysis": {
-    "sentiment": "bullish",
-    "sentimentLabel": "偏多樂觀",
-    "headline": "美股大市企穩反彈，AI晶片與Crypto概念成市場焦點",
-    "summary": "聖誕假期前夕美股交投平穩，SPY與QQQ連升數日，VIX回落至14.82低位反映恐慌情緒消退。宏觀面上，市場消化2027年聯儲局（Fed）可能加息的預期及通脹數據，而中美延長貿易休戰半年以及晶片法案陰霾未阻資金流入AI板塊。Anthropic推出新模型刺激相關AI股（ANT）暴衝，同時比特幣回穩帶動IBIT及MSTR等Crypto概念股大幅反彈，資金輪動健康。",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "大市高企但通脹陰霾揮之不去，2027年加息預期升溫令市場轉趨謹慎",
+    "summary": "美股大市近期在高位震盪，SPY及QQQ等指數受惠於大型科企支撐，但最新的PCE通脹數據黏性高，市場開始押注Fed在2027年進一步加息，VIX回落至14.82顯示短期恐慌情緒暫緩。政治面上，美中延長貿易休戰6個月但晶片法案仍存變數。資金流向方面，Crypto相關板塊如IBIT與MSTR單日顯著反彈，而傳統晶片股則在消息面下表現分化，整體投資策略宜保持防守並精選板塊輪動。",
     "keyDrivers": [
-      "VIX指數大跌近27%至14.82，市場風險偏好（Risk-on）顯著回升。",
-      "Anthropic推出Claude Opus 5.6並擊敗對手，帶動AI及相關概念股強勢破頂。",
-      "中美貿易休戰期延長六個月，紓緩地緣政治對供應鏈的短期衝擊。"
+      "通脹數據黏性增加，市場定價2027年Fed可能進一步加息",
+      "美中延長貿易休戰六個月，但晶片禁令與地緣政治帶來不確定性",
+      "Crypto相關資產（IBIT、MSTR）強勢反彈，資金在不同板塊間快速輪動"
     ],
     "sectorHighlights": [
-      "最強板塊：AI & 晶片及 Crypto 相關，受 Anthropic 股價暴漲與比特幣反彈帶動，相關標的如 ANT、MSTR、IBIT 錄得強勁升幅。",
-      "最弱板塊：傳統半導體晶片（如 SMH、SOXX）表現相對呆滯，部分前期急升的記憶體股份出現短線回吐。",
-      "其他輪動：醫療生科（如 LLY、XLV）及金融板塊（XLF）穩步向上，資金呈分散配置態勢。"
+      "Crypto相關板塊最強，受惠於代幣化及鏈上交易前景，IBIT與MSTR單日錄得顯著升幅。",
+      "AI與晶片板塊相對弱勢，受特朗普晶片法案變數及美中貿易角力影響，多隻晶片股（如AMD、MRVL）走弱。",
+      "防守型及傳統板塊如金融（XLF）與能源（XLE）維持溫和資金流入。"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "ANT",
-        "name": "Anthropic / AI概念",
-        "category": "AI / 晶片",
-        "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$152.00 - $157.00",
-        "topProfit": "$180.00",
-        "stopLoss": "$145.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-5 個交易日",
-        "thesis": "Claude Opus 5.6 基準測試大勝對手，股價連日爆發成交配合，動能強勁，短線有望挑戰新高。",
-        "invalidation": "失守 $145.00 或跌穿 5 天線支持。"
-      },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$27.50 - $28.10",
+        "entryZone": "$27.50 - $28.30",
         "topProfit": "$31.50",
-        "stopLoss": "$26.50",
-        "riskReward": "1 : 2.2",
+        "stopLoss": "$26.80",
+        "riskReward": "1 : 2.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "比特幣維持反彈勢頭，IBIT單日漲逾5%，資金流入明顯，技術面突破SMA20後向上發散。",
-        "invalidation": "跌穿 $26.50 或成交量急速萎縮。"
+        "thesis": "Crypto板塊近日出現強勁資金流入，IBIT單日急升逾5%，突破近期整固區間，短線動能良好。",
+        "invalidation": "若失守 SMA20 28.12 及止損價 $26.80則勢頭失效。"
+      },
+      {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "category": "大市 ETF",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$735.00 - $740.00",
+        "topProfit": "$755.00",
+        "stopLoss": "$728.00",
+        "riskReward": "1 : 2.0",
+        "timeframe": "3-7 個交易日",
+        "thesis": "大市企穩在 SMA20 ($720.70) 上方，RSI 56.6 處於健康水平，待回測支撐位時可考慮吸納。",
+        "invalidation": "若跌破 SMA20 支撐及止損價 $728.00則代表大市轉弱。"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$152.00 - $157.00",
+        "topProfit": "$175.00",
+        "stopLoss": "$145.00",
+        "riskReward": "1 : 2.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "AI板塊中表現突出的焦點股份，5日升幅顯著，Claude Opus 5.6基準測試勝出帶動股價創高。",
+        "invalidation": "若跌穿 $145.00 關鍵防守位則技術形態破壞。"
       },
       {
         "symbol": "XLF",
-        "name": "金融 ETF",
+        "name": "Financial Select Sector SPDR Fund",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$55.50 - $56.10",
-        "topProfit": "$58.00",
+        "entryZone": "$55.50 - $56.00",
+        "topProfit": "$57.80",
         "stopLoss": "$54.80",
         "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "受惠於經濟軟著陸預期及資金輪動，突破 SMA20 後穩步向上，RSI處於中性健康水平。",
-        "invalidation": "失守 $54.80 關鍵 Support。"
+        "timeframe": "2-6 個交易日",
+        "thesis": "金融板塊走勢穩健，高息環境預期有利銀行淨息差，股價企穩於 SMA20 ($55.31) 之上。",
+        "invalidation": "若失守 $54.80 則顯示買盤無力。"
       },
       {
-        "symbol": "LLY",
-        "name": "禮來",
-        "category": "醫療 / 生科",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$1330.00 - $1350.00",
-        "topProfit": "$1410.00",
-        "stopLoss": "$1310.00",
+        "symbol": "TLT",
+        "name": "iShares 20+ Year Treasury Bond ETF",
+        "category": "大市 ETF",
+        "direction": "HEDGE",
+        "confidence": "中低",
+        "entryZone": "$79.20 - $79.70",
+        "topProfit": "$81.50",
+        "stopLoss": "$78.50",
         "riskReward": "1 : 2.0",
-        "timeframe": "2-5 個交易日",
-        "thesis": "大市值醫療巨頭步入整固期後見買盤承接，RSI偏低具反彈空間，適合逢低吸納。",
-        "invalidation": "跌破 $1310.00 則代表弱勢持續。"
+        "timeframe": "3-10 個交易日",
+        "thesis": "加息預期升溫壓抑債價，但長債ETF在貼近前低位置有對沖組合風險的配置價值。",
+        "invalidation": "若通脹數據再度超預期推升債息並跌穿 $78.50。"
       }
     ],
-    "riskWatch": "儘管短期氣氛樂觀，但市場對2027年聯儲局加息預期升溫，加上美國政治對晶片政策的不確定性，可能引發市況突發震盪，需嚴控注碼。",
+    "riskWatch": "需密切留意 2027 年加息路徑預期變化對債市及科技股估值的壓抑，以及地緣政治與美國晶片法案落實時對半導體板塊帶來的波動性風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

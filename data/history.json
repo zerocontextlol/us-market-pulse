@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T05:50:29Z",
+    "updatedAtHkt": "2026-12-25 13:50 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "大市高企但通脹陰霾揮之不去，2027年加息預期升溫令市場轉趨謹慎",
+    "summary": "美股大市近期在高位震盪，SPY及QQQ等指數受惠於大型科企支撐，但最新的PCE通脹數據黏性高，市場開始押注Fed在2027年進一步加息，VIX回落至14.82顯示短期恐慌情緒暫緩。政治面上，美中延長貿易休戰6個月但晶片法案仍存變數。資金流向方面，Crypto相關板塊如IBIT與MSTR單日顯著反彈，而傳統晶片股則在消息面下表現分化，整體投資策略宜保持防守並精選板塊輪動。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T04:52:58Z",
     "updatedAtHkt": "2026-12-25 12:52 HKT",
     "mode": "hourly",
