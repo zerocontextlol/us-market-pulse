@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T11:38:03Z",
+    "updatedAtHkt": "2026-12-25 19:38 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市窄幅高開，通脹黏性與AI概念板塊交織分化",
+    "summary": "美股盤前維持偏好，SPY與QQQ延續5日升勢，VIX回落至14.82，反映市場恐慌情緒暫緩。宏觀面上，美國PCE通脹數據維持黏性，市場甚至預期2027年Fed仍有加息壓力；加上特朗普關稅及晶片政策帶來地緣政治不確定性。然而，AI相關股份（如Anthropic概念 ANT）表現亮眼創新高，Crypto板塊（IBIT、MSTR）亦受資金追捧強彈。整體資金在宏觀陰霾與特定科技板塊狂熱中拉鋸，短線需防範政策與利率預期反覆。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T10:42:23Z",
     "updatedAtHkt": "2026-12-25 18:42 HKT",
     "mode": "hourly",

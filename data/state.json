@@ -1,6 +1,7 @@
 {
   "lastPrices": {
     "SPY": 740.23,
+    "QQQ": 680.84,
     "VOO": 680.68,
     "DIA": 504.53,
     "IWM": 268.07,
@@ -58,6 +59,6 @@
     "XLC": 118.03,
     "XLP": 89.01
   },
-  "lastFullUpdateUtc": "2026-12-25T10:42:23Z",
+  "lastFullUpdateUtc": "2026-12-25T11:38:03Z",
   "lastAlertUtc": "2026-12-24T22:09:11Z"
 }
