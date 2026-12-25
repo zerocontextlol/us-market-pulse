@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-25T22:37:53Z",
-  "updatedAtHkt": "2026-12-26 06:37 HKT",
-  "mode": "hourly",
+  "updatedAtUtc": "2026-12-25T22:43:11Z",
+  "updatedAtHkt": "2026-12-26 06:43 HKT",
+  "mode": "daily",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-25 17:37 EST"
+    "etTime": "2026-12-25 17:43 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1093,6 +1093,15 @@
       "urgent": true
     },
     {
+      "category": "美股大市",
+      "title": "Why Cleveland-Cliffs Stock Surged This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 25 Dec 2026 18:40:29 +0000",
+      "sentiment": "bullish",
+      "urgent": true
+    },
+    {
       "category": "AI & 晶片",
       "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5",
@@ -1103,19 +1112,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzcwTU5zbFZ4NXUyc3BUTnREbUVMNm1FcDlkTHd2SU44dlpsd3JtYlExTWFFQm1lYUlCUkdGaWdNTWdwd3ZZUzU0M0N0NHNKdHpLd2dvZTc4dXJLNWlZTkFtUEZqMk13ckhUMktjWlF2QzhiNXFfUWRkeTZnWXhnODI2TGhqSGNWZkVyVFIxVGNPd0p1MDRVNlJYbndsbHBKVWdhRg?oc=5",
-      "source": "Barchart.com",
-      "published": "Fri, 25 Dec 2026 18:00:04 GMT",
+      "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 13:09:48 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmh6eXNSekFmQ0JJLVY3YXBKVkc5dmJmSmNjVmt2ejdtUzNWN0RweHNzdjIycWN2T1ZpV3B4YmlCaGR4VloyaFFVTmZIaEljQ2Q0UGpfY1JQNjk2aUE3UnBDNGd4cGR0ckNaRmJzWGFsMzZScU50SHVvQjhZSG91Q3kzR0JoV2xadWhJXzQzZk5qckdqak9MRU16Sk9wMEFQeWxzdWctMGU4a3RTTTBhdGREWTl5eHl1UWwwNw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 13:09:48 GMT",
+      "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzcwTU5zbFZ4NXUyc3BUTnREbUVMNm1FcDlkTHd2SU44dlpsd3JtYlExTWFFQm1lYUlCUkdGaWdNTWdwd3ZZUzU0M0N0NHNKdHpLd2dvZTc4dXJLNWlZTkFtUEZqMk13ckhUMktjWlF2QzhiNXFfUWRkeTZnWXhnODI2TGhqSGNWZkVyVFIxVGNPd0p1MDRVNlJYbndsbHBKVWdhRg?oc=5",
+      "source": "Barchart.com",
+      "published": "Fri, 25 Dec 2026 18:00:04 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1211,20 +1220,11 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
-      "source": "MarketWatch",
-      "published": "Thu, 24 Dec 2026 08:03:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTBNRFZWZE1ILTJYZWQxX2hsRHFtVG9nTHdlUHQxU1Fvc2p0Mjg0S1hmdmFkS0IyTjFFU1Q4V3F2UnBFUmtvQU14YjNHWXNMQy1xVXAzZkZ4ODI3MTdJZnYwcXpPNEdMazlZcm83UF83MGNIZmFWQ19zX2NwQVEyQUNiYm8zdVczRV9RNGFCTk9NVGNjSzRRVm9hMGxjLUM1WFlJYm0yR2JFVHNtcGNqenJaSWs2MUdFMGR1OUFMNTBIRm41R0E?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 23 Dec 2026 15:29:24 GMT",
-      "sentiment": "bullish",
+      "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
+      "source": "Fox Business",
+      "published": "Wed, 23 Dec 2026 12:21:00 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1237,38 +1237,11 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
-      "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 21:02:45 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 20:32:44 +0000",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
-      "link": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 20:17:00 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-      "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 20:02:34 +0000",
+      "category": "政治 & 外交",
+      "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTBNRFZWZE1ILTJYZWQxX2hsRHFtVG9nTHdlUHQxU1Fvc2p0Mjg0S1hmdmFkS0IyTjFFU1Q4V3F2UnBFUmtvQU14YjNHWXNMQy1xVXAzZkZ4ODI3MTdJZnYwcXpPNEdMazlZcm83UF83MGNIZmFWQ19zX2NwQVEyQUNiYm8zdVczRV9RNGFCTk9NVGNjSzRRVm9hMGxjLUM1WFlJYm0yR2JFVHNtcGNqenJaSWs2MUdFMGR1OUFMNTBIRm41R0E?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 23 Dec 2026 15:29:24 GMT",
       "sentiment": "bullish",
       "urgent": false
     },
@@ -1279,6 +1252,33 @@
       "source": "美股大市",
       "published": "Fri, 25 Dec 2026 18:32:33 +0000",
       "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 25 Dec 2026 22:25:01 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+      "link": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 25 Dec 2026 19:50:02 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 25 Dec 2026 20:59:03 +0000",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1329,91 +1329,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市高企但通脹黏性增添變數，AI與加密資產資金輪動活躍。",
-    "summary": "美股大市維持溫和上揚，SPY與QQQ企穩於SMA20之上，VIX急跌至14.82顯示市場恐慌情緒消退。然而，最新PCE與CPI數據突顯美國通脹黏性，市場預期FOMC於2027年將持續加息，債市TLT受壓。板塊方面，AI板塊受Anthropic（ANT）破頂帶動保持熱度，而Crypto相關的IBIT及MSTR單日錄得強勁反彈，資金在科技股與高貝塔資產之間積極尋找輪動機會。",
+    "headline": "通脹黏性推動Fed加息預期，科技與加密貨幣逆市強勢",
+    "summary": "市場在假期期間聚焦最新的通脹及PCE數據，顯示美國通脹黏性仍然較高，令FOMC在2027年的加息路徑維持預期。然而，美股大市如SPY與QQQ在強勁AI概念（如Anthropic相關的ANT爆發）及Crypto相關板塊（IBIT、MSTR）強勢帶動下表現抗跌。VIX大幅回落至14.82，反映市場恐慌情緒降溫，但宏觀政策與政治對晶片法案的不確定性仍需戒備。",
     "keyDrivers": [
-      "通脹黏性與FOMC加息預期：PCE數據顯示通脹壓力仍在，2027年持續加息陰影籠罩債市。",
-      "AI概念股強勢飆升：Anthropic（ANT）表現搶眼，帶動AI及晶片相關股份交投情緒。",
-      "Crypto相關資產反彈：IBIT與MSTR單日漲幅顯著，帶動高風險胃納資金迴流。"
+      "美國PCE通脹數據持穩帶出黏性，市場定價Fed 2027年持續加息預期",
+      "AI與晶片板塊個別發展，Anthropic (ANT) 相關概念暴漲成市場焦點",
+      "加密貨幣資產與相關ETF（IBIT、MSTR、COIN）單日大幅反彈，帶動風險胃納回升"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關板塊（IBIT、MSTR），受惠於資金再度積極追捧與相關代幣化敘事帶動，單日大漲逾5%。",
-      "最弱板塊：AI / 晶片部分個股（如 AMD、MRVL），受短期獲利回吐及中美晶片出口法規消息擾動而呈現回檔。",
-      "其他值得留意輪動：醫療與生科板塊（如 LLY、XLV）呈現穩健防守性上升，反映資金分散至防守性成長股。"
+      "最強板塊：Crypto相關板塊（IBIT、MSTR）與AI創新股（ANT），受惠資金回流及市場對數碼資產與AI前景的熱情，短線動能強勁。",
+      "最弱板塊：部分傳統半導體與晶片設備股（如AMD、MU、MRVL）出現回吐，受川普對晶片法案政策不確定性影響。",
+      "其他輪動：醫療生科板塊（如LLY、ISRG）交投平穩，國防及航太（ITA、LMT）因地緣政治消息維持溫和漲幅。"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "QQQ",
-        "name": "納指100 ETF",
-        "category": "大市 ETF",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$675.00 - $680.00",
-        "topProfit": "$705.00",
-        "stopLoss": "$665.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-5 個交易日",
-        "thesis": "企穩SMA20 ($656.12) 上方，RSI 60.2 處於健康區間，短線動能支持大市繼續溫和向上。",
-        "invalidation": "若失守SMA20或跌穿 $665.00 則轉趨弱勢。"
-      },
       {
         "symbol": "ANT",
         "name": "Anthropic AI",
         "category": "AI / 晶片",
         "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$152.00 - $157.00",
+        "confidence": "中高",
+        "entryZone": "$152.00 - $157.05",
         "topProfit": "$175.00",
         "stopLoss": "$144.00",
-        "riskReward": "1 : 2.2",
+        "riskReward": "1 : 2.1",
         "timeframe": "1-5 個交易日",
-        "thesis": "創歷史新高後動能強勁，5d% 錄得顯著升幅，市場對其2027年前景高度關注，短線順勢追買。",
-        "invalidation": "若跌穿ATR下軌或失守 $144.00 支撐則看淡。"
+        "thesis": "受惠市場對Anthropic生態及AI概念的熱炒，股價單日急升2.71%，5日累計漲幅達14.22%，RSI 67.1處於強勢區間，動能良好。",
+        "invalidation": "若失守SMA20或跌穿$144.00即告失效。"
       },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中高",
+        "confidence": "高",
         "entryZone": "$27.50 - $28.10",
         "topProfit": "$30.50",
-        "stopLoss": "$26.50",
-        "riskReward": "1 : 2.1",
+        "stopLoss": "$26.60",
+        "riskReward": "1 : 2.0",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日大升超5%，重回SMA20水平，成交與動能回暖，短線具備進一步反彈空間。",
-        "invalidation": "若回吐並跌穿 $26.50 則代表反彈失敗。"
+        "thesis": "Crypto資產反彈帶動IBIT單日漲幅達5.36%，現報$28.1，剛好企穩於SMA20之上，量比回升，有利延續短期反彈浪潮。",
+        "invalidation": "若放量跌穿$26.60支持位則轉趨弱勢。"
       },
       {
-        "symbol": "LLY",
-        "name": "禮來",
-        "category": "醫療 / 生科",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$1335.00 - $1349.81",
-        "topProfit": "$1400.00",
-        "stopLoss": "$1310.00",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-7 個交易日",
-        "thesis": "RSI偏低 (27.3) 顯示處於超賣超穩陣地，股價在支撐位附近有買盤承接，具備技術性反彈契機。",
-        "invalidation": "若帶量跌破 $1310.00 則止損離場。"
-      },
-      {
-        "symbol": "LMT",
-        "name": "洛歇馬丁",
-        "category": "航太 / 衛星",
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "category": "Mag 7",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$618.00 - $624.79",
-        "topProfit": "$650.00",
-        "stopLoss": "$605.00",
+        "entryZone": "$460.00 - $466.63",
+        "topProfit": "$490.00",
+        "stopLoss": "$448.00",
+        "riskReward": "1 : 2.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "作為Mag 7中表現穩健的AI龍頭，股價穩步企於SMA20 ($456.63) 上方，RSI 56.6中性偏強，回測Support後有望再試高位。",
+        "invalidation": "若跌破SMA20支撑位 ($456.63) 須嚴格止損。"
+      },
+      {
+        "symbol": "XLV",
+        "name": "Health Care Select Sector SPDR Fund",
+        "category": "醫療 / 生科",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$180.00 - $181.48",
+        "topProfit": "$187.00",
+        "stopLoss": "$178.50",
         "riskReward": "1 : 1.9",
         "timeframe": "3-7 個交易日",
-        "thesis": "5日表現強勁 (+7.23%)，企穩於SMA20 ($609.15) 之上，防守與動能兼備。",
-        "invalidation": "若失守SMA20支撐則取消部署。"
+        "thesis": "醫療防守板塊在宏觀加息預期升溫下具備避險配置價值，股價企穩於SMA20 ($180.30) 附近，適合低吸配置。",
+        "invalidation": "若跌穿$178.50或ATR14下軌則取消部署。"
       }
     ],
-    "riskWatch": "須密切留意美國通脹黏性帶來的FOMC加息預期升溫，債市利率波動可能對高估值科技股構成壓抑；同時留意中美地緣政治及晶片出口法規對半導體板塊的突發衝擊。",
+    "riskWatch": "需密切留意美國通脹數據黏性帶來的FOMC 2027年持續加息壓力，以及政界對晶片法案及關稅政策的進一步動向，同時防範VIX處於低位可能引發的突發震盪。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

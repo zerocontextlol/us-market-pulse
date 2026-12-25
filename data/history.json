@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T22:43:11Z",
+    "updatedAtHkt": "2026-12-26 06:43 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "通脹黏性推動Fed加息預期，科技與加密貨幣逆市強勢",
+    "summary": "市場在假期期間聚焦最新的通脹及PCE數據，顯示美國通脹黏性仍然較高，令FOMC在2027年的加息路徑維持預期。然而，美股大市如SPY與QQQ在強勁AI概念（如Anthropic相關的ANT爆發）及Crypto相關板塊（IBIT、MSTR）強勢帶動下表現抗跌。VIX大幅回落至14.82，反映市場恐慌情緒降溫，但宏觀政策與政治對晶片法案的不確定性仍需戒備。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T22:37:53Z",
     "updatedAtHkt": "2026-12-26 06:37 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.89,
     "topSetup": "ASTS",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T14:52:10Z",
-    "updatedAtHkt": "2026-12-23 22:52 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣貿易憂慮升溫疊加通脹陰霾，晶片股重挫拖累科指偏軟",
-    "summary": "美股早段受壓，核心驅動來自特朗普警告晶片出口禁令恐觸發貿易戰，加上中國或考慮全面禁止稀土出口作反擊，令AI/晶片股（如SMH、SOXX、NVDA、AMD）遭遇顯著沽壓。宏觀面上，黏性通脹與PCE數據高企令市場憂慮FOMC在2027年維持加息軌跡。資金流向呈現板塊輪動，防守性板塊與航太、Crypto相關標的（如IBIT）表現相對硬淨，VIX微升至17.23，整體大市處於高位震盪整固期。",
-    "spyChangePct": -0.11,
-    "qqqChangePct": -0.87,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
