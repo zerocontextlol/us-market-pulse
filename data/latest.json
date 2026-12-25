@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-25T14:44:46Z",
-  "updatedAtHkt": "2026-12-25 22:44 HKT",
+  "updatedAtUtc": "2026-12-25T15:28:48Z",
+  "updatedAtHkt": "2026-12-25 23:28 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2026-12-25 09:44 EST"
+    "etTime": "2026-12-25 10:28 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -857,6 +857,24 @@
       "trend": "上升趨勢"
     },
     {
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "type": "Stock",
+      "categoryId": "space",
+      "categoryName": "航太 / 衛星",
+      "price": 155.15,
+      "prevClose": 154.91,
+      "changePct": 0.15,
+      "change5dPct": 1.8,
+      "dayHigh": 157.2,
+      "dayLow": 154.9,
+      "sma20": 143.35,
+      "rsi14": 77.5,
+      "atr14": 6.68,
+      "volRatio": 0.38,
+      "trend": "偏強超買"
+    },
+    {
       "symbol": "RKLB",
       "name": "Rocket Lab",
       "type": "Stock",
@@ -1121,11 +1139,11 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Extends Rebound, Nears Record High - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkRibV9ralRTTTl4ZzhnUUE3N096aGNDbG1CcnBrdXoteEpJMjE3cDR1U0RpOVkteUp1TXVoM3BLdHFhN2ZWQzlvS25rTE1Bd2toYkN5MDJ3UHVHR3pxeS1oZjJrSEM2NFhMZjZwZGJvclYyc0ExSHdNZlVWQ3lOalFwd2w4NzhmRF9rZFJR?oc=5",
+      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
       "source": "Investor's Business Daily",
-      "published": "Thu, 24 Dec 2026 18:07:00 GMT",
-      "sentiment": "bullish",
+      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1157,11 +1175,11 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Why is Coinbase stock climbing today? - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHazFQZUR2TlFINDh1UEFkWjh1aDZNaUNDR3VWYS16REc3LXFyNW5yV1llNEpBTS1UeDVMMVdob2J0bzk3Z2g3Z3pUU0ZXT2FydTdpajVkalZYMDJsWnpkNWZ4Um13Wl9vTThweUlXZ0hBSlpydERWU2c5MmhxMzdnSmNxeXZ2d0NxWHZpNzNOMng0UUw2QmJ5ZGFVVU0?oc=5",
-      "source": "Investing.com",
-      "published": "Thu, 24 Dec 2026 20:47:38 GMT",
-      "sentiment": "neutral",
+      "title": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 20 Dec 2026 18:26:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1193,19 +1211,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDk4TTRVYTlMenExaDRhVVQzdG9IMVpfeXNkZXRiNjVKZ3hDbDVjMXhPLXVtMnVua2lkNTJ1YmtjeEVnbU5sRDd2Y25aeC02QnRPZmNwY2tORm5hRXJZTURmcE55WGFITGphbFdHcFV5S2x0akMxSUYySXRUNlpRT3Fmbk5jcFl2T25RQ1RtbjUwWlJ2WUtnalpqNEFtWGZZMC1iVmhoWnUtUEFF0gGyAUFVX3lxTE1DcjNUdHl6cGtLUVZvZVpZWmw3eVo0cGlZOXp1TkFlMGY1Q05PS3oyZGlIWERIazNiZGdOckNRSXozdFpISXpsWWNEWjRCMi03Z3Bnd3U4Z0JCWmhndG15Q2k3RDV1V2piOGVHeW1NVzZhVlpiMWhrNTdvNldyQzdUOVljVHMtYXNKdTBCWVJfRVhURl9QcVJRaERjcWZZU1VqY1AteFVtV0l6V2NnUHUtQ3c?oc=5",
-      "source": "Fox Business",
-      "published": "Wed, 23 Dec 2026 12:21:00 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
-      "source": "MarketWatch",
-      "published": "Thu, 24 Dec 2026 08:03:00 GMT",
+      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 24 Dec 2026 17:12:09 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1219,47 +1228,56 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Here’s What Supports Intercontinental Exchange (ICE) in Q3",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/supports-intercontinental-exchange-ice-q3-142815250.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 14:28:15 +0000",
+      "category": "政治 & 外交",
+      "title": "A Geopolitical Year Ahead - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54azNaUVlxLVB2dmV6YzdPeXBYSHpWRDRiWC16OGNwa1JGQlVkdWZHVkdmeUM5N0RXOGgxZFg1THN1Rk5pdXBfMWRNejRKS3NOU1Axem5rZjZiYjhzYm0xRnhXTTM1emZ2aTdvd1c4Q1hOZw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 24 Dec 2026 17:05:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook",
-      "link": "https://finance.yahoo.com/healthcare/articles/astrazeneca-azn-broad-r-d-142024199.html?.tsrc=rss",
+      "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 14:20:24 +0000",
+      "published": "Fri, 25 Dec 2026 15:04:08 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Smartphones Were Supposed to Kill Garmin. $1,000 Invested a Decade Ago Is Worth More Than $6,500 Now",
-      "link": "https://247wallst.com/investing/2026/12/25/smartphones-were-supposed-to-kill-garmin-1000-invested-a-decade-ago-is-worth-more-than-6500-now/?.tsrc=rss",
+      "title": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-struggled-accelerate-150126289.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 14:27:23 +0000",
+      "published": "Fri, 25 Dec 2026 15:01:26 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
+      "title": "Strong Execution and Market Share Expansion Position TJX Companies (TJX) for Long-Term Growth",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strong-execution-market-share-expansion-145848996.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 13:00:06 +0000",
+      "published": "Fri, 25 Dec 2026 14:58:48 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Why Does Parnassus See Waste Management (WM) as an Increasingly Attractive Buying Opportunity?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-does-parnassus-see-waste-145202846.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 25 Dec 2026 14:52:02 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "AbbVie Inc. (ABBV) is Attracting Investor Attention: Here is What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/abbvie-inc-abbv-attracting-investor-130006980.html?.tsrc=rss",
+      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 13:00:06 +0000",
+      "published": "Fri, 25 Dec 2026 14:50:45 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
