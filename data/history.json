@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T04:52:58Z",
+    "updatedAtHkt": "2026-12-25 12:52 HKT",
+    "mode": "hourly",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "美股大市企穩反彈，AI晶片與Crypto概念成市場焦點",
+    "summary": "聖誕假期前夕美股交投平穩，SPY與QQQ連升數日，VIX回落至14.82低位反映恐慌情緒消退。宏觀面上，市場消化2027年聯儲局（Fed）可能加息的預期及通脹數據，而中美延長貿易休戰半年以及晶片法案陰霾未阻資金流入AI板塊。Anthropic推出新模型刺激相關AI股（ANT）暴衝，同時比特幣回穩帶動IBIT及MSTR等Crypto概念股大幅反彈，資金輪動健康。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T03:49:23Z",
     "updatedAtHkt": "2026-12-25 11:49 HKT",
     "mode": "hourly",
