@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T09:45:08Z",
+    "updatedAtHkt": "2026-12-25 17:45 HKT",
+    "mode": "hourly",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "聖誕前夕美股氣氛回暖，VIX回落，AI與Crypto板塊成焦點",
+    "summary": "美股在盤前交易時段維持向好氣氛，SPY與QQQ分別錄得升幅，VIX大幅回落逾5%，反映市場恐慌情緒消散。宏觀面上，雖然PCE通脹數據黏性令市場對2027年Fed Rate Hikes保持警惕，但中美貿易休戰延長及特朗普對晶片法案的動向暫時緩和了外交憂慮。AI股份如Anthropic (ANT) 創歷史新高，帶動科技與Crypto相關嘅IBIT、MSTR表現強勢，資金流向明顯偏向風險資產。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T08:53:42Z",
     "updatedAtHkt": "2026-12-25 16:53 HKT",
     "mode": "hourly",
