@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T22:37:53Z",
+    "updatedAtHkt": "2026-12-26 06:37 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高企但通脹黏性增添變數，AI與加密資產資金輪動活躍。",
+    "summary": "美股大市維持溫和上揚，SPY與QQQ企穩於SMA20之上，VIX急跌至14.82顯示市場恐慌情緒消退。然而，最新PCE與CPI數據突顯美國通脹黏性，市場預期FOMC於2027年將持續加息，債市TLT受壓。板塊方面，AI板塊受Anthropic（ANT）破頂帶動保持熱度，而Crypto相關的IBIT及MSTR單日錄得強勁反彈，資金在科技股與高貝塔資產之間積極尋找輪動機會。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "QQQ",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T21:09:11Z",
     "updatedAtHkt": "2026-12-26 05:09 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.11,
     "qqqChangePct": -0.87,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T13:57:10Z",
-    "updatedAtHkt": "2026-12-23 21:57 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美股盤前承壓震盪，中美貿易戰憂慮與2027年加息預期成焦點",
-    "summary": "今日盤前美股受地緣政治及宏觀貨幣政策夾擊。川普警告晶片出口限制恐引發大型貿易戰，加上中國考慮稀土出口禁令，拖累部分AI晶片股（如ANT、NBIS）回落。聯準會（Fed）2027年利率動向及通膨數據備受關注，聯準會近期重啟加息預期令市場情緒轉趨審慎。資金在防守性板塊與強勢科技股之間輪動，VIX微升至17.22，短線操作宜控制倉位，留意Key Support及關稅後續發展。",
-    "spyChangePct": 0.56,
-    "qqqChangePct": 0.19,
-    "topSetup": "ASTS",
     "engine": "gemini"
   }
 ]
