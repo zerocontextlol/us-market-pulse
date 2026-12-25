@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T13:23:05Z",
+    "updatedAtHkt": "2026-12-25 21:23 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "市場受2027年加息預期與通脹黏性困擾，美股窄幅震盪等待方向",
+    "summary": "截至2026年12月25日盤前，宏觀面受PCE通脹黏性及Traders押注Fed於2027年繼續rate hikes影響，債市與大市承壓，VIX回落至14.82。盤面資金局部活躍於Crypto相關標的（如IBIT、MSTR）及AI新星ANT（Anthropic概念創新高），但傳統晶片股及防守板塊現分化。整體策略宜保持謹慎，嚴控倉位。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T12:46:56Z",
     "updatedAtHkt": "2026-12-25 20:46 HKT",
     "mode": "hourly",
