@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-25T01:57:43Z",
+    "updatedAtHkt": "2026-12-25 09:57 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "PCE通脹黏性升溫加息憂慮，美股窄幅震盪但AI及晶片股造好。",
+    "summary": "截至2026年12月24日休市，最新PCE通脹數據顯示美國通脹維持黏性，市場對聯儲局（Fed）2027年繼續加息的憂慮升溫，金價受壓而VIX跌至14.82。中美延長貿易休戰六個月帶動美股期貨回暖，標普SPY及納指QQQ在5天內錄得逾5%升幅。資金持續追捧AI應用及晶片股，Anthropic（ANT）因新AI基準測試大勝而股價飆升，短期大市在通脹與政策不明朗下維持板塊輪動格局。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 1.21,
+    "topSetup": "QQQ",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-25T00:53:31Z",
     "updatedAtHkt": "2026-12-25 08:53 HKT",
     "mode": "hourly",
