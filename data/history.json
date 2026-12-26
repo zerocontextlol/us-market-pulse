@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T08:40:18Z",
+    "updatedAtHkt": "2026-12-26 16:40 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市節節上升但通脹隱憂浮現，Crypto及AI板塊成焦點",
+    "summary": "市場於假期期間維持休市，但早前美股展現韌性，SPY與QQQ企穩SMA20上方，VIX大跌逾27%至14.82。然而，宏觀面上美國通脹數據Sticky，令FOMC在2027年加息預期升溫；政治及外交層面則聚焦中美晶片關稅及貿易戰動向。資金流向方面，Crypto相關股份（如IBIT、MSTR）受惠資金炒作單日急彈，而AI相關股份（如ANT）亦因Anthropic相關消息成市場焦點，惟投資者需警惕高息環境對估值嘅壓抑。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T07:51:43Z",
     "updatedAtHkt": "2026-12-26 15:51 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T23:35:23Z",
-    "updatedAtHkt": "2026-12-24 07:35 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "晶片股受地緣政治壓力回吐，大市高位整固，資金局部流向Crypto與防守板塊。",
-    "summary": "今日美股受特朗普警告晶片出口管制法案恐引發貿易戰影響，AI/晶片股（如SMH、MRVL、ARM）顯著受壓回吐。宏觀面上，美國通脹數據持續頑固（Sticky Inflation），令市場對Fed未來息率路徑保持警惕。大市ETF表現分化，標普500（SPY）與道指（DIA）微升，但科技股納指（QQQ）略軟。資金短線由高位AI晶片流出，轉入Crypto相關股（如IBIT、MSTR）及部分防守/能源板塊，VIX急跌後在15.68低位徘徊，反映市場觀望氣氛濃厚，短線操作宜控制倉位。",
-    "spyChangePct": 0.4,
-    "qqqChangePct": -0.11,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
