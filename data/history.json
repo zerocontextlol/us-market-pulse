@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T04:43:16Z",
+    "updatedAtHkt": "2026-12-26 12:43 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性推動Fed加息預期，AI概念分化但 Crypto 板塊逆市造好",
+    "summary": "截至2026年12月25日，美股大市於假期氣氛與宏觀數據交織下窄幅上行，SPY微升0.79%，VIX急跌逾27%至14.82，反映市場恐慌情緒短暫消退。然而，最新PCE與CPI數據顯示美國通脹具黏性，市場押注Fed 2027年將進一步加息。AI與晶片板塊近期出現高位回調（如SMH、SOXX偏軟），但Anthropic（ANT）概念股受 Opus 消息激勵爆發，大升2.71%（5日累計漲幅超14%）。同時，Crypto相關資產如IBIT (+5.36%) 與 MSTR (+7.31%) 展現強勁資金流入，呈現明顯嘅板塊輪動與資金分化現象。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.0,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T03:41:19Z",
     "updatedAtHkt": "2026-12-26 11:41 HKT",
     "mode": "hourly",
@@ -763,19 +776,6 @@
     "summary": "截至2026年12月23日盤後，大市在通脹數據偏高及聯儲局2027年息率預期受壓下表現分化，SPY靠穩而QQQ微跌，VIX顯著回落至15.68。政治面因特朗普晶片法案與關稅警告引發貿易戰擔憂，拖累SMH、SOXX及MRVL、ARM等AI晶片股顯著向下。資金轉向Crypto相關股份（IBIT、MSTR）及傳統板塊防守，整體市場短線處於高位消化消息期。",
     "spyChangePct": 0.4,
     "qqqChangePct": -0.11,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T20:59:02Z",
-    "updatedAtHkt": "2026-12-24 04:59 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "晶片股受地緣政治與出口管制憂慮拖累回吐，大市高位震盪",
-    "summary": "美股開市中，大市 ETF 如 SPY 與 QQQ 表現分化，VIX 大幅回落至 15.86。然而，由於市場憂慮中美晶片出口管制法案可能引發貿易戰，加上最新 11 月 PCE 通脹按年升 3.8% 顯示黏性持續，令聯儲局 2027 年息率路徑受關注。資金明顯由 AI 晶片股（如 SMH、SOXX、MRVL、ARM 顯著下挫）流出，轉入能源、金融及加密貨幣相關股份尋求短線機會，整體市況偏向謹慎防守。",
-    "spyChangePct": 0.42,
-    "qqqChangePct": -0.05,
     "topSetup": "IBIT",
     "engine": "gemini"
   }
