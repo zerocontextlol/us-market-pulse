@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T05:38:37Z",
+    "updatedAtHkt": "2026-12-26 13:38 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市假期交投清淡，市場消化Fed再加息預期及Anthropic AI熱潮",
+    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ企穩SMA20之上，VIX跌至14.82反映恐慌情緒消退。然而，宏觀面受PCE通脹黏性影響，市場預期聯儲局（Fed）2027年將持續加息，債市TLT受壓。板塊方麵，Crypto相關嘅IBIT同MSTR單日強勢反彈，AI及晶片股如ANT因Anthropic Opus消息備受關注，但半導體整體呈分化；短線資金在宏觀息口陰霾下保持謹慎，輪動至防守性較強嘅板塊。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T04:43:16Z",
     "updatedAtHkt": "2026-12-26 12:43 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "通脹黏性與地緣晶片禁令夾擊，AI晶片回吐而Crypto回暖",
     "summary": "美國11月核心通脹高企加強聯儲局2027年加息預期，加上特朗普關稅與晶片出口法案引發貿易戰憂慮，拖累美股大市表現。資金在盤後出現明顯板塊輪動，AI/晶片股（如 SMH、MRVL、ARM）受壓重挫，單日錄得 3% 至 6% 唔等跌幅；相反，Crypto相關資產（如 IBIT、MSTR）受惠資金短暫換手而逆市反彈。VIX 急跌至 15.68 但短線宏觀變數未除，操作上宜嚴控倉位、保持靈活。",
-    "spyChangePct": 0.4,
-    "qqqChangePct": -0.11,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T22:24:09Z",
-    "updatedAtHkt": "2026-12-24 06:24 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "通脹黏性與晶片關稅陰霾夾擊，美股高位震盪、AI半導體板塊回吐",
-    "summary": "截至2026年12月23日盤後，大市在通脹數據偏高及聯儲局2027年息率預期受壓下表現分化，SPY靠穩而QQQ微跌，VIX顯著回落至15.68。政治面因特朗普晶片法案與關稅警告引發貿易戰擔憂，拖累SMH、SOXX及MRVL、ARM等AI晶片股顯著向下。資金轉向Crypto相關股份（IBIT、MSTR）及傳統板塊防守，整體市場短線處於高位消化消息期。",
     "spyChangePct": 0.4,
     "qqqChangePct": -0.11,
     "topSetup": "IBIT",
