@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T23:28:04Z",
+    "updatedAtHkt": "2026-12-27 07:28 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-26T22:30:21Z",
     "updatedAtHkt": "2026-12-27 06:30 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 1.21,
     "topSetup": "ANT",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T05:47:22Z",
-    "updatedAtHkt": "2026-12-24 13:47 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市連升後高位震盪，通脹頑固與關稅陰霾牽動神經",
-    "summary": "美股大市經歷短期急彈後於高位整固，SPY 及 QQQ 分別企穩在 SMA20 上方，VIX 急跌至 15.68 反映恐慌情緒暫消。然而，最新數據顯示美國通脹（CPI/PCE）持續頑固，市場憂慮 Fed 利率去向，加上川普重提 50% 汽車關稅及對晶片法案的不確定性，令半導體股出現分化。資金開始由高位回落的 AI 概念股及衛星板塊獲利回吐，短線操作宜採取區間策略，緊盯 Support 位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
