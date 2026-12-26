@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T12:42:48Z",
+    "updatedAtHkt": "2026-12-26 20:42 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-26T11:29:20Z",
     "updatedAtHkt": "2026-12-26 19:29 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "NVDA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T03:47:57Z",
-    "updatedAtHkt": "2026-12-24 11:47 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市連升後遇上晶片法案與通脹黏性隱憂，短線高位震盪觀望",
-    "summary": "美股大市近期連錄升幅，SPY與QQQ 5天升幅顯著，但VIX回落至15.68反映市場避險情緒暫緩。宏觀上，美國通脹數據持續展現黏性，市場預期Fed在2027年維持加息路徑，配合特朗普對晶片出口法案及關稅政策的警告，為科技股帶來回調壓力。資金在板塊間快速輪動，AI晶片股如ANT、SNDK、ARM及VRT錄得較大回吐，而防守性板塊與部分工業、通訊服務板塊（如XLC、XLI）相對硬淨，投資者宜控制注碼並關注Support位表現。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "QQQ",
     "engine": "gemini"
   }
 ]
