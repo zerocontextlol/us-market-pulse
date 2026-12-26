@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T03:41:19Z",
+    "updatedAtHkt": "2026-12-26 11:41 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高位窄幅偏穩，通脹黏性升溫與 Fed 2027 續加息預期成隱憂",
+    "summary": "美股大市於聖誕假期前夕表現偏穩，SPY 與 QQQ 5日漲幅保持正數，VIX 顯著回落至 14.82 顯示恐慌情緒暫消退。然而宏觀面上，PCE 等通脹數據顯示美國通脹黏性持續，市場對 Fed 在 2027 年進一步加息的預期升溫，壓抑債市（TLT 微跌）。板塊表現分化，AI 概念股如 Anthropic (ANT) 帶動相關晶片股造好，而 Crypto 相關如 MSTR 及 IBIT 亦因市場投機熱情錄得顯著單日漲幅。整體資金在假期交投清淡下維持板塊輪動，但高息環境陰霾未散，短線操作宜保持審慎。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T02:43:21Z",
     "updatedAtHkt": "2026-12-26 10:43 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.05,
     "topSetup": "IBIT",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-23T20:12:25Z",
-    "updatedAtHkt": "2026-12-24 04:12 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.23% / QQQ -0.34% / VIX 15.89",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.23%，納指 ETF（QQQ）變動 -0.34%，恐慌指數 VIX 報 15.89。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.23,
-    "qqqChangePct": -0.34,
-    "topSetup": "ASTS",
-    "engine": "rule-based"
   }
 ]

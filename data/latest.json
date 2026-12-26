@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-26T02:43:21Z",
-  "updatedAtHkt": "2026-12-26 10:43 HKT",
+  "updatedAtUtc": "2026-12-26T03:41:19Z",
+  "updatedAtHkt": "2026-12-26 11:41 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-25 21:43 EST"
+    "etTime": "2026-12-25 22:41 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1093,12 +1093,21 @@
       "urgent": true
     },
     {
+      "category": "政治 & 外交",
+      "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
+      "source": "Foreign Policy",
+      "published": "Fri, 25 Dec 2026 20:55:05 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
       "category": "美股大市",
-      "title": "Why Cleveland-Cliffs Stock Surged This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2026/12/25/why-cleveland-cliffs-stock-surged-this-week/?.tsrc=rss",
+      "title": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
+      "link": "https://www.fool.com/investing/2026/12/25/if-a-crash-hits-the-stock-market-history-says-what-panic-selling-usually-costs/?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 18:40:29 +0000",
-      "sentiment": "bullish",
+      "published": "Sat, 26 Dec 2026 03:03:01 +0000",
+      "sentiment": "neutral",
       "urgent": true
     },
     {
@@ -1229,15 +1238,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
-      "source": "MarketWatch",
-      "published": "Thu, 24 Dec 2026 08:03:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
       "title": "A Geopolitical Year Ahead - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54azNaUVlxLVB2dmV6YzdPeXBYSHpWRDRiWC16OGNwa1JGQlVkdWZHVkdmeUM5N0RXOGgxZFg1THN1Rk5pdXBfMWRNejRKS3NOU1Axem5rZjZiYjhzYm0xRnhXTTM1emZ2aTdvd1c4Q1hOZw?oc=5",
       "source": "Seeking Alpha",
@@ -1274,10 +1274,10 @@
     },
     {
       "category": "美股大市",
-      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-      "link": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+      "title": "Viking Therapeutics (VKTX) Shares Moved, What Is Driving Attention Now?",
+      "link": "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-vktx-shares-moved-030854845.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 25 Dec 2026 22:25:01 +0000",
+      "published": "Sat, 26 Dec 2026 03:08:54 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1329,77 +1329,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市高企但通脹陰霾揮之不去，AI焦點轉向Anthropic引發板塊分化",
-    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ連升數日後於SMA20上方整固，VIX急跌至14.82顯示市場恐慌情緒暫消。然而，宏觀面上Sticky US inflation與PCE數據令市場憂慮Fed 2027年將繼續Rate Hikes，對債市（TLT）與高估值股份構成壓力。板塊方面，AI板塊焦點轉向Anthropic（ANT創新高），而晶片股普遍回調；Crypto相關如MSTR與IBIT因資金追捧單日表現搶眼。整體策略宜保持精選個股（Stock Picking），嚴控Risk/Reward。",
+    "headline": "大市高位窄幅偏穩，通脹黏性升溫與 Fed 2027 續加息預期成隱憂",
+    "summary": "美股大市於聖誕假期前夕表現偏穩，SPY 與 QQQ 5日漲幅保持正數，VIX 顯著回落至 14.82 顯示恐慌情緒暫消退。然而宏觀面上，PCE 等通脹數據顯示美國通脹黏性持續，市場對 Fed 在 2027 年進一步加息的預期升溫，壓抑債市（TLT 微跌）。板塊表現分化，AI 概念股如 Anthropic (ANT) 帶動相關晶片股造好，而 Crypto 相關如 MSTR 及 IBIT 亦因市場投機熱情錄得顯著單日漲幅。整體資金在假期交投清淡下維持板塊輪動，但高息環境陰霾未散，短線操作宜保持審慎。",
     "keyDrivers": [
-      "通脹數據頑固推高2027年Fed Rate Hikes預期，利率去向成宏觀隱憂",
-      "AI領域出現板塊內輪動，Anthropic (ANT) 相關概念爆發創新高",
-      "VIX顯著回落至14.8水平，大市短期維持高位震盪格局"
+      "通脹數據表現黏性，市場定價 Fed 於 2027 年將繼續推行加息步伐",
+      "AI 與晶片板塊個別股份（如 Anthropic 相關 ANT）強勢破頂，吸引資金聚焦",
+      "Crypto 相關資產（IBIT、MSTR）交投熾熱，帶動高貝塔值投機情緒回暖"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關（IBIT/MSTR）受惠資金積極流入與Tokenization前景，單日錄得顯著漲幅",
-      "最弱板塊：部分AI/晶片股（如AMD、MRVL）短期面臨回吐壓力，表現跑輸大市",
-      "其他輪動：航太防衛（ITA/LMT）與醫療生科（XLV）維持穩健支撐"
+      "最強板塊：AI / 晶片板塊（受 Anthropic 熱潮及巨頭創新高刺激，ANT 單日漲 2.71%，5日大升 14.2%）",
+      "最弱板塊：傳統半導體與記憶體板塊（如 MU、MRVL 5日回調幅度顯著，資金呈高位獲利了結）",
+      "其他值得留意輪動：Crypto 相關板塊（IBIT、MSTR）反彈力度強勁，航太與衛星（ITA、LMT）近期走勢亦相對硬淨"
     ],
     "shortTermSetups": [
       {
         "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
+        "name": "S&P 500 ETF",
         "category": "大市 ETF",
-        "direction": "WATCH",
+        "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$735.00 - $740.00",
+        "entryZone": "$735.00 - $740.23",
         "topProfit": "$760.00",
-        "stopLoss": "$728.00",
+        "stopLoss": "$720.00",
         "riskReward": "1 : 1.7",
-        "timeframe": "1-5 個交易日",
-        "thesis": "大市於SMA20（約720.7）上方企穩，RSI處於56.6健康水平，待回測Support觀察能否延續升勢。",
-        "invalidation": "若失守SMA20或跌穿$728.00則短線走勢轉弱"
+        "timeframe": "3-7 個交易日",
+        "thesis": "VIX 顯著回落至 14.82，大市氣氛回暖，配合 5 日線向上斜率，回測 MA20 附近可順勢部署 Long。",
+        "invalidation": "跌穿 SMA20 ($720.70) 或 VIX 突然飆升超過 18"
       },
       {
         "symbol": "ANT",
-        "name": "Anthropic",
+        "name": "Anthropic AI",
         "category": "AI / 晶片",
         "direction": "LONG",
         "confidence": "高",
-        "entryZone": "$152.00 - $157.00",
+        "entryZone": "$150.00 - $157.05",
         "topProfit": "$175.00",
-        "stopLoss": "$145.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受惠近期突破性新聞與 Opus 興奮情緒推動，股價創歷史新高，動能（Momentum）強勁，量比配合。",
-        "invalidation": "若跌破$145.00或跌穿5天線則短線動力消散"
+        "stopLoss": "$138.00",
+        "riskReward": "1 : 1.4",
+        "timeframe": "2-5 個交易日",
+        "thesis": "受惠近期的 Anthropic 升浪及市場熱炒，動能強勁（RSI 67.1），成交配合，突破後續有上升空間。",
+        "invalidation": "跌穿 $135.00 或 5 日線支持位"
       },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中高",
+        "confidence": "中",
         "entryZone": "$27.50 - $28.10",
         "topProfit": "$30.50",
-        "stopLoss": "$26.80",
-        "riskReward": "1 : 2.1",
-        "timeframe": "1-5 個交易日",
-        "thesis": "Crypto板塊錄得強勁買盤，IBIT單日急彈逾5%重回SMA20附近，短線資金熱度未減。",
-        "invalidation": "若失守ATR下限或跌穿$26.80則代表突破失敗"
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-3 個交易日",
+        "thesis": "單日大升 5.36%，量比達 0.78x，動能向好且企穩 SMA20 ($28.12) 附近，短線有望挑戰近期阻力。",
+        "invalidation": "失守 ATR 波動區間下限或跌穿 $26.00"
       },
       {
-        "symbol": "LMT",
-        "name": "Lockheed Martin",
-        "category": "航太 / 衛星",
-        "direction": "LONG",
+        "symbol": "XLV",
+        "name": "Health Care Select Sector SPDR Fund",
+        "category": "醫療 / 生科",
+        "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$618.00 - $624.00",
-        "topProfit": "$650.00",
-        "stopLoss": "$610.00",
-        "riskReward": "1 : 2.6",
-        "timeframe": "1-5 個交易日",
-        "thesis": "5日表現強勁（+7.23%），股價穩步企穩於SMA20（609.15）上方，防守性板塊資金流入明顯。",
-        "invalidation": "若跌穿SMA20（$609.15）則趨勢轉為橫盤"
+        "entryZone": "$180.00 - $181.48",
+        "topProfit": "$187.00",
+        "stopLoss": "$177.50",
+        "riskReward": "1 : 1.5",
+        "timeframe": "3-8 個交易日",
+        "thesis": "醫療防守板塊近期抗跌力強且有資金流入（chg% +0.96%），RSI 處於 40 偏低水平，具備補漲潛力。",
+        "invalidation": "跌穿 $177.00 關鍵 Support"
       }
     ],
-    "riskWatch": "須密切留意美國通脹數據持續頑固所引發之2027年Fed Rate Hikes預期變化，以及地緣政治與關稅政策（如晶片法案發展）對大市造成的突發波動。",
+    "riskWatch": "美國通脹數據展現黏性，市場對 Fed 2027 年加息預期升溫，債市與利率走向隨時引發估值調整；同時假日交投清淡，慎防流動性不足造成的假突破與波動。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
