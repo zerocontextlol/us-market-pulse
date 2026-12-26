@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T09:33:39Z",
+    "updatedAtHkt": "2026-12-26 17:33 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市假期氣氛濃厚高企，通脹黏性與晶片政策增添變數",
+    "summary": "市場於週末休市期間交投平淡，VIX 回落至 14.82 顯示恐慌情緒暫消，SPY 與 QQQ 保持在 SMA20 上方。然而，最新 PCE 與 CPI 數據顯示美國通脹具黏性，令 FOMC 在 2027 年的 Rate Hikes 預期升溫；疊加特朗普晶片法案與貿易政策的不確定性，資金在 AI、Crypto（如 IBIT、MSTR）及防守板塊之間快速輪動，短線操作宜保持 Selective 並嚴控 Risk/Reward。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T08:40:18Z",
     "updatedAtHkt": "2026-12-26 16:40 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.38,
     "qqqChangePct": -1.3,
     "topSetup": "AMZN",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T00:52:39Z",
-    "updatedAtHkt": "2026-12-24 08:52 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "通脹頑固牽動聯儲局減息預期，特朗普晶片法案言論增添市況變數",
-    "summary": "今日美股盤後受通脹數據黏性（Sticky inflation）影響，市場對聯儲局未來利率路徑保持警惕，加上特朗普警告晶片出口法案恐引發貿易戰，納指承壓。大市 ETF 如 SPY 與 QQQ 雖連日反彈，但 VIX 回落至 15.68。資金在 AI 概念如 Anthropic（ANT）暴漲及晶片股帶動下局部活躍，但宏觀政治與利率風險限制了整體升幅，短線操作宜採取敏捷策略，嚴控倉位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "ANT",
     "engine": "gemini"
   }
 ]
