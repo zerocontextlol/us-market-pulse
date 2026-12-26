@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T22:30:21Z",
+    "updatedAtHkt": "2026-12-27 06:30 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市假期交投清淡，黏性CPI與Fed加息預期成隱憂",
+    "summary": "市場正值週末休市，大市ETF如SPY與QQQ近期雖展現韌性，但宏觀面受累於美國Sticky Inflation與PCE數據激化Fed 2027年繼續Rate Hike的預期，配合特朗普關稅政策及晶片禁令等地緣政治風險，投資情緒轉趨審慎。資金流向方面，AI概念股如Anthropic (ANT) 表現亮眼，Crypto相關ETF (IBIT) 及MSTR亦因資金集中盤後吸納而錄得強勁升幅。整體而言，短線走勢面臨Support與Resistance之間的拉鋸，需提防高位回調風險。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T12:42:48Z",
     "updatedAtHkt": "2026-12-26 20:42 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T04:51:02Z",
-    "updatedAtHkt": "2026-12-24 12:51 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市連升後遇黏性通脹與晶片政策陰霾，短線轉趨高位震盪",
-    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ連升5日後升勢放緩。宏觀面上，美國最新通脹數據維持黏性，市場預期Fed於2027年維持利率路徑，加上特朗普對晶片法案與出口政策表態引發外交及板塊震盪（ANT、SNDK、ARM等顯著回吐），VIX急跌至15.68。資金在AI晶片、Crypto及航太板塊間快速輪動，短線大市面臨高位回調壓力，建議逢高控制倉位、嚴守Support位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "NVDA",
     "engine": "gemini"
   }
 ]
