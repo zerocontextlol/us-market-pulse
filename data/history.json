@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T11:29:20Z",
+    "updatedAtHkt": "2026-12-26 19:29 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "聯儲局加息陰霾籠罩，Crypto與AI板塊逆市展現強韌反彈",
+    "summary": "市場於週末休市期間消化最新宏觀變局。一方面，Sticky US inflation與聯儲局（Fed）的最新加息舉措持續壓抑債市與金價，TLT與GLD偏軟；另一方面，VIX大幅回落至14.82，反映市場恐慌情緒降溫。SPY與QQQ分別企穩在SMA20之上，表現靠穩。資金流向顯示，Crypto相關標的（如IBIT、MSTR）受惠強勁買盤支持顯著爆發；AI晶片新星ANT受Opus熱潮帶動急升，形成強烈板塊輪動格局。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T10:32:00Z",
     "updatedAtHkt": "2026-12-26 18:32 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "大市連升後遇上晶片法案與通脹黏性隱憂，短線高位震盪觀望",
     "summary": "美股大市近期連錄升幅，SPY與QQQ 5天升幅顯著，但VIX回落至15.68反映市場避險情緒暫緩。宏觀上，美國通脹數據持續展現黏性，市場預期Fed在2027年維持加息路徑，配合特朗普對晶片出口法案及關稅政策的警告，為科技股帶來回調壓力。資金在板塊間快速輪動，AI晶片股如ANT、SNDK、ARM及VRT錄得較大回吐，而防守性板塊與部分工業、通訊服務板塊（如XLC、XLI）相對硬淨，投資者宜控制注碼並關注Support位表現。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "QQQ",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T02:48:24Z",
-    "updatedAtHkt": "2026-12-24 10:48 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市連升後遇上通脹與關稅陰霾，VIX急跌但板塊分化加劇",
-    "summary": "美股近期展現不俗韌性，SPY與QQQ在5天內錄得逾5%升幅，VIX更大幅回落至15.68。然而，宏觀面上美國黏性通脹持續，令FOMC在2027年的Rate Hikes預期升溫；加上特朗普警告對華晶片出口限制法案恐引發Trade War，為AI及晶片股增添不確定性。資金在板塊間輪動，防守與高增長股份表現交織，短線操作宜保持審慎，嚴控Risk/Reward比例。",
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "QQQ",
