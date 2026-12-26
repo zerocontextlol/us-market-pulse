@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-26T10:32:00Z",
+    "updatedAtHkt": "2026-12-26 18:32 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市假期交投清淡，通脹黏性與AI概念板塊輪動成焦點",
+    "summary": "正值假期休市期間，美股三大指數近期延續反彈，但宏觀面上PCE等通脹數據展現黏性，市場預期Fed面臨2027年持續加息壓力。資金流向方面，AI及晶片股如Anthropic相關概念受關注，Crypto板塊如IBIT及MSTR單日亦見強勁反彈；然而，VIX回落至14.82，反映市場避險情緒暫緩，但短線需防範政策與利率預期反覆帶來的波動。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T09:33:39Z",
     "updatedAtHkt": "2026-12-26 17:33 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "QQQ",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T01:57:44Z",
-    "updatedAtHkt": "2026-12-24 09:57 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹黏性困擾聯儲局，加上晶片法案陰霾致科技股回吐",
-    "summary": "美國最新通脹數據顯示黏性持續，市場對2027年加息預期升溫，加上特朗普警告晶片出口法案或引發中美貿易戰，拖累納指及晶片板塊（SMH、SOXX）顯著受壓。NVDA及AMD等重磅AI股錄得明顯回調。資金短線流向能源（XLE）及防守型資產，整體大市於假期前夕呈震盪回吐格局，VIX急跌後投資者需提防潛在政策面波動。",
-    "spyChangePct": -0.38,
-    "qqqChangePct": -1.3,
-    "topSetup": "AMZN",
     "engine": "gemini"
   }
 ]
