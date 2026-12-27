@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T06:49:39Z",
+    "updatedAtHkt": "2026-12-27 14:49 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市連升但通脹與加息陰霾未散，Crypto概念股逆市強勢反彈。",
+    "summary": "美股大市維持溫和造好，SPY與QQQ企穩SMA20上方，VIX進一步回落至14.82，顯示市場恐慌情緒暫消。然而，宏觀面上美國痴纏通脹迫使Fed維持2027年加息步伐，債市TLT與黃金GLD受壓。AI板塊因Anthropic（ANT）等消息出現板塊內部輪動，而IBIT及MSTR等Crypto相關資產受惠資金集中錄得顯著單日反彈。整體資金在宏觀息率壓力與強韌的企業基本面之間拉鋸，短線需防範高位震盪。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T05:40:38Z",
     "updatedAtHkt": "2026-12-27 13:40 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "偏多樂觀",
     "headline": "美中貿易休戰延長推動科技股造好，Anthropic飆升帶動AI板塊強勢。",
     "summary": "美股盤前維持漲勢，SPY及QQQ受惠中美貿易休戰協議延長及大型科技股5天強勁反彈而靠穩。宏觀方面，美國通脹數據黏性仍存，市場預期FOMC未來可能維持利率或加息路徑，但VIX回落至15.55反映市場恐慌情緒降溫。資金持續湧入AI及晶片股，Ant（Anthropic）單日爆升逾10%成市場焦點，帶動整體風險胃納改善。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T12:50:35Z",
-    "updatedAtHkt": "2026-12-24 20:50 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "AI板塊狂飆迎聖誕，惟通脹黏性與關稅陰霾令大市受壓",
-    "summary": "美股盤前維持震盪，SPY與QQQ近期雖錄得不俗5日升幅，但受美國通脹黏性持續、Fed 2027年加息預期升溫，以及特朗普警告對華晶片出口法案恐觸發貿易戰影響，宏觀不確定性加劇。資金在AI晶片（如ANT、NVDA）及航太衛星板塊之間高速輪動，VIX處於15.58低位但避險情緒暗湧，投資者宜在聖誕假期前夕保持謹慎，嚴控倉位。",
     "spyChangePct": 0.79,
     "qqqChangePct": 1.21,
     "topSetup": "ANT",
