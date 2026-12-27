@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-27T04:47:00Z",
-  "updatedAtHkt": "2026-12-27 12:47 HKT",
+  "updatedAtUtc": "2026-12-27T05:40:38Z",
+  "updatedAtHkt": "2026-12-27 13:40 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2026-12-26 23:47 EST"
+    "etTime": "2026-12-27 00:40 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1085,19 +1085,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+      "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
+      "source": "PBS",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
       "category": "Fed & 息率",
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
-      "source": "PBS",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1166,6 +1166,15 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Sat, 26 Dec 2026 16:35:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
       "source": "Seeking Alpha",
@@ -1175,10 +1184,10 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Sat, 26 Dec 2026 16:35:00 GMT",
+      "title": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbmJXS3c4QzNrNkJLWjlaZzM3VThxeTFOXzFqTzNpRmdzSjVNckNkeVVTc1pwY203YmV2bHR6b2E5Z1NjQWhTZTJxZkVEQUFRazJETzlYNXduaXQ3TDZGbmN4a2VBM2dO?oc=5",
+      "source": "Business Insider",
+      "published": "Thu, 24 Dec 2026 21:00:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1189,15 +1198,6 @@
       "source": "24/7 Wall St.",
       "published": "Sat, 26 Dec 2026 15:16:00 GMT",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbmJXS3c4QzNrNkJLWjlaZzM3VThxeTFOXzFqTzNpRmdzSjVNckNkeVVTc1pwY203YmV2bHR6b2E5Z1NjQWhTZTJxZkVEQUFRazJETzlYNXduaXQ3TDZGbmN4a2VBM2dO?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 24 Dec 2026 21:00:01 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1283,6 +1283,15 @@
     },
     {
       "category": "航太 & 衛星",
+      "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajVvNHJMTDZkU2ZabjRoOEgtN1JURUtjZkxXZVNJT1hjaUJ5Zl9qLXFvRlVBRk5aQ1NmTlFjNXBEcnJuMGRxbmNkdHd3QXZpOUxVTnBrVk04Q195TnFTWUdscnQ2NjIxTkFRMGtqbFRIMHdLRzBrVkk5N0FlNVJNM01oQ0dnZnQ0WTAyV2wwbWs3UERPNVZoWXp3TUc3UHhycWdoVjdXT3FqU2VDbjU3cXh6aEpDOTZBdmItZGc3SngwOXk0SFBnOU0yZnBlRmEwYl9rR0g2RVVuUE5SWUYtU0YxTmlQVURWSW1NQ0F3ZldDcUU5TGRSaUZWMl9DY2c?oc=5",
+      "source": "Stocktwits",
+      "published": "Sat, 26 Dec 2026 16:05:57 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
       "title": "Here's What Intuitive Machines (LUNR) Would Be Worth if It Were Valued Like SpaceX (SPCX) - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1liWU1RODBKS0x3MEVFY21NTFZHU3lHRTkyUS05WHdzbno1X3NIeGtmZDE4TDJnNVZYcnhlMldMYW0zSU5MSl9tbktpaXNDbFlROWNxeFhEdHhtMjFWMW9hbU5hd3FZZFRwVUlxZlV3aFlzTnJmTTQ4RnYzOWNpWXdLNWdkNDZpdEk4RzdkVEllTDdHVktHT0ZRWnRTcFo0S2Y5TDVxNzdjTkdqRFRNN2NhNG42ZGJFZmM5dDh3?oc=5",
       "source": "The Motley Fool",
@@ -1297,15 +1306,6 @@
       "source": "Nasdaq",
       "published": "Thu, 24 Dec 2026 12:20:00 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "SpaceX’s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains – SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajVvNHJMTDZkU2ZabjRoOEgtN1JURUtjZkxXZVNJT1hjaUJ5Zl9qLXFvRlVBRk5aQ1NmTlFjNXBEcnJuMGRxbmNkdHd3QXZpOUxVTnBrVk04Q195TnFTWUdscnQ2NjIxTkFRMGtqbFRIMHdLRzBrVkk5N0FlNVJNM01oQ0dnZnQ0WTAyV2wwbWs3UERPNVZoWXp3TUc3UHhycWdoVjdXT3FqU2VDbjU3cXh6aEpDOTZBdmItZGc3SngwOXk0SFBnOU0yZnBlRmEwYl9rR0g2RVVuUE5SWUYtU0YxTmlQVURWSW1NQ0F3ZldDcUU5TGRSaUZWMl9DY2c?oc=5",
-      "source": "Stocktwits",
-      "published": "Thu, 24 Dec 2026 03:02:38 GMT",
-      "sentiment": "bullish",
       "urgent": false
     }
   ],
@@ -1329,17 +1329,17 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市假期交投清淡，痴纏通脹與AI板块輪動成焦點",
-    "summary": "美股大市於假期週末前夕窄幅靠穩，SPY與QQQ延續5日升勢。然而，宏觀面受累於美國Sticky inflation黏性通脹持續，Fed面對2027年繼續Rate hikes壓力，導致TLT債市與GLD黃金受壓，黃金連跌三周。板塊方面，AI相關股如Anthropic消息刺激板塊反彈，MSTR與IBIT等Crypto相關資產受惠資金在盤後及夜盤高度集中而錄得強勢表現。總體而言，短線雖有聖誕鐘行情支撐情緒，但高息環境與地緣政治（如晶片禁令與貿易戰）隱憂未除，資金流向趨於板塊快速輪動。",
+    "headline": "大市節奏維持韌性，惟通脹與息口憂慮牽動宏觀神經",
+    "summary": "美股大市於週末前保持溫和升勢，SPY及QQQ企穩於SMA20上方，VIX顯著回落反映市場恐慌情緒降溫。然而，宏觀面上美國黏性通脹持續，引發市場對Fed 2027年繼續rate hikes的憂慮，金價受壓。板塊方面，AI及晶片股表現分化，Anthropic相關動向吸引市場目光；加密貨幣相關的IBIT與MSTR則因資金集中與盤後流動性強而錄得顯著漲幅。整體資金在板塊間輪動，短線操作需兼顧追高風險與政策變數。",
     "keyDrivers": [
-      "美國通脹數據表現黏性，市場預期Fed在2027年維持Rate hikes步伐",
-      "AI晶片與應用板塊（如Anthropic相關消息）帶動個股急彈",
-      "Crypto相關ETF（IBIT）與MSTR吸納盤後大量流動性，出現強勢補漲"
+      "Fed 2027年息口走向與黏性通脹數據引發的宏觀壓力",
+      "AI及晶片板塊（如Anthropic相關熱話）消息帶動個股異動",
+      "加密貨幣相關ETF與股份（IBIT、MSTR）交投活躍並呈現強勢反彈"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關與AI應用股（如MSTR +7.31%、IBIT +5.36%、ANT +2.71%），受惠於資金集中炒作與個別AI企業利好催化。",
-      "最弱板塊：傳統半導體與硬件（如MRVL -2.41%、MU -1.41%、AMD -1.34%），面臨高位回吐壓力及地緣政治晶片禁令陰霾。",
-      "其他值得留意輪動：醫療生科板塊抗跌力強，防守性資金開始流入大型藥企如LLY與ABBV。"
+      "Crypto相關板塊（如 MSTR、IBIT）因盤後資金集中與強勁買盤領漲，單日爆發力強",
+      "半導體及晶片相關股（如 AMD、MRVL）短線走弱，面臨回調與整固壓力",
+      "大市ETF（SPY、QQQ）技術面維持良好，企穩SMA20上方，資金呈現健康輪動"
     ],
     "shortTermSetups": [
       {
@@ -1348,58 +1348,58 @@
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$27.50 - $28.20",
-        "topProfit": "$30.50",
+        "entryZone": "$27.50 - $28.10",
+        "topProfit": "$30.20",
         "stopLoss": "$26.80",
         "riskReward": "1 : 2.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日大升 +5.36%，盤後與夜盤流動性高度集中，配合5日均線支撐，短線momentum強勁，有望突破近期震盪區間。",
-        "invalidation": "若放量跌穿 $26.80 則短期升勢破局"
+        "thesis": "盤後與夜盤成交量高度集中，帶動價格突破並重回SMA20水平，短線動能強勁。",
+        "invalidation": "若失守 $26.80 支撐則短期利好走勢失效。"
       },
       {
-        "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
+        "symbol": "QQQ",
+        "name": "Invesco QQQ ETF",
         "category": "大市 ETF",
-        "direction": "WATCH",
+        "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$735.00 - $740.00",
-        "topProfit": "$755.00",
-        "stopLoss": "$728.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "3-7 個交易日",
-        "thesis": "企穩在 SMA20 ($720.70) 之上，RSI處於 56.6 的健康水平，VIX回落至 14.82。假期交投清淡下維持波幅操作。",
-        "invalidation": "失守 SMA20 支撐位 ($720.70)"
+        "entryZone": "$675.00 - $680.80",
+        "topProfit": "$700.00",
+        "stopLoss": "$665.00",
+        "riskReward": "1 : 2.2",
+        "timeframe": "2-5 個交易日",
+        "thesis": "科技股納指ETF企穩於SMA20 ($656.12) 上方，RSI處於60.2健康區域，有望延續反彈。",
+        "invalidation": "若跌穿 $665.00 或回測 SMA20 失敗則需轉為防守。"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic (AI 相關)",
-        "category": "AI / 晶片",
+        "symbol": "MSTR",
+        "name": "MicroStrategy",
+        "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$152.00 - $157.00",
-        "topProfit": "$175.00",
-        "stopLoss": "$144.50",
-        "riskReward": "1 : 2.4",
-        "timeframe": "2-5 個交易日",
-        "thesis": "受惠強勁的 AI 相關新聞與 Opus 興奮情緒推動，5日漲幅顯著達 +14.22%，回測短線 Support 後有望延續升浪。",
-        "invalidation": "跌破 $144.50 顯示高位獲利盤湧現"
+        "entryZone": "$64.00 - $66.00",
+        "topProfit": "$73.00",
+        "stopLoss": "$61.00",
+        "riskReward": "1 : 2.3",
+        "timeframe": "1-3 個交易日",
+        "thesis": "單日大漲逾7%展現極強Beta值，配合比特幣相關情緒回暖，短線具備續升空間。",
+        "invalidation": "跌破 $61.00 代表短線追高資金潰散。"
       },
       {
-        "symbol": "LLY",
-        "name": "Eli Lilly",
-        "category": "醫療 / 生科",
-        "direction": "LONG",
+        "symbol": "SPCX",
+        "name": "SpaceX/航太相關",
+        "category": "航太 / 衛星",
+        "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$1335.00 - $1350.00",
-        "topProfit": "$1400.00",
-        "stopLoss": "$1310.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "3-5 個交易日",
-        "thesis": "醫療防守板塊見資金流入，RSI處於超賣區邊緣 (27.3)，具備技術性反彈需求，且抗跌能力在宏觀波動下較佳。",
-        "invalidation": "跌穿 $1310.00 關鍵 Support"
+        "entryZone": "$152.00 - $155.15",
+        "topProfit": "$165.00",
+        "stopLoss": "$147.50",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-7 個交易日",
+        "thesis": "RSI高企於77.5反映強勢，配合航太板塊資金流入，處於高位整固後的突破觀察期。",
+        "invalidation": "若量比萎縮且跌破 $147.50 則放棄追勢。"
       }
     ],
-    "riskWatch": "需密切留意通脹數據黏性帶來的 2027 年加息預期升溫，以及地緣政治（如美中晶片關稅與貿易戰落實）對高估值科技股帶來的突發震盪。",
+    "riskWatch": "須密切留意美國黏性通脹數據所帶來的Fed 2027年加息預期升溫，以及地緣政治與中美晶片限制政策對科技股帶來的潛在震盪。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
