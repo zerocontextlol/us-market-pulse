@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-27T02:45:26Z",
-  "updatedAtHkt": "2026-12-27 10:45 HKT",
+  "updatedAtUtc": "2026-12-27T03:46:49Z",
+  "updatedAtHkt": "2026-12-27 11:46 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2026-12-26 21:45 EST"
+    "etTime": "2026-12-26 22:46 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1166,19 +1166,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Sat, 26 Dec 2026 16:35:00 GMT",
+      "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 24 Dec 2026 14:55:24 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "Crypto 相關",
-      "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Thu, 24 Dec 2026 14:55:24 GMT",
+      "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Sat, 26 Dec 2026 16:35:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1211,6 +1211,15 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9BLXFhbmxtekNQeXhRX2Jsazh2d2xLUDlRRDU5SkVic3JKRjFQZzBmdHZzSUR1eVE4R2I1Nzh2anBpWFV5RXR4aFZTdUJNVE93VVRFVl93YzFKNlJXeWRpOHNuMmN4SThEeDFSYXlJVlhtOFpyZVNGVTN5Y0xJNjZYYm53ckJrOHB4QUFnMTRtanpNNlNwaEZpUGcyQWFHeFE?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 25 Dec 2026 08:58:59 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
       "source": "Reuters",
@@ -1229,19 +1238,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
-      "source": "Mining.com",
-      "published": "Thu, 24 Dec 2026 16:44:37 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
-      "source": "WSJ",
-      "published": "Thu, 24 Dec 2026 15:34:00 GMT",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
+      "source": "MarketWatch",
+      "published": "Thu, 24 Dec 2026 08:03:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1329,77 +1329,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市高位震盪回氣，通脹黏性與聯儲局加息陰霾籠罩",
-    "summary": "美國市場處於週末休市階段，最新宏觀數據顯示通脹黏性持續，市場對聯儲局未來加息路徑保持警惕，拖累債市與部分防守資產表現。大市指數如 SPY 與 QQQ 近期維持反彈，但 VIX 回落至 14.82 顯示恐慌情緒暫消退。板塊方面，AI 及晶片股近期表現分化，資金在高位出現輪動；同時 Crypto 板塊受惠於 ETF 流動性與相關股份（如 IBIT、MSTR）顯著反彈。整體操作宜保持審慎，關注 Support 位並留意短期政策及通脹數據變化。",
+    "headline": "大市高位整固，通脹陰霾與AI板塊輪動成焦點",
+    "summary": "美股於週末休市期間維持高位整固，SPY與QQQ近期走勢保持強勁，但宏觀面上Sticky US inflation令市場憂慮Fed 2027年利率去向，聯儲局加息陰霾拖累GLD等避險資產。AI板塊方面，Anthropic新聞與Opus熱潮持續牽動資金神經，而Crypto相關如IBIT與MSTR單日異動顯著，顯示資金在不同板塊間快速輪動，VIX回落至14.82反映市場恐慌情緒暫緩，但短線仍需提防地緣政治與關稅政策變數。",
     "keyDrivers": [
-      "美國通脹數據持續黏性，聯儲局加息預期影響債市情緒與債息走勢",
-      "AI 及晶片板塊（如 Anthropic 相關新聞）持續帶動科技股資金輪動",
-      "加密貨幣 ETF 資金集中及相關股份（如 MSTR、IBIT）錄得顯著單日升幅"
+      "美國通脹頑固，市場憂慮Fed持續加息路徑",
+      "AI及晶片板塊（如Anthropic相關話題）維持高熱度輪動",
+      "Crypto相關資產（IBIT、MSTR）交投活躍並錄得顯著單日升幅"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關 (IBIT, MSTR)，受惠於場外資金集中與短期情緒反彈",
-      "最弱板塊：AI / 晶片部分股份 (MU, AMD) 短期跌幅顯著，面臨高位回吐壓力",
-      "其他值得留意輪動：大型科技股 Mag 7 維持強勢，防守型與醫療板塊呈個別發展"
+      "最強板塊：Crypto相關板塊（IBIT、MSTR）受惠資金集中與盤後流動性，單日爆發升幅超過5%至7%",
+      "最弱板塊：傳統半導體與晶片股（如SMH、SOXX、AMD）短期面臨回吐壓力與地緣政治擾動",
+      "輪動板塊：醫療生科（如LLY）與航太衛星（如LMT）展現防守與上升並存之資金承接力"
     ],
     "shortTermSetups": [
       {
         "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
+        "name": "標普500 ETF",
         "category": "大市 ETF",
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$735.00 - $740.23",
-        "topProfit": "$760.00",
-        "stopLoss": "$720.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "3-7 個交易日",
-        "thesis": "企穩 SMA20 ($720.7) 之上，RSI 處於健康水平，若大市維持震盪偏好，可順勢看向上方阻力。",
-        "invalidation": "收市跌穿 SMA20 支撐位（約 $720.7）"
+        "topProfit": "$762.00",
+        "stopLoss": "$724.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "1-5 個交易日",
+        "thesis": "企穩SMA20 ($720.7) 上方，RSI處於56.6健康水平，大市結構偏多，回調至支撐位附近可順勢部署。",
+        "invalidation": "若失守SMA20 ($720.7) 則多頭勢頭暫告一段落。"
       },
       {
-        "symbol": "MSTR",
-        "name": "MicroStrategy",
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$64.00 - $66.00",
-        "topProfit": "$75.00",
-        "stopLoss": "$59.00",
-        "riskReward": "1 : 1.8",
+        "entryZone": "$27.50 - $28.10",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.50",
+        "riskReward": "1 : 1.5",
         "timeframe": "1-3 個交易日",
-        "thesis": "單日急彈逾 7%，動能強勁，短線資金持續流入 Crypto 相關概念股，有望延續反彈慣性。",
-        "invalidation": "跌穿 ATR 止損位或回吐超過昨日升幅的一半"
+        "thesis": "單日強勢反彈 +5.36%，盤後與夜盤成交量集中，動能強勁，短線有望挑戰前高。",
+        "invalidation": "若跌穿ATR14下軌或失守 $26.50 則動能失效。"
       },
       {
-        "symbol": "MSFT",
-        "name": "Microsoft",
-        "category": "Mag 7",
+        "symbol": "ANT",
+        "name": "Anthropic AI",
+        "category": "AI / 晶片",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$462.00 - $466.63",
-        "topProfit": "$490.00",
-        "stopLoss": "$448.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "3-5 個交易日",
-        "thesis": "5日表現強勁，穩守 SMA20 ($456.63) 上方，受惠於企業端 AI 需求支持，技術形態向好。",
-        "invalidation": "失守 SMA20 均線"
+        "entryZone": "$152.00 - $157.05",
+        "topProfit": "$175.00",
+        "stopLoss": "$143.00",
+        "riskReward": "1 : 1.9",
+        "timeframe": "2-5 個交易日",
+        "thesis": "受惠熱話推動，5日累積升幅顯著，RSI為67.1但未過熱，配合成交量回升有力再創短線高位。",
+        "invalidation": "跌破SMA20 ($126.47) 或強勢區間底部 $140 則須止損。"
       },
       {
-        "symbol": "XLV",
-        "name": "Health Care Select Sector SPDR Fund",
+        "symbol": "LLY",
+        "name": "禮來",
         "category": "醫療 / 生科",
         "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$180.00 - $181.48",
-        "topProfit": "$187.00",
-        "stopLoss": "$177.50",
-        "riskReward": "1 : 1.5",
-        "timeframe": "5-10 個交易日",
-        "thesis": "RSI 偏低但短期呈回穩跡象，適合作為大市高位波動時的防守性配置觀察標的。",
-        "invalidation": "跌穿近期盤整區間底部"
+        "entryZone": "$1330.00 - $1349.81",
+        "topProfit": "$1390.00",
+        "stopLoss": "$1310.00",
+        "riskReward": "1 : 2.0",
+        "timeframe": "3-7 個交易日",
+        "thesis": "RSI處於27.3超賣區附近，股價在SMA20下方整固，具備技術性反彈需求。",
+        "invalidation": "若持續受壓於SMA20且跌破 $1300 則放棄觀察。"
       }
     ],
-    "riskWatch": "需密切留意通脹黏性帶來的加息預期變化、中美貿易與關稅政策動向，以及 VIX 指數在低位（14.82）的反彈風險。",
+    "riskWatch": "需密切留意通脹數據引發的聯儲局（Fed）2027年息率預期變化、地緣政治與貿易戰（如晶片禁令）相關新聞，以及VIX反彈風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
