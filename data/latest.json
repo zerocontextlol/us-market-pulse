@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-27T03:46:49Z",
-  "updatedAtHkt": "2026-12-27 11:46 HKT",
+  "updatedAtUtc": "2026-12-27T04:47:00Z",
+  "updatedAtHkt": "2026-12-27 12:47 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2026-12-26 22:46 EST"
+    "etTime": "2026-12-26 23:47 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1121,19 +1121,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Sat, 26 Dec 2026 10:48:01 GMT",
+      "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
+      "source": "The Motley Fool",
+      "published": "Sun, 27 Dec 2026 02:00:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
-      "source": "The Motley Fool",
-      "published": "Wed, 23 Dec 2026 19:25:02 GMT",
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sat, 26 Dec 2026 10:48:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1193,11 +1193,11 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Bitcoin ETF short interest hits record high, raising questions about a bottom - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mWXFYSDBFb0NtdzJzUU1TWEZIMkktOVR4RmZzX3JYUjNoS09IV3psWUlGcy1tUjFpa293anNidGd4SG1EUFNlMmtBY2xreUF2aHBEdERhOGo2aFcyR1JINkdjRGRRY3RaZzdnUGxyb05vQV9p?oc=5",
-      "source": "Crypto Briefing",
-      "published": "Sat, 26 Dec 2026 22:56:53 GMT",
-      "sentiment": "bullish",
+      "title": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbmJXS3c4QzNrNkJLWjlaZzM3VThxeTFOXzFqTzNpRmdzSjVNckNkeVVTc1pwY203YmV2bHR6b2E5Z1NjQWhTZTJxZkVEQUFRazJETzlYNXduaXQ3TDZGbmN4a2VBM2dO?oc=5",
+      "source": "Business Insider",
+      "published": "Thu, 24 Dec 2026 21:00:01 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1238,11 +1238,11 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcVJUTmFhZHhuczA3YWRmd2NIYlZMUDFva1JTb3p3eXlITzRHLU5XM1VYOFRidTFUd1dKMVhWNGVEVWxiUGg3RmRqLVZCaVBLZnJnUWhNVmR0eE0xemUxbFJlQW9UeTEwa3laTmFXZ3pRbi0zemNiaVQ3R0llTFJ6eHg4ZjVfVDdpWDRiMTl6NFViSF85QWh0QlRsLU8zWWFqY0EwbHo5Y3YzUExaODBMb21iS0JuODFRc0ttWU1CeEphV1dUWjU1ZzBkM3NfTGh0Vy1xbVF2OWhaeURVNHc?oc=5",
-      "source": "MarketWatch",
-      "published": "Thu, 24 Dec 2026 08:03:00 GMT",
-      "sentiment": "neutral",
+      "title": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 24 Dec 2026 16:44:37 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1329,77 +1329,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "震盪觀望",
-    "headline": "大市高位整固，通脹陰霾與AI板塊輪動成焦點",
-    "summary": "美股於週末休市期間維持高位整固，SPY與QQQ近期走勢保持強勁，但宏觀面上Sticky US inflation令市場憂慮Fed 2027年利率去向，聯儲局加息陰霾拖累GLD等避險資產。AI板塊方面，Anthropic新聞與Opus熱潮持續牽動資金神經，而Crypto相關如IBIT與MSTR單日異動顯著，顯示資金在不同板塊間快速輪動，VIX回落至14.82反映市場恐慌情緒暫緩，但短線仍需提防地緣政治與關稅政策變數。",
+    "headline": "大市假期交投清淡，痴纏通脹與AI板块輪動成焦點",
+    "summary": "美股大市於假期週末前夕窄幅靠穩，SPY與QQQ延續5日升勢。然而，宏觀面受累於美國Sticky inflation黏性通脹持續，Fed面對2027年繼續Rate hikes壓力，導致TLT債市與GLD黃金受壓，黃金連跌三周。板塊方面，AI相關股如Anthropic消息刺激板塊反彈，MSTR與IBIT等Crypto相關資產受惠資金在盤後及夜盤高度集中而錄得強勢表現。總體而言，短線雖有聖誕鐘行情支撐情緒，但高息環境與地緣政治（如晶片禁令與貿易戰）隱憂未除，資金流向趨於板塊快速輪動。",
     "keyDrivers": [
-      "美國通脹頑固，市場憂慮Fed持續加息路徑",
-      "AI及晶片板塊（如Anthropic相關話題）維持高熱度輪動",
-      "Crypto相關資產（IBIT、MSTR）交投活躍並錄得顯著單日升幅"
+      "美國通脹數據表現黏性，市場預期Fed在2027年維持Rate hikes步伐",
+      "AI晶片與應用板塊（如Anthropic相關消息）帶動個股急彈",
+      "Crypto相關ETF（IBIT）與MSTR吸納盤後大量流動性，出現強勢補漲"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關板塊（IBIT、MSTR）受惠資金集中與盤後流動性，單日爆發升幅超過5%至7%",
-      "最弱板塊：傳統半導體與晶片股（如SMH、SOXX、AMD）短期面臨回吐壓力與地緣政治擾動",
-      "輪動板塊：醫療生科（如LLY）與航太衛星（如LMT）展現防守與上升並存之資金承接力"
+      "最強板塊：Crypto相關與AI應用股（如MSTR +7.31%、IBIT +5.36%、ANT +2.71%），受惠於資金集中炒作與個別AI企業利好催化。",
+      "最弱板塊：傳統半導體與硬件（如MRVL -2.41%、MU -1.41%、AMD -1.34%），面臨高位回吐壓力及地緣政治晶片禁令陰霾。",
+      "其他值得留意輪動：醫療生科板塊抗跌力強，防守性資金開始流入大型藥企如LLY與ABBV。"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "SPY",
-        "name": "標普500 ETF",
-        "category": "大市 ETF",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$735.00 - $740.23",
-        "topProfit": "$762.00",
-        "stopLoss": "$724.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "1-5 個交易日",
-        "thesis": "企穩SMA20 ($720.7) 上方，RSI處於56.6健康水平，大市結構偏多，回調至支撐位附近可順勢部署。",
-        "invalidation": "若失守SMA20 ($720.7) 則多頭勢頭暫告一段落。"
-      },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$27.50 - $28.10",
+        "confidence": "中高",
+        "entryZone": "$27.50 - $28.20",
         "topProfit": "$30.50",
-        "stopLoss": "$26.50",
-        "riskReward": "1 : 1.5",
-        "timeframe": "1-3 個交易日",
-        "thesis": "單日強勢反彈 +5.36%，盤後與夜盤成交量集中，動能強勁，短線有望挑戰前高。",
-        "invalidation": "若跌穿ATR14下軌或失守 $26.50 則動能失效。"
+        "stopLoss": "$26.80",
+        "riskReward": "1 : 2.5",
+        "timeframe": "1-5 個交易日",
+        "thesis": "單日大升 +5.36%，盤後與夜盤流動性高度集中，配合5日均線支撐，短線momentum強勁，有望突破近期震盪區間。",
+        "invalidation": "若放量跌穿 $26.80 則短期升勢破局"
+      },
+      {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "category": "大市 ETF",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$735.00 - $740.00",
+        "topProfit": "$755.00",
+        "stopLoss": "$728.00",
+        "riskReward": "1 : 2.0",
+        "timeframe": "3-7 個交易日",
+        "thesis": "企穩在 SMA20 ($720.70) 之上，RSI處於 56.6 的健康水平，VIX回落至 14.82。假期交投清淡下維持波幅操作。",
+        "invalidation": "失守 SMA20 支撐位 ($720.70)"
       },
       {
         "symbol": "ANT",
-        "name": "Anthropic AI",
+        "name": "Anthropic (AI 相關)",
         "category": "AI / 晶片",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$152.00 - $157.05",
+        "entryZone": "$152.00 - $157.00",
         "topProfit": "$175.00",
-        "stopLoss": "$143.00",
-        "riskReward": "1 : 1.9",
+        "stopLoss": "$144.50",
+        "riskReward": "1 : 2.4",
         "timeframe": "2-5 個交易日",
-        "thesis": "受惠熱話推動，5日累積升幅顯著，RSI為67.1但未過熱，配合成交量回升有力再創短線高位。",
-        "invalidation": "跌破SMA20 ($126.47) 或強勢區間底部 $140 則須止損。"
+        "thesis": "受惠強勁的 AI 相關新聞與 Opus 興奮情緒推動，5日漲幅顯著達 +14.22%，回測短線 Support 後有望延續升浪。",
+        "invalidation": "跌破 $144.50 顯示高位獲利盤湧現"
       },
       {
         "symbol": "LLY",
-        "name": "禮來",
+        "name": "Eli Lilly",
         "category": "醫療 / 生科",
-        "direction": "WATCH",
+        "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$1330.00 - $1349.81",
-        "topProfit": "$1390.00",
+        "entryZone": "$1335.00 - $1350.00",
+        "topProfit": "$1400.00",
         "stopLoss": "$1310.00",
         "riskReward": "1 : 2.0",
-        "timeframe": "3-7 個交易日",
-        "thesis": "RSI處於27.3超賣區附近，股價在SMA20下方整固，具備技術性反彈需求。",
-        "invalidation": "若持續受壓於SMA20且跌破 $1300 則放棄觀察。"
+        "timeframe": "3-5 個交易日",
+        "thesis": "醫療防守板塊見資金流入，RSI處於超賣區邊緣 (27.3)，具備技術性反彈需求，且抗跌能力在宏觀波動下較佳。",
+        "invalidation": "跌穿 $1310.00 關鍵 Support"
       }
     ],
-    "riskWatch": "需密切留意通脹數據引發的聯儲局（Fed）2027年息率預期變化、地緣政治與貿易戰（如晶片禁令）相關新聞，以及VIX反彈風險。",
+    "riskWatch": "需密切留意通脹數據黏性帶來的 2027 年加息預期升溫，以及地緣政治（如美中晶片關稅與貿易戰落實）對高估值科技股帶來的突發震盪。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
