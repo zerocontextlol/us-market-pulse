@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-27T10:31:02Z",
-  "updatedAtHkt": "2026-12-27 18:31 HKT",
+  "updatedAtUtc": "2026-12-27T11:36:38Z",
+  "updatedAtHkt": "2026-12-27 19:36 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2026-12-27 05:31 EST"
+    "etTime": "2026-12-27 06:36 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1066,6 +1066,15 @@
       "urgent": true
     },
     {
+      "category": "Crypto 相關",
+      "title": "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaHk1VjRXZ2VUU2VsdmZJTjA1dVJxVmZJYmNsWTdTb09PU3ZzcFY2VFhfMDRyMjNNR1NwVWdCZnBDSlV4d1dneG9scmNISzI3QlhlYkFKaXZ1bERuLUdUYnFkZ3l6VTNwT195MzBaaUp0dmhaS1pIVjViVTE4N0k4Q2FrZmFfMXBPaUNQWEZya28xTGx1ZTJPLTJsMXNMMmRDc2RqVmRLRDFNN3FZc1RuQndTcU8wQWF4RTNmNVFqTXRvbkVxaWpOaVdnYjhEejI4cXhTeTlMUjV6M2pfdk1va09HQkJvNHpGaVFRSERrWDJOWDdC?oc=5",
+      "source": "TradingView",
+      "published": "Sun, 27 Dec 2026 10:56:39 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
       "category": "Fed & 息率",
       "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
@@ -1130,10 +1139,10 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
+      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzlaWU1NSWttOU83SEJDYUY0UzR4WE01ZHl4dGlZcklfS3FDTm5PNFJWWE4weTNQZy1pNmc5S0tkSkswSzZKNlRkNlFfa0dBY1FUazFiS3R6akpxQnRhcWdCSWRDOHRsUE1GMXJ1MThENDVGWnVMcG80WThydGRKSmdXTjBIb3ZrWERWcGdoZ3A3UW1sUVlCcDlwYnZaMHA3VUlqamt6ZUJ0TEUyMTljeHp4el9yUEE?oc=5",
       "source": "The Motley Fool",
-      "published": "Sun, 27 Dec 2026 02:00:00 GMT",
+      "published": "Sun, 27 Dec 2026 10:41:02 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1157,11 +1166,20 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Mon, 21 Dec 2026 21:04:10 GMT",
-      "sentiment": "bearish",
+      "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
+      "source": "The Motley Fool",
+      "published": "Sun, 27 Dec 2026 02:00:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share - CryptoSlate",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1Iwd3RqNXFUVmVGOTYyZm9PLTJ2bFpyal9nS2lhZjJTeElOaXdCWGM0TXVtUVZmeHkyRzF0NDlUOFl4UnRldE5EclpudzJEdUtzbDB3UTdNVG14QWp3LXdXLVpqalhSTjNSTF9qVzN4R0UzNTJWdGpzTUlVXzlhOUZUN0JqX0ZXMUMtWlZXWnlwRTNHYzdfcGlFSTJtMEQ5?oc=5",
+      "source": "CryptoSlate",
+      "published": "Sun, 27 Dec 2026 11:04:18 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1184,28 +1202,10 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "BlackRock's IBIT Takes 87.8% of Overnight Volume as Bitcoin ETF Liquidity Concentrates After Hours - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Sat, 26 Dec 2026 16:35:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQnd5TVFXR0cwaVlwUEhFQWhHeW1xd2gxODZZZWNYOFlmbmtzVDJ2SU5QYnhDRldUUXZZX3hKMXBCaF9GWkNvNENTQmlmZ0xneXl5aC1Cemp5T3NCdmxwZUxCRTQxQnZjNDZGWEl6TVVzZk0wNTA2cnpCaHM0SV9NeWFxWTZBaW1OVVB4SU1xdFVHSk5KS0lZZzNkUGVkak52UUpSaDR1UXpVOGdKR0YwSjFVWTZ0RzF1a2hlMC1qTWhRb3lIbm5sckJPUUxzbXk4?oc=5",
       "source": "24/7 Wall St.",
       "published": "Fri, 25 Dec 2026 15:13:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "IShares Bitcoin Trust ETF (IBIT) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SbmJXS3c4QzNrNkJLWjlaZzM3VThxeTFOXzFqTzNpRmdzSjVNckNkeVVTc1pwY203YmV2bHR6b2E5Z1NjQWhTZTJxZkVEQUFRazJETzlYNXduaXQ3TDZGbmN4a2VBM2dO?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 24 Dec 2026 21:00:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1223,7 +1223,7 @@
       "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
       "source": "WSJ",
-      "published": "Wed, 23 Dec 2026 12:58:00 GMT",
+      "published": "Wed, 23 Dec 2026 20:16:41 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
@@ -1256,6 +1256,15 @@
     },
     {
       "category": "美股大市",
+      "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+      "link": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Sun, 27 Dec 2026 10:45:02 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
       "link": "https://www.fool.com/investing/2026/12/26/stocks-have-plunged-in-december-heres-what-long-term-investors-should-do-next/?.tsrc=rss",
       "source": "美股大市",
@@ -1273,15 +1282,6 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
-      "link": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Sat, 26 Dec 2026 18:05:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "SpaceX at $155 a Share: Here's the Valuation Math to Run Before You Buy - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnYxUkw5VXdld0xfdTNyZmlfOUhqV0J6NzNjZFZPb3NhcGUzNFBMOUduUnY2aVFDd19zNzZxU0ZBT0JMVW9iWC00ZjhPSzk1UlhqN2xSeHNSRzJKUlBTdUZqS28xaEZtdE9vMFprQ1dHN0VNUjF2MnJrdTNRTElweDYwWWRhc3VyU29NaVk2VjNhd0lfeFBhY1NCZjlVR2MtdnE0cFAyUmg0ZHdpRU5rWmNUWXZFQQ?oc=5",
@@ -1292,20 +1292,20 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2sxN2RLem5ockRKckUtcDI0dmpnZ28zQ1VueTB5WDEwTTVPNlVZUVBmazBMdmxpZ0hSY1FsZzJPT2dTaWg2YUtGbzlKbGZoZ3hwbFVaSjVna2YtWDFEYjVYMkk5eGNMOU9NbFZTb0xCSEgtTVd2dEJXX1ZuTnRtdWktVy15R1lOS2tXSV9OdjZrbHl4azhBb3NnNV9HaWt5cGJYOXo0MnFHWDlPblNhb1RSSjdtekRhaUxCU3Vtako0eDY5MUZwWWc1ZjFTaUEwTFlVRjduLTdlWTltei1z?oc=5",
-      "source": "TradingView",
-      "published": "Sun, 27 Dec 2026 07:17:00 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
       "title": "Here's What a $5,000 Investment in SpaceX Could Be Worth by 2030 - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT2VBMVFGTnlIa1BXM2dJNkJhWmZTcC1sM2NmREZOOGpwZUF1aXZ4b3lGRW5vWVB6ZWMzRWU4NmxGVjNsY0d3NG1EamlTOW5MNjhLMzZwWkxHZjVnWEFNQ1k3LXVIUVprQi1uWHJzWUlqOEhsdHdiZlktMHM4MjYxRHFDVFFKc01jUVd3Tnln?oc=5",
       "source": "Nasdaq",
       "published": "Thu, 24 Dec 2026 12:20:00 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd2sxN2RLem5ockRKckUtcDI0dmpnZ28zQ1VueTB5WDEwTTVPNlVZUVBmazBMdmxpZ0hSY1FsZzJPT2dTaWg2YUtGbzlKbGZoZ3hwbFVaSjVna2YtWDFEYjVYMkk5eGNMOU9NbFZTb0xCSEgtTVd2dEJXX1ZuTnRtdWktVy15R1lOS2tXSV9OdjZrbHl4azhBb3NnNV9HaWt5cGJYOXo0MnFHWDlPblNhb1RSSjdtekRhaUxCU3Vtako0eDY5MUZwWWc1ZjFTaUEwTFlVRjduLTdlWTltei1z?oc=5",
+      "source": "TradingView",
+      "published": "Sun, 27 Dec 2026 07:17:00 GMT",
+      "sentiment": "bearish",
       "urgent": false
     }
   ],
@@ -1328,18 +1328,18 @@
   ],
   "analysis": {
     "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市窄幅靠穩，黏性通脹與晶片貿易戰陰霾壓抑高估值板塊",
-    "summary": "美國市場處於週末休市，大市ETF如SPY、QQQ近期雖維持反彈勢頭（5日升幅超2%），但VIX急跌後回落至14.82水平，反映市場處於低波震盪。宏觀上，Sticky US inflation令Fed維持2027年加息路徑預期，而特朗普對晶片出口限制法案嘅表態亦增添貿易戰風險，壓抑部分半導體股表現。資金轉向Crypto相關資產（如IBIT、MSTR單日強勢反彈）及部分AI應用股份（如Anthropic相關概念），板塊輪動明顯。",
+    "sentimentLabel": "謹慎震盪",
+    "headline": "聯儲局加息陰霾與晶片貿易戰憂慮升溫，市場高位整固",
+    "summary": "美股於週末休市期間正消化通脹黏性導致 Fed 2027 年持續加息之預期，加上 Trump 警告晶片出口限制恐引發貿易戰，為科技股帶來壓力。不過，Crypto 板塊如 IBIT 及 MSTR 在 ETF 資金推動下逆市反彈 +5% 至 +7%，Anthropic 相關 AI 概念股亦成市場焦點。VIX 急跌至 14.82 反映恐慌情緒暫緩，但資金在宏觀變數下轉趨審慎，短線宜採取防守性策略並留意板塊輪動。",
     "keyDrivers": [
-      "美國通脹數據表現黏性，市場消化聯儲局（Fed）進一步加息及維持高利率嘅宏觀壓力。",
-      "政治與地緣外交風險升溫，晶片出口禁令或引發貿易戰，牽動半導體（SOXX/SMH）氣氛。",
-      "Crypto相關資產（IBIT、MSTR）受惠資金集中及盤後流動性流入，錄得顯著單日升幅。"
+      "美國通脹數據表現黏性，市場預期 Fed 2027 年將繼續推行 rate hikes 應對。",
+      "Trump 預告簽署晶片出口限制法案，引發市場對中美貿易戰及股價回調之擔憂。",
+      "Crypto 板塊（IBIT、MSTR）受惠於 ETF 機制與基本面資金流入，展現強勁的單日反彈動能。"
     ],
     "sectorHighlights": [
-      "Crypto相關板塊：受IBIT及MSTR強勢帶動（單日升幅超5-7%），資金短線積極流入追捧。",
-      "AI / 晶片板塊：整體表現分化，受制於貿易戰出口限制消息，SOXX及AMD等走弱，但個别AI應用股（如ANT、CRWV）逆市炒上。",
-      "大市與其他板塊：SPY、VOO穩守SMA20上方，XLF、XLC等防守同循環板塊保持輪動。"
+      "最強板塊：Crypto 相關 (IBIT, MSTR) - 受惠比特幣生態成熟與 ETF 長期支撐，單日飆升超 5%-7%。",
+      "最弱板塊：AI / 晶片 (SOXX, MU, AMD) - 受到晶片出口限制法案及貿易戰陰霾拖累，短線面臨回吐壓力。",
+      "其他值得留意輪動：航太與防衛板塊 (ITA, LMT) 走勢相對硬淨，呈現資金避險及防守特徵。"
     ],
     "shortTermSetups": [
       {
@@ -1353,50 +1353,36 @@
         "stopLoss": "$26.80",
         "riskReward": "1 : 2.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日放量急彈 +5.36%，重回SMA20水平，動能指標強勢，短線有望挑戰前高。",
-        "invalidation": "失守 $26.50 支撐位"
+        "thesis": "單日強勢反彈 +5.36%，重返 SMA20 附近，ETF 結構化需求強勁，短線動能有望延續。",
+        "invalidation": "有效跌穿 $26.80 支撐位"
       },
       {
-        "symbol": "QQQ",
-        "name": "Invesco QQQ Trust",
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
         "category": "大市 ETF",
         "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$675.00 - $680.00",
-        "topProfit": "$700.00",
-        "stopLoss": "$660.00",
+        "entryZone": "$735.00 - $740.00",
+        "topProfit": "$755.00",
+        "stopLoss": "$728.50",
         "riskReward": "1 : 2.1",
         "timeframe": "3-7 個交易日",
-        "thesis": "企穩SMA20上方，RSI處於60健康區域，科技股整體韌性仍在，待回調吸納。",
-        "invalidation": "跌穿SMA20（約$656）"
+        "thesis": "大市近期企穩於 SMA20 ($720.70) 上方，RSI 處於健康水平，待回調至支持區可考慮低吸。",
+        "invalidation": "失守 SMA20 均線支持"
       },
       {
-        "symbol": "AAPL",
-        "name": "Apple Inc.",
-        "category": "Mag 7",
+        "symbol": "LMT",
+        "name": "Lockheed Martin",
+        "category": "航太 / 衛星",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$342.00 - $346.00",
-        "topProfit": "$360.00",
-        "stopLoss": "$333.00",
-        "riskReward": "1 : 2.3",
-        "timeframe": "2-5 個交易日",
-        "thesis": "Mag 7 中相對穩健，5日累積升幅超5%，股價企穩SMA20，技術面有繼續向上修復空間。",
-        "invalidation": "跌破 $330.00 關鍵Support"
-      },
-      {
-        "symbol": "XLF",
-        "name": "Financial Select Sector SPDR Fund",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$55.50 - $56.10",
-        "topProfit": "$58.00",
-        "stopLoss": "$54.50",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-8 個交易日",
-        "thesis": "金融板塊受惠高息環境預期，技術上企穩SMA20並保持穩步上揚趨勢。",
-        "invalidation": "失守 $54.00"
+        "entryZone": "$618.00 - $624.79",
+        "topProfit": "$645.00",
+        "stopLoss": "$605.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "3-5 個交易日",
+        "thesis": "5日累計升幅達 7.23%，宏觀政治不確定性下防守買盤積極，技術形態強勢。",
+        "invalidation": "跌破 SMA20 ($609.15)"
       },
       {
         "symbol": "GLD",
@@ -1404,16 +1390,16 @@
         "category": "大市 ETF",
         "direction": "HEDGE",
         "confidence": "中",
-        "entryZone": "$330.00 - $332.50",
+        "entryZone": "$330.00 - $332.44",
         "topProfit": "$342.00",
-        "stopLoss": "$325.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "5-10 個交易日",
-        "thesis": "受Fed加息憂慮影響近期連跌三週，RSI跌至37超賣邊緣，適合作為應對地緣及通脹風險嘅對沖配置。",
-        "invalidation": "跌穿 $322.00"
+        "stopLoss": "$326.00",
+        "riskReward": "1 : 1.9",
+        "timeframe": "1-5 個交易日",
+        "thesis": "受加息憂慮影響近期連跌三週，但面對宏觀地緣與貿易戰風險，具備良好嘅對沖價值。",
+        "invalidation": "跌穿前浪低位或 ATR 波動極限"
       }
     ],
-    "riskWatch": "需密切留意美國通脹黏性帶嚟嘅Fed進一步加息路徑，以及晶片出口政策演變引發嘅地緣政治與貿易戰風險，隨時可能牽動VIX反彈及高估值科技股回調。",
+    "riskWatch": "需高度警惕 Fed 貨幣政策轉向帶來的利率波動，以及晶片出口限制法案正式簽署後可能觸發的科技股拋壓與地緣政治風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
