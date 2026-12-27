@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T23:29:52Z",
+    "updatedAtHkt": "2026-12-28 07:29 HKT",
+    "mode": "hourly",
+    "sentiment": "bullish",
+    "sentimentLabel": "偏多樂觀",
+    "headline": "大市聯袂上揚，AI板塊與加密貨幣資產成焦點",
+    "summary": "週末休市期間，美股整體維持強勢，SPY及QQQ等大市ETF穩企SMA20上方，VIX大幅回落反映市場恐慌情緒消散。宏觀面上，聯儲局加息預期與通脹黏性持續受關注，但無礙資金流入科技、AI概念（如Anthropic相關熱潮帶動ANT暴漲）及Crypto相關標的（IBIT、MSTR表現搶眼）。短線資金輪動健康，假期前夕呈現明顯「Window Dressing」及風險偏好回暖跡象。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T22:33:51Z",
     "updatedAtHkt": "2026-12-28 06:33 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T19:55:09Z",
-    "updatedAtHkt": "2026-12-25 03:55 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美股大市窄幅上揚，通脹數據升溫與AI板塊分化主導大盤",
-    "summary": "今日美股開市中，SPY與QQQ維持溫和升勢，VIX跌逾半成反映市場恐慌情緒暫緩。然而，PCE通脹數據顯示物價按月攀升3.8%，加劇FOMC未來加息憂慮，長債與黃金受壓。AI與晶片股表現分化，Anthropic受惠新產品推出與融資消息急升，但傳統晶片股如AMD、MRVL偏軟；同時Crypto相關嘅IBIT與MSTR錄得顯著反彈。政治方面需留意特朗普對晶片出口限制法案嘅警告。資金流向偏向個別板塊輪動，短線投資者宜嚴控風險。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
     "engine": "gemini"
   }
 ]
