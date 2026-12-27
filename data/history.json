@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T02:45:26Z",
+    "updatedAtHkt": "2026-12-27 10:45 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高位震盪回氣，通脹黏性與聯儲局加息陰霾籠罩",
+    "summary": "美國市場處於週末休市階段，最新宏觀數據顯示通脹黏性持續，市場對聯儲局未來加息路徑保持警惕，拖累債市與部分防守資產表現。大市指數如 SPY 與 QQQ 近期維持反彈，但 VIX 回落至 14.82 顯示恐慌情緒暫消退。板塊方面，AI 及晶片股近期表現分化，資金在高位出現輪動；同時 Crypto 板塊受惠於 ETF 流動性與相關股份（如 IBIT、MSTR）顯著反彈。整體操作宜保持審慎，關注 Support 位並留意短期政策及通脹數據變化。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T01:52:57Z",
     "updatedAtHkt": "2026-12-27 09:52 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 1.21,
     "topSetup": "ANT",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T08:54:54Z",
-    "updatedAtHkt": "2026-12-24 16:54 HKT",
-    "mode": "hourly",
-    "sentiment": "bullish",
-    "sentimentLabel": "偏多樂觀",
-    "headline": "美股受AI晶片強勢與貿易氣氛支持向上，標指納指連袂造好",
-    "summary": "市場聚焦AI及晶片股嘅強勁爆發，尤其ANT暴漲帶動板塊氣氛，加上中美貿易摩擦憂慮紓緩及川普言論支持，推動大市向上。不過，最新通脹數據顯示物價仍具黏性，或牽動未來FOMC議息及2027年利率走向。資金積極流入科技與成長型ETF，大市短期維持偏多震盪格局。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "ANT",
-    "engine": "gemini"
   }
 ]
