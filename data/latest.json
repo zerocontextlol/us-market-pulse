@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-26T23:28:04Z",
-  "updatedAtHkt": "2026-12-27 07:28 HKT",
+  "updatedAtUtc": "2026-12-27T00:50:10Z",
+  "updatedAtHkt": "2026-12-27 08:50 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2026-12-26 18:28 EST"
+    "etTime": "2026-12-26 19:50 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1139,19 +1139,28 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
+      "title": "Anthropic: Expensive Isn't Enough Without A Catalyst To Break It (NASDAQ:ANT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFdnVV9EOXBMczUzcXpEOTBwcjlhbXI4V0F4dEVaNm5oYm9Dalo1UWFIc3JHZnhWbGpWZmppWDVnbDRuX3RhSDdJWm1oUTEwdl9GZUhPTGVFYzFyejdfbnhSZ2tRM3VTWGdhU2RfbFI2WF85TTB4MS0tZnhkbm54NjRyR3ItcVc1T25Ha05xd3NiLVhDYkZGSTgybVN6SXpRTXlwcExR?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Sat, 26 Dec 2026 09:46:04 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic: Expensive Isn't Enough Without A Catalyst To Break It (NASDAQ:ANT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFdnVV9EOXBMczUzcXpEOTBwcjlhbXI4V0F4dEVaNm5oYm9Dalo1UWFIc3JHZnhWbGpWZmppWDVnbDRuX3RhSDdJWm1oUTEwdl9GZUhPTGVFYzFyejdfbnhSZ2tRM3VTWGdhU2RfbFI2WF85TTB4MS0tZnhkbm54NjRyR3ItcVc1T25Ha05xd3NiLVhDYkZGSTgybVN6SXpRTXlwcExR?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Sat, 26 Dec 2026 09:46:04 GMT",
+      "title": "Anthropic Stock Extends Rebound, Nears Record High - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkRibV9ralRTTTl4ZzhnUUE3N096aGNDbG1CcnBrdXoteEpJMjE3cDR1U0RpOVkteUp1TXVoM3BLdHFhN2ZWQzlvS25rTE1Bd2toYkN5MDJ3UHVHR3pxeS1oZjJrSEM2NFhMZjZwZGJvclYyc0ExSHdNZlVWQ3lOalFwd2w4NzhmRF9rZFJR?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Thu, 24 Dec 2026 18:07:00 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
+      "source": "Coingecko",
+      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1161,15 +1170,6 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFdCR1JGek5BVFZ3a3oxTFBOa0JNd1NndV93Q2xyOVlZTzd0LVluNlNyUzZubWZROWwwamRSTmN0NEtRNHRBdmhkdnRKemVLcmZ0ZUdmazFkUm5qWmtGZHlUUDJsV2tYZ1hKRjc4UzZzUmxjTVE?oc=5",
       "source": "BigGo Finance",
       "published": "Sat, 26 Dec 2026 16:35:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
-      "source": "Coingecko",
-      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1193,11 +1193,11 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight - CryptoSlate",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGVKMFZ5bVZvLTkxakRkR1haR0NLUEZwQWhCWG9Wc0Y0cEhYcG1acDlLM1FtbnJaZTZlRXlmN2x5LWwwRHh3c0JSR3RqRnUyX25iSmRvaFl3VkRzQWVlWVdiNEpXS0FKb2syNmdyTHNqZVlkMVFYaGpUazREWVlnOGtadEoxc1RVWEQ2X0JBNTBWd0dXZWNLUHYySGRjNS1OVnFZbFlvMjVOVU83OFNORTltcw?oc=5",
-      "source": "CryptoSlate",
-      "published": "Sat, 26 Dec 2026 10:45:38 GMT",
-      "sentiment": "neutral",
+      "title": "Bitcoin ETF short interest hits record high, raising questions about a bottom - Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mWXFYSDBFb0NtdzJzUU1TWEZIMkktOVR4RmZzX3JYUjNoS09IV3psWUlGcy1tUjFpa293anNidGd4SG1EUFNlMmtBY2xreUF2aHBEdERhOGo2aFcyR1JINkdjRGRRY3RaZzdnUGxyb05vQV9p?oc=5",
+      "source": "Crypto Briefing",
+      "published": "Sat, 26 Dec 2026 22:56:53 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1206,15 +1206,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjlQXzlKTExPVDBxNGlZb0RDbDRGV29RV0d0VmhjLXlEbjdSTE5T?oc=5",
       "source": "The Hill",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 24 Dec 2026 13:51:43 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1234,6 +1225,15 @@
       "source": "Seeking Alpha",
       "published": "Thu, 24 Dec 2026 17:05:00 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Rare-earth stocks fall after US-China trade truce extension - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWDdaSEJzUUpYVTIwVGpiMHhFbjZ5OXZua0FLUEdQX1ZhUk0wVDhHelhTU09wN0tUMTRyb091dTE5RVlwb0xkajZVU3g0OVZ1cXNEZ3ZTMGx6RXNiUjAySkpIekI2UmJSRkdxT0QxNUZDTW9jeVoxemhyY0FxdUh0WEQybERVcXRpMW94dnFzUDM?oc=5",
+      "source": "Mining.com",
+      "published": "Thu, 24 Dec 2026 16:44:37 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1327,93 +1327,80 @@
     }
   ],
   "analysis": {
-    "engine": "rule-based",
-    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性憂慮升溫，VIX急跌但市場交投觀望",
+    "summary": "美股喺假期休市期間受通脹數據及Fed 2027年息率預期困擾，黏性CPI與PCE令市場對利率去向保持警惕。大市ETF如SPY與QQQ近期雖有反彈，但ATR與RSI顯示上行力度受阻。資金輪動至AI應用（如Anthropic相關ANT）及Crypto相關（IBIT、MSTR）表現突出一日，但傳統晶片與半導體板塊則面臨回吐壓力，VIX單日大跌5.48%至14.82，反映短線恐慌情緒暫緩，但宏觀變數仍多。",
     "keyDrivers": [
-      "Why Anthropic Stock Surged Today - Nasdaq",
-      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance"
+      "美國通脹數據展現黏性，市場預期Fed 2027年維持加息路徑，債市與黃金受壓",
+      "AI板塊持續受Anthropic上市及相關股份（ANT）強勢帶動，交投集中於特定標的",
+      "Crypto相關資產（IBIT、MSTR）錄得強勁單日漲幅，市場流動性在盤後高度集中"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關（平均 +4.74%）",
-      "最弱板塊：航太 / 衛星（平均 -0.53%）"
+      "AI / 晶片：ANT單日大漲2.7%，Anthropic相關話題帶動資金湧入，但部分晶片股如SMH、SOXX偏軟",
+      "Crypto 相關：IBIT漲5.36%、MSTR漲7.31%，受惠盤後流動性集中及散戶資金流入",
+      "醫療 / 生科：整體防守性偏強，LLY與ISRG表現相對硬淨，呈現資金避險輪動"
     ],
     "shortTermSetups": [
-      {
-        "symbol": "MSTR",
-        "name": "Strategy (MicroStrategy)",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$62.29 - $64.55",
-        "topProfit": "$72.67",
-        "stopLoss": "$58.23",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$66.21），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $58.23 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust ETF",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$27.11 - $27.73",
-        "topProfit": "$29.96",
-        "stopLoss": "$25.99",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$28.12），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $25.99 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "COIN",
-        "name": "Coinbase Global",
-        "category": "Crypto 相關",
-        "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$98.98 - $101.72",
-        "topProfit": "$113.90",
-        "stopLoss": "$93.19",
-        "riskReward": "1 : 1.4",
-        "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$98.6）上方，量比 0.56x，順勢留意回踩承接。",
-        "invalidation": "有效跌穿 $93.19 或放量跌破關鍵支撐"
-      },
       {
         "symbol": "ANT",
         "name": "Anthropic",
         "category": "AI / 晶片",
         "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$151.73 - $157.05",
-        "topProfit": "$180.69",
-        "stopLoss": "$140.50",
-        "riskReward": "1 : 1.4",
+        "confidence": "中高",
+        "entryZone": "$152.00 - $157.00",
+        "topProfit": "$180.00",
+        "stopLoss": "$145.00",
+        "riskReward": "1 : 2.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$126.47）上方，量比 0.56x，順勢留意回踩承接。",
-        "invalidation": "有效跌穿 $140.50 或放量跌破關鍵支撐"
+        "thesis": "AI板塊焦點股份，受惠熱話成交活躍，突破動力強，短期有望挑戰新高。",
+        "invalidation": "若失守 $145.00 支撐位則走勢轉弱"
       },
       {
-        "symbol": "MARA",
-        "name": "MARA Holdings",
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$4.52 - $4.76",
-        "topProfit": "$5.61",
-        "stopLoss": "$4.10",
-        "riskReward": "1 : 1.3",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$27.50 - $28.10",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.80",
+        "riskReward": "1 : 2.2",
         "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$5.06），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $4.10 或放量跌破關鍵支撐"
+        "thesis": "單日大升超5%，突破近期橫行區，盤後及ETF流動性高度集中，順勢追入。",
+        "invalidation": "若跌穿 $26.80（SMA20附近）則判定突破失敗"
+      },
+      {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "category": "大市 ETF",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$735.00 - $740.00",
+        "topProfit": "$760.00",
+        "stopLoss": "$720.00",
+        "riskReward": "1 : 1.3",
+        "timeframe": "3-7 個交易日",
+        "thesis": "大市企穩 SMA20 ($720.7) 之上，RSI 56.6 顯示中性偏好，等待回調至支持位部署。",
+        "invalidation": "若跌破 SMA20 ($720.7) 則暫停長倉部署"
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$1330.00 - $1350.00",
+        "topProfit": "$1410.00",
+        "stopLoss": "$1300.00",
+        "riskReward": "1 : 1.8",
+        "timeframe": "2-5 個交易日",
+        "thesis": "醫療防守板塊內展現抗跌力，RSI 偏低有超賣反彈空間，逢低吸納合適。",
+        "invalidation": "若跌破 $1300.00 關鍵心理關口"
       }
     ],
-    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
+    "riskWatch": "需密切留意 Fed 息率動向、通脹黏性帶來的債息波動，以及地緣政治與關稅政策對供應鏈的潛在衝擊。",
+    "engine": "gemini",
+    "model": "gemini-3.5-flash-lite"
   }
 }

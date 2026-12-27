@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T00:50:10Z",
+    "updatedAtHkt": "2026-12-27 08:50 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性憂慮升溫，VIX急跌但市場交投觀望",
+    "summary": "美股喺假期休市期間受通脹數據及Fed 2027年息率預期困擾，黏性CPI與PCE令市場對利率去向保持警惕。大市ETF如SPY與QQQ近期雖有反彈，但ATR與RSI顯示上行力度受阻。資金輪動至AI應用（如Anthropic相關ANT）及Crypto相關（IBIT、MSTR）表現突出一日，但傳統晶片與半導體板塊則面臨回吐壓力，VIX單日大跌5.48%至14.82，反映短線恐慌情緒暫緩，但宏觀變數仍多。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-26T23:28:04Z",
     "updatedAtHkt": "2026-12-27 07:28 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 1.21,
     "topSetup": "ANT",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T06:57:02Z",
-    "updatedAtHkt": "2026-12-24 14:57 HKT",
-    "mode": "hourly",
-    "sentiment": "bullish",
-    "sentimentLabel": "偏多樂觀",
-    "headline": "大市 偏多樂觀：SPY +0.79% / QQQ +1.21% / VIX 15.68",
-    "summary": "美股整體表現偏多樂觀，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +1.21%，恐慌指數 VIX 報 15.68。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 1.21,
-    "topSetup": "ANT",
-    "engine": "rule-based"
   }
 ]
