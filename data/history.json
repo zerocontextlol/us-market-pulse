@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T22:33:51Z",
+    "updatedAtHkt": "2026-12-28 06:33 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "聯儲局加息陰霾與晶片出口法案夾擊，美股維持高位震盪",
+    "summary": "市場正消化聯儲局自2023年以來的首次加息及黏性CPI帶來的利率壓力，同時川普對晶片出口限制法案的表態增添地緣政治及貿易戰憂慮。VIX回落至14.82顯示恐慌情緒暫緩，大市ETF如SPY與QQQ企穩SMA20上方。資金在板塊間快速輪動，AI應用如Anthropic概念造好，Crypto相關標的受惠ETF優勢逆勢走強，而半導體及晶片股則相對受壓。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T12:44:38Z",
     "updatedAtHkt": "2026-12-27 20:44 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T19:06:49Z",
-    "updatedAtHkt": "2026-12-25 03:06 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
-    "engine": "rule-based"
   }
 ]
