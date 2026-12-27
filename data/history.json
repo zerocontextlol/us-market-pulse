@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-27T09:35:57Z",
+    "updatedAtHkt": "2026-12-27 17:35 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性推動加息預期，大市高位震盪疊加晶片出口法案風險",
+    "summary": "市場正消化美國通脹黏性（Sticky Inflation）帶動之 Fed 2027 加息路徑，美股大市（如 SPY、QQQ）於假期休市前夕維持高位整理，VIX 回落至 14.82 顯示恐慌情緒暫緩。然而，政治風險升溫，Trump 警告晶片出口限制法案恐引發 Trade War，拖累部分半導體股表現。資金呈現分化，Crypto 相關（IBIT、MSTR）受惠資金集中顯著反彈，防守板塊與航太（ITA、LMT）表現穩健。整體操作宜維持 Selective，注視宏觀政策與貿易摩擦動向。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T08:40:49Z",
     "updatedAtHkt": "2026-12-27 16:40 HKT",
     "mode": "hourly",
@@ -763,19 +776,6 @@
     "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.76%，納指 ETF（QQQ）變動 +0.78%，恐慌指數 VIX 報 15.13。 目前偵測到 6 項顯著異動，建議控制倉位並嚴守止蝕。",
     "spyChangePct": 0.76,
     "qqqChangePct": 0.78,
-    "topSetup": "MSTR",
-    "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T14:50:32Z",
-    "updatedAtHkt": "2026-12-24 22:50 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.56% / QQQ +0.69% / VIX 15.38",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.56%，納指 ETF（QQQ）變動 +0.69%，恐慌指數 VIX 報 15.38。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.56,
-    "qqqChangePct": 0.69,
     "topSetup": "MSTR",
     "engine": "rule-based"
   }
