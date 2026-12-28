@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-28T22:46:56Z",
-  "updatedAtHkt": "2026-12-29 06:46 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2026-12-28T23:37:30Z",
+  "updatedAtHkt": "2026-12-29 07:37 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-28 17:46 EST"
+    "etTime": "2026-12-28 18:37 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -224,6 +224,24 @@
       "rsi14": 71.3,
       "atr14": 6.08,
       "volRatio": 0.52,
+      "trend": "上升趨勢"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "type": "Stock",
+      "categoryId": "mag7",
+      "categoryName": "Mag 7",
+      "price": 290.16,
+      "prevClose": 292.91,
+      "changePct": -0.94,
+      "change5dPct": 2.72,
+      "dayHigh": 291.13,
+      "dayLow": 287.11,
+      "sma20": 283.43,
+      "rsi14": 52.0,
+      "atr14": 8.05,
+      "volRatio": 0.48,
       "trend": "上升趨勢"
     },
     {
@@ -597,7 +615,7 @@
       "changePct": -3.49,
       "change5dPct": 7.52,
       "dayHigh": 64.21,
-      "dayLow": 62.25,
+      "dayLow": 62.24,
       "sma20": 65.31,
       "rsi14": 48.2,
       "atr14": 4.5,
@@ -705,7 +723,7 @@
       "changePct": -6.39,
       "change5dPct": -2.47,
       "dayHigh": 242.26,
-      "dayLow": 228.25,
+      "dayLow": 228.26,
       "sma20": 242.79,
       "rsi14": 37.3,
       "atr14": 19.21,
@@ -849,10 +867,10 @@
       "changePct": -0.44,
       "change5dPct": 0.31,
       "dayHigh": 156.75,
-      "dayLow": 152.5,
+      "dayLow": 152.48,
       "sma20": 144.39,
       "rsi14": 83.7,
-      "atr14": 6.56,
+      "atr14": 6.57,
       "volRatio": 0.54,
       "trend": "偏強超買"
     },
@@ -1130,19 +1148,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
-      "source": "Coingecko",
-      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
+      "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 24 Dec 2026 14:55:24 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "Crypto 相關",
-      "title": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSS1mdFA1MDVBREFzNExVazR6X1FnS05IcDZDS0RaMm1VVmgtZDVNR3lEYWhhbGRtZHlPeDdqT1UtcUdueU1oR2ZtYS1kbmdOcE1heHllS2c4ZXdvQ1pXcnlTaXpIcGVDa21IOWhKcU5NR0ZsNUNQdVZfZk9JNjJNNTllZHRZUU1JdzhOYjExMlV1TFJzTW1vMXI0UHdPWUVZbXY4TVByZDljM0pnd0RNR1V1RWpOcGg3bWsxYURqOA?oc=5",
-      "source": "Stocktwits",
-      "published": "Mon, 28 Dec 2026 17:50:10 GMT",
+      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
+      "source": "Coingecko",
+      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1157,10 +1175,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Thu, 24 Dec 2026 14:55:24 GMT",
+      "title": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSS1mdFA1MDVBREFzNExVazR6X1FnS05IcDZDS0RaMm1VVmgtZDVNR3lEYWhhbGRtZHlPeDdqT1UtcUdueU1oR2ZtYS1kbmdOcE1heHllS2c4ZXdvQ1pXcnlTaXpIcGVDa21IOWhKcU5NR0ZsNUNQdVZfZk9JNjJNNTllZHRZUU1JdzhOYjExMlV1TFJzTW1vMXI0UHdPWUVZbXY4TVByZDljM0pnd0RNR1V1RWpOcGg3bWsxYURqOA?oc=5",
+      "source": "Stocktwits",
+      "published": "Mon, 28 Dec 2026 17:50:10 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 02:28:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1171,15 +1198,6 @@
       "source": "Newsweek",
       "published": "Mon, 28 Dec 2026 10:49:00 GMT",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-      "source": "CNBC",
-      "published": "Mon, 28 Dec 2026 02:28:00 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1196,7 +1214,7 @@
       "title": "Stock Market Today: Nasdaq Slips, Dollar Strengthens After U.S. Strikes Cuba - WSJ",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
       "source": "WSJ",
-      "published": "Mon, 28 Dec 2026 21:18:00 GMT",
+      "published": "Mon, 28 Dec 2026 22:24:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1211,20 +1229,20 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
       "source": "Reuters",
-      "published": "Mon, 28 Dec 2026 18:35:06 GMT",
-      "sentiment": "neutral",
+      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 16:45:27 GMT",
-      "sentiment": "neutral",
+      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Mon, 28 Dec 2026 21:10:02 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1274,19 +1292,19 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "SpaceX Stock Slips: What's Going On? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1BQMm5NWmRjQTl4R3RaaTc4UmJMcTNlb0NUZ084UlFtM0dlRVdLSUJnd3F5YUVHZGNiaS1YcjhfOTgzbXNZem9pOE5NUXdZemF0OWxZVlRCcDRHalpMNHdFenk0VnZzUm5VWUk2eFMyMTM3NDJvcUY1eVUxaWl1aFRJTXZuMzR1SjZTUjhRRFJuRjljQjZ3RDF3?oc=5",
-      "source": "Benzinga",
-      "published": "Mon, 28 Dec 2026 15:59:30 GMT",
+      "title": "Musk says millions of newly claimed Trump Accounts will get free SpaceX stock 'as soon as possible' - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0JpOFV5T2JNbTl4T3AtMV9zcGZzN2JjdHNuX0FqbEkyc0JQRlVPVllVNmRXa2xRY3pYMXE2MWNYVS1LNUNEM2haR1FROHphMkV2SkMzY2o0dGFmX0ZHaTRUaENGMmVoZnRwYWc0dzFvUDBWbkljODNYWTNjRmpSY0x5TF83RGZvdlJJY2RId2NNd05oZWZmV1QzU0VpNXNaQ1BwVXdUclRQREFaeGNrX2UyZU1uVi12b1JaVmNjT1NiOURSRmhfaE53NVNOdHk5QlpDY05PSFAtdWJ5bWxydmJaQzEzb3ZqN1paWjBB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 13:34:37 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "航太 & 衛星",
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 28 Dec 2026 00:48:16 GMT",
+      "title": "SpaceX Stock Slips: What's Going On? - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1BQMm5NWmRjQTl4R3RaaTc4UmJMcTNlb0NUZ084UlFtM0dlRVdLSUJnd3F5YUVHZGNiaS1YcjhfOTgzbXNZem9pOE5NUXdZemF0OWxZVlRCcDRHalpMNHdFenk0VnZzUm5VWUk2eFMyMTM3NDJvcUY1eVUxaWl1aFRJTXZuMzR1SjZTUjhRRFJuRjljQjZ3RDF3?oc=5",
+      "source": "Benzinga",
+      "published": "Mon, 28 Dec 2026 15:59:30 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1316,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "美軍空襲古巴與晶片出口禁令升溫，地緣政治風險拖累大市震盪向下",
-    "summary": "今日盤後市場受突發地緣政治事件衝擊，美國對古巴採取軍事行動及晶片出口禁令擴大，打擊市場Risk-on情緒。美元走強，VIX反彈至15.43，避險與防守型資產受到關注。宏觀面上，Sticky CPI數據令市場對2027年Fed維持高利率或繼續Rate Hikes的擔憂升溫，加上政治角力（特朗普施壓Fed），令指數短線受壓。科技股如Mag 7與AI晶片板塊個別發展，Crypto相關ETF如IBIT、COIN受壓回落，整體大市進入震盪觀望期。",
+    "headline": "美軍空襲古巴與晶片禁令升溫，地緣政治風險令大市受壓震盪",
+    "summary": "美國突發空襲古巴及收緊晶片出口限制，配合黏性通脹與Fed 2027年加息預期升溫，打擊市場風險胃納（Risk Appetite）。VIX回升至15.43，大市ETF如SPY、QQQ輕微回落。資金在避險情緒下轉趨保守，Crypto相關資產（如IBIT、MSTR）受壓，AI板塊則因Anthropic熱話及出口禁令交織而呈現分化。短線投資者宜嚴控倉位，聚焦防守性板塊或受惠特朗普及國防需求的股份。",
     "keyDrivers": [
-      "美軍空襲古巴及美國實施最新晶片出口禁令，打擊環球風險胃納",
-      "Sticky US Inflation與Fed 2027年Rate Hikes預期壓抑估值",
-      "VIX反彈4.12%至15.43，資金避險情緒升溫"
+      "美國突發空襲古巴及晶片出口新規，引發地緣政治與供應鏈憂慮",
+      "通脹黏性令市場憂慮Fed 2027年利率走向，總統特朗普公開施壓Fed",
+      "VIX上升至15.43反映市場避險情緒升溫，短線拋壓擴散至Crypto及部分高估值AI股"
     ],
     "sectorHighlights": [
-      "最強板塊：航太與防衛板塊（ITA、LMT），受地緣政治衝突及國防需求支持",
-      "最弱板塊：Crypto相關資產（COIN、MSTR、IBIT）與生科/醫療板塊（MRNA急挫6.39%），受風險胃納收縮拖累",
-      "其他值得留意輪動：能源板塊（XLE）及防守性類別（XLP）展現相對韌性"
+      "航太與國防板塊（ITA、LMT）：受惠地緣政治緊張與國防需求，展現相對抗跌力",
+      "醫療生科板塊（MRNA、XBI）：個別股份如MRNA因消息面受壓大跌6.39%，拖累整體生科情緒",
+      "AI / 晶片板塊（ANT、AVGO）：Anthropic熱話帶動相關概念股造好，但晶片出口禁令令板塊內部出現分化"
     ],
     "shortTermSetups": [
       {
-        "symbol": "ITA",
-        "name": "航太與國防 ETF",
+        "symbol": "LMT",
+        "name": "洛歇馬丁",
         "category": "航太 / 衛星",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$74.50 - $75.52",
-        "topProfit": "$78.00",
-        "stopLoss": "$73.80",
-        "riskReward": "1 : 2.3",
+        "entryZone": "$618.00 - $623.61",
+        "topProfit": "$648.60",
+        "stopLoss": "$611.10",
+        "riskReward": "1 : 3.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "受古巴地緣政治事件催化，國防與航太板塊資金流入，RSI達62.8處於強勢區，短線有望受惠防守與避險需求。",
-        "invalidation": "若失守SMA20（$73.03）或地緣局勢迅速緩和則短線買盤失效。"
-      },
-      {
-        "symbol": "SPY",
-        "name": "標普500 ETF",
-        "category": "大市 ETF",
-        "direction": "HEDGE",
-        "confidence": "中",
-        "entryZone": "$737.00 - $738.58",
-        "topProfit": "$715.00",
-        "stopLoss": "$745.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "3-7 個交易日",
-        "thesis": "大市面臨地緣政治及通脹雙重夾擊，VIX低位回升，SPY短線跌穿5日線，若氣氛轉差可作短線對沖防守。",
-        "invalidation": "若突破近期高位並重返5日線上方則需解除對沖。"
-      },
-      {
-        "symbol": "XLE",
-        "name": "能源板塊 ETF",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$61.50 - $62.30",
-        "topProfit": "$64.50",
-        "stopLoss": "$60.20",
-        "riskReward": "1 : 2.1",
-        "timeframe": "2-5 個交易日",
-        "thesis": "地緣政治緊張通常利好能源價格，XLE 5日表現強勁（+4.44%），站穩SMA20上方，具備抗通脹及避險特性。",
-        "invalidation": "若跌破SMA20（$60.81）支位則勢頭轉弱。"
+        "thesis": "古巴突發衝突與地緣政治緊張刺激國防需求，LMT站在SMA20上方（$610.21），逢低吸納博資金避險流入。",
+        "invalidation": "跌穿 $610.00 且 5天線失守"
       },
       {
         "symbol": "AVGO",
         "name": "博通",
         "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中低",
+        "confidence": "中",
         "entryZone": "$395.00 - $404.12",
-        "topProfit": "$430.00",
-        "stopLoss": "$380.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "1-3 個交易日",
-        "thesis": "晶片出口禁令下抗跌力較強（今日逆市升1.44%），但RSI高達88.1屬極度超買，宜列入觀察名單候回調再吸納。",
-        "invalidation": "若量比持續偏低或跌破ATR防守線則放棄追高。"
+        "topProfit": "$437.98",
+        "stopLoss": "$387.00",
+        "riskReward": "1 : 2.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "AI 基礎設施需求強勁推動AVGO逆市走強（+1.44%），惟RSI處於88.1超買區，需等待回測Support再作部署。",
+        "invalidation": "跌穿 SMA20（$355.01）"
+      },
+      {
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
+        "category": "Crypto 相關",
+        "direction": "HEDGE",
+        "confidence": "中",
+        "entryZone": "$27.00 - $27.52",
+        "topProfit": "$29.20",
+        "stopLoss": "$26.33",
+        "riskReward": "1 : 1.4",
+        "timeframe": "1-5 個交易日",
+        "thesis": "地緣政治衝突拖累比特幣及相關ETF（IBIT -2.06%），短線面臨下行壓力，可作風險對沖或候低部署反彈。",
+        "invalidation": "跌穿 ATR 下軌（$26.33）"
+      },
+      {
+        "symbol": "XLF",
+        "name": "金融 ETF",
+        "category": "其他板塊",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$55.50 - $55.98",
+        "topProfit": "$57.50",
+        "stopLoss": "$55.10",
+        "riskReward": "1 : 3.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "利率環境維持高企利好金融板塊淨息差，XLF企穩於SMA20（$55.26）之上，具備防守與跟隨大市輪動價值。",
+        "invalidation": "跌穿 $55.00 關鍵 Support"
       }
     ],
-    "riskWatch": "需密切監察古巴地緣政治局勢進展、美軍後續行動對環球供應鏈及股市風險胃納的衝擊，以及債市利率波動與美元走強對高估值科技股帶來的壓力。",
+    "riskWatch": "需密切留意古巴局勢進一步發展、美軍行動對供應鏈及原油價格的衝擊，以及市場對Fed 2027年息口預期的持續修正風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
