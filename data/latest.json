@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-28T05:03:25Z",
-  "updatedAtHkt": "2026-12-28 13:03 HKT",
+  "updatedAtUtc": "2026-12-28T05:59:29Z",
+  "updatedAtHkt": "2026-12-28 13:59 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-28 00:03 EST"
+    "etTime": "2026-12-28 00:59 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1157,19 +1157,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYURyMGxsLXJnUjVIc2laX3Q3Yll0Q3NYQkRRdlZqYkl2WDZWdXdQdF9ubXNMMkllMUdSbzhQOWVGcFdEeXlwR25nVmFubVZWQVdQNFpjdGFLb3c0ckUzbzI1MjdnUEZySW5MSGxLZUNxUEdBanRwbm9ldTUyZzZQN1hsWWY5ZmVEV2J1dTV5Uk9DZjJrNGJQaWY5ZFZOSXpJaEs1Z2YtN3l6b1RIVXdHZ1JobVZ3blBfd3ktOXZtN0R4VHptLUI2TGsza0g4Y0VzRm5JOVZYb2EwbzRJVXBiOXdIcnNkajNtMWI1TGtnaGRaTGRVa19IaA?oc=5",
-      "source": "Stocktwits",
-      "published": "Sun, 27 Dec 2026 12:06:00 GMT",
+      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
+      "source": "Coingecko",
+      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "Crypto 相關",
-      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
-      "source": "Coingecko",
-      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
+      "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYURyMGxsLXJnUjVIc2laX3Q3Yll0Q3NYQkRRdlZqYkl2WDZWdXdQdF9ubXNMMkllMUdSbzhQOWVGcFdEeXlwR25nVmFubVZWQVdQNFpjdGFLb3c0ckUzbzI1MjdnUEZySW5MSGxLZUNxUEdBanRwbm9ldTUyZzZQN1hsWWY5ZmVEV2J1dTV5Uk9DZjJrNGJQaWY5ZFZOSXpJaEs1Z2YtN3l6b1RIVXdHZ1JobVZ3blBfd3ktOXZtN0R4VHptLUI2TGsza0g4Y0VzRm5JOVZYb2EwbzRJVXBiOXdIcnNkajNtMWI1TGtnaGRaTGRVa19IaA?oc=5",
+      "source": "Stocktwits",
+      "published": "Sun, 27 Dec 2026 12:06:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1247,6 +1247,15 @@
     },
     {
       "category": "美股大市",
+      "title": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.",
+      "link": "https://www.fool.com/investing/2026/12/28/the-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Mon, 28 Dec 2026 05:28:01 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
       "link": "https://www.fool.com/investing/2026/12/27/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-the-s-and-p-500-index-gspc-here-s-the-catch/?.tsrc=rss",
       "source": "美股大市",
@@ -1270,15 +1279,6 @@
       "source": "美股大市",
       "published": "Sun, 27 Dec 2026 21:53:18 +0000",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors.",
-      "link": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Sun, 27 Dec 2026 21:50:02 +0000",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1327,93 +1327,80 @@
     }
   ],
   "analysis": {
-    "engine": "rule-based",
-    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "sentimentLabel": "震盪觀望",
+    "headline": "美股休市交投平穩，VIX回落但通脹與中美晶片摩擦成隱憂",
+    "summary": "市場正值休市期間，大市ETF如SPY、QQQ近期延續反彈，帶動VIX大跌逾27%至14.82的低水平。然而，宏觀面受累於黏性通脹與聯儲局（Fed）預期2027年持續加息，加上川普與白宮對AI晶片出口管制的角力引發中美貿易戰憂慮，資金在科技股與防守板塊間輪動。加密貨幣相關股份如MSTR與IBIT因ETF成熟而抗跌力強，短線操作宜保持審慎，嚴控注碼。",
     "keyDrivers": [
-      "Why Anthropic Stock Surged Today - Nasdaq",
-      "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - TradingView",
-      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance"
+      "聯儲局面對黏性美國通脹，預期2027年維持加息步伐，債市孳息率波動。",
+      "AI晶片出口管制與美中貿易戰風險升溫，牽動半導體板塊情緒。",
+      "VIX顯著回落至14.82，市場恐慌情緒暫緩，資金轉向Crypto及熱門AI概念（如ANT）尋求超額回報。"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關（平均 +4.74%）",
-      "最弱板塊：航太 / 衛星（平均 -0.53%）"
+      "最強板塊：Crypto相關（IBIT、MSTR）—受惠ETF基礎設施成熟及比特幣抗跌力，單日顯著反彈。",
+      "最弱板塊：AI / 晶片（AMD、MRVL、SOXX）—受中美貿易戰隱憂及出口禁令消息拖累，短線走勢受壓。",
+      "其他輪動：醫療與生科板塊（如LLY、ISRG）在市況波動時展現防守與上升兼備的特性。"
     ],
     "shortTermSetups": [
       {
-        "symbol": "MSTR",
-        "name": "Strategy (MicroStrategy)",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$62.29 - $64.55",
-        "topProfit": "$72.67",
-        "stopLoss": "$58.23",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$66.21），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $58.23 或放量跌破關鍵支撐"
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "category": "大市 ETF",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$735.00 - $740.23",
+        "topProfit": "$755.00",
+        "stopLoss": "$728.00",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-7 個交易日",
+        "thesis": "大市近期連續5日反彈（+3.27%），企穩SMA20（$720.7）上方，VIX回落有利標普500指數維持震盪偏強格局。",
+        "invalidation": "若失守SMA20或跌穿$728防守價，上升趨勢暫緩。"
       },
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust ETF",
         "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$27.11 - $27.73",
-        "topProfit": "$29.96",
-        "stopLoss": "$25.99",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$28.12），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $25.99 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "COIN",
-        "name": "Coinbase Global",
-        "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$98.98 - $101.72",
-        "topProfit": "$113.90",
-        "stopLoss": "$93.19",
-        "riskReward": "1 : 1.4",
-        "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$98.6）上方，量比 0.56x，順勢留意回踩承接。",
-        "invalidation": "有效跌穿 $93.19 或放量跌破關鍵支撐"
+        "confidence": "中高",
+        "entryZone": "$27.50 - $28.10",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.80",
+        "riskReward": "1 : 2.1",
+        "timeframe": "2-5 個交易日",
+        "thesis": "單日強勢飆升+5.36%，重回SMA20水平，配合加密貨幣相關概念熱度回升，短線動能（Momentum）良好。",
+        "invalidation": "若跌穿$26.80（低於ATR14波動範圍），顯示買盤不繼。"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
+        "symbol": "LLY",
+        "name": "Eli Lilly",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$1340.00 - $1349.81",
+        "topProfit": "$1390.00",
+        "stopLoss": "$1320.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "3-5 個交易日",
+        "thesis": "RSI14處於27.3的超賣邊緣，股價具備技術性反彈需求，且醫療板塊在震盪市中具備一定防守配置價值。",
+        "invalidation": "若跌破$1320，跌勢可能進一步擴大。"
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
         "category": "AI / 晶片",
-        "direction": "LONG",
+        "direction": "HEDGE",
         "confidence": "中低",
-        "entryZone": "$151.73 - $157.05",
-        "topProfit": "$180.69",
-        "stopLoss": "$140.50",
-        "riskReward": "1 : 1.4",
-        "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$126.47）上方，量比 0.56x，順勢留意回踩承接。",
-        "invalidation": "有效跌穿 $140.50 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "MARA",
-        "name": "MARA Holdings",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$4.52 - $4.76",
-        "topProfit": "$5.61",
-        "stopLoss": "$4.10",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$5.06），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $4.10 或放量跌破關鍵支撐"
+        "entryZone": "$480.00 - $485.00",
+        "topProfit": "$445.00",
+        "stopLoss": "$495.00",
+        "riskReward": "1 : 2.7",
+        "timeframe": "1-3 個交易日",
+        "thesis": "受中美晶片出口管制及貿易戰憂慮打擊，5日表現疲弱（-5.14%），反彈至近阻力位可考慮短線對沖或順勢觀察回調。",
+        "invalidation": "若放量突破$495並企穩SMA20上方，則貿易戰憂慮暫時被市場消化。"
       }
     ],
-    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
+    "riskWatch": "需密切留意聯儲局議息紀要、美國黏性通脹數據發展，以及川普政府對華AI晶片出口管制的最新行政動向，隨時引發半導體與大市板塊的突發性回調。",
+    "engine": "gemini",
+    "model": "gemini-3.5-flash-lite"
   }
 }
