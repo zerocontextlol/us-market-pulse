@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T00:55:13Z",
+    "updatedAtHkt": "2026-12-28 08:55 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高位震盪回落，晶片股捱沽但Crypto與AI概念股受資金追捧",
+    "summary": "美股大市處於週末休市，但環球宏觀焦點聚焦於聯儲局（Fed）最新加息及黏性CPI帶動的2027年rate hikes預期，加上特朗普簽署AI晶片出口限制法案，觸發地緣政治與貿易戰憂慮，拖累SMH及SOXX等晶片ETF表現。相反，Crypto相關股份如IBIT及MSTR在ETF強勢護航下逆市炒上，資金在不同板塊間呈現高度輪動。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-27T23:29:52Z",
     "updatedAtHkt": "2026-12-28 07:29 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "PCE通脹黏性強化聯儲局加息預期，大市於高位審慎震盪",
     "summary": "最新PCE通脹數據顯示物價壓力持續，市場對Fed未來加息及維持高利率的憂慮升溫，配合特朗普擬簽署晶片出口限制法案，增添地緣貿易變數。大市ETF雖延續近期反彈，但VIX回落至14.82暗示市場或過於鬆懈。資金在科技股與防守板塊間輪動，Crypto概念股如IBIT及MSTR受短線資金追捧展現異動，整體策略宜保持靈活，嚴控注碼。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T21:20:11Z",
-    "updatedAtHkt": "2026-12-25 05:20 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎震盪",
-    "headline": "通脹數據推高加息預期，大市造好但潛藏宏觀壓力",
-    "summary": "最新PCE通脹數據維持頑固，引發市場對聯儲局（Fed）進一步加息嘅憂慮，債市受壓，而美股在大型科技股及Crypto概念（如MSTR、IBIT）造好帶動下仍然逆市上升。VIX大跌近5.5%至14.82，反映市場恐慌情緒短暫消退，但通脹陰霾與中美晶片貿易摩擦仍然係後市潛在隱憂，資金呈現高位輪動。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
