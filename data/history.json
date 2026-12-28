@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T18:49:42Z",
+    "updatedAtHkt": "2026-12-29 02:49 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹黏性與地緣衝突夾擊，美股開市受壓震盪偏軟",
+    "summary": "今日美股開市中，大市受通脹黏性（Sticky Inflation）推升 2027 年加息預期，加上古巴衝突及晶片出口禁令等政治外交壓力，令大市情緒轉趋謹慎。VIX 上升 5.87% 至 15.69，反映市場避險情緒升溫。大型科技股（Mag 7）普遍向下，加密貨幣相關 ETF 如 IBIT 及 MSTR 亦受地緣消息拖累顯著回吐。資金在不同板塊間快速輪動，防守性板塊相對抗跌。",
+    "spyChangePct": -0.24,
+    "qqqChangePct": -0.45,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T17:57:34Z",
     "updatedAtHkt": "2026-12-29 01:57 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T13:23:05Z",
-    "updatedAtHkt": "2026-12-25 21:23 HKT",
-    "mode": "daily",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "市場受2027年加息預期與通脹黏性困擾，美股窄幅震盪等待方向",
-    "summary": "截至2026年12月25日盤前，宏觀面受PCE通脹黏性及Traders押注Fed於2027年繼續rate hikes影響，債市與大市承壓，VIX回落至14.82。盤面資金局部活躍於Crypto相關標的（如IBIT、MSTR）及AI新星ANT（Anthropic概念創新高），但傳統晶片股及防守板塊現分化。整體策略宜保持謹慎，嚴控倉位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
