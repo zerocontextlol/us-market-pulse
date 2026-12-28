@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T02:51:24Z",
+    "updatedAtHkt": "2026-12-28 10:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高位整固，Crypto板塊強勢破頂與中美貿易變數交織",
+    "summary": "週末休市期間市場焦點聚焦於幾大主線：首先是 Fed 黏性通脹與持續加息預期對利率敏感資產構成壓力；其次是中美貿易戰摩擦與 AI 晶片出口限制引發地緣政治擔憂；最後是加密貨幣相關股份（如 MSTR、IBIT）及 Anthropic 概念股（ANT）在利好消息刺激下強勢飆升。大市指數如 SPY 與 QQQ 企穩 SMA20 上方，VIX 回落至 14.82 顯示恐慌情緒暫消，但宏觀變數與板塊分化要求投資者短線操作宜保持審慎，嚴控 Risk Management。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T02:02:13Z",
     "updatedAtHkt": "2026-12-28 10:02 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "美股平安夜造好但PCE通脹升溫引發加息憂慮，VIX回落短線觀望氣氛濃。",
     "summary": "聖誕節前夕市場受中美貿易戰暫停消息支持，三大指數偏強震盪，SPY及QQQ企穩SMA20上方。然而，最新PCE通脹數據黏性高，市場對聯儲局（Fed）2027年再度加息的預期升溫，導致黃金受壓、TLT偏弱。VIX大跌逾5%至14.82，反映恐慌情緒暫緩，資金在大型科網股（Mag 7）與加密貨幣相關股份（如IBIT、MSTR、COIN）之間輪動，短線高位震盪加劇，需慎防利率預期反撲。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T22:41:33Z",
-    "updatedAtHkt": "2026-12-25 06:41 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪偏淡",
-    "headline": "PCE通脹黏性升溫加息預期，Crypto反彈但大市遇阻",
-    "summary": "最新PCE通脹數據顯示美國通脹持續有黏性，市場對聯儲局（Fed）2027年再度加息的憂慮升溫，美債（TLT）與黃金（GLD）受壓，VIX顯著回落至14.82。大市指數如SPY、QQQ微升，但AI晶片股普遍回調。同時，Crypto相關標的如IBIT與MSTR錄得強勁反彈，資金在不同板塊間快速輪動，短線操作需警惕利率路徑帶來的宏觀波動。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
