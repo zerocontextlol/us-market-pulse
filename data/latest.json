@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-28T03:54:26Z",
-  "updatedAtHkt": "2026-12-28 11:54 HKT",
+  "updatedAtUtc": "2026-12-28T05:03:25Z",
+  "updatedAtHkt": "2026-12-28 13:03 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
-    "label": "休市（週末）",
-    "etTime": "2026-12-27 22:54 EST"
+    "label": "休市",
+    "etTime": "2026-12-28 00:03 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1102,6 +1102,15 @@
       "urgent": true
     },
     {
+      "category": "美股大市",
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "link": "https://www.fool.com/investing/2026/12/27/if-a-stock-market-crash-hits-in-2027-these-healthcare-stocks-have-history-on-their-side/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Mon, 28 Dec 2026 03:50:02 +0000",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
       "category": "AI & 晶片",
       "title": "Is Anthropic Stock a Buy Before 2027? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5",
@@ -1112,19 +1121,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
+      "title": "Michael Burry Is Getting Close to Shorting Anthropic. Why ANT Stock’s Rocky Nasdaq-100 Debut Matters More for Your Money. - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY2xDbmVMQnE2Zk15NkpFRmhiM1U1TmhXNU1adHBLWHhJVzBIWHZPN3JzUFNlTThMaFd4Yl85a1o1NXZEcEkwejdTLUJ2YW1idnF2MzlHMGp3OUpJSmVoLW9aSVdreWNvWGlwSXFxeVdlME9RT0YtT3pEZzNyN1NsOWY1UEtrYlQ0OEQwZUlwOTFuWTNzLTVRbHdac2JySzhYMXk5blU3SnR0UFZmUVVjU3V3ak9MUDZDc1NPbkR0MFJHcHNIN1hhdnZ6TndWM002Y09SdzJBNWhvRjJzNXRJdFRpLUtUckNIdzZSQlF1bGJQTEN0?oc=5",
+      "source": "Barchart.com",
+      "published": "Mon, 28 Dec 2026 04:30:03 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUhhTTJ5Qm9DZE05aTZ1Nm5IU3loUEJJS3JSblNKWEJhczJzZTdVSkd3Yl9EWVZnY1g2M3BCUnVBTGx5ZGFaQ19LdTg4T1Rqa3RsVGJuNGd1RmVoRGRtM2RKd0N6N0F5dWhLVDI1UEMxRzJoaXFfOEFfZGZwQVJ6Qnd3WS1RbzhMck9aQmNoN3FGY1NhS0tBQy1uanF3QUNoQUVyaEVISlVVWHJtNTcxZVR4U1IxVDdSUEVEWTlJSjRlOG5wSXZUZE1Pa1RXYzU4NUcwSDh6ejJLTTdZaDZpdkhSUGsxd205QWV1Qnh5Y3BEMktmcDBJbUp1YzBOQ3RpNnc?oc=5",
-      "source": "The Globe and Mail",
-      "published": "Sun, 27 Dec 2026 11:16:53 GMT",
+      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Wed, 23 Dec 2026 18:10:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1273,11 +1282,11 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
-      "link": "https://finance.yahoo.com/news/5-smartest-consumer-stocks-buy-191609991.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Sun, 27 Dec 2026 19:16:09 +0000",
+      "category": "航太 & 衛星",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 28 Dec 2026 00:48:16 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1297,15 +1306,6 @@
       "source": "Yahoo Finance",
       "published": "Sun, 27 Dec 2026 07:17:00 GMT",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-      "source": "Reuters",
-      "published": "Sun, 27 Dec 2026 02:29:10 GMT",
-      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1327,94 +1327,93 @@
     }
   ],
   "analysis": {
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高企但面臨美中晶片博弈與通脹壓力，Crypto板塊逆市飆升。",
-    "summary": "週末休市期間市場聚焦幾大宏觀變數：美國黏性通脹令Fed 2027年加息預期升溫，加上特朗普與美中晶片出口限制引發貿易戰憂慮，為高位嘅美股增添不確定性。VIX回落至14.82顯示恐慌情緒暫緩，大市ETF如SPY與QQQ企穩SMA20上方。資金呈現板塊輪動，AI應用股Anthropic（ANT）與Crypto相關嘅IBIT、MSTR等錄得強勁升幅，成為市場焦點。",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "美聯儲面臨黏性通脹壓力，市場預期2027年將持續加息，債市與TLT表現受壓。",
-      "特朗普對AI晶片出口限制與美中貿易戰風險嘅言論，加劇半導體板塊嘅分化。",
-      "Crypto相關資產（IBIT、MSTR）受惠比特幣韌性與ETFs普及，資金流入明顯。"
+      "Why Anthropic Stock Surged Today - Nasdaq",
+      "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - TradingView",
+      "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance"
     ],
     "sectorHighlights": [
-      "最強板塊為 Crypto 相關（IBIT +5.36%, MSTR +7.31%）及 AI 應用股（ANT +2.71%），受惠於資金追捧及市場情緒回暖。",
-      "最弱板塊為傳統半導體與晶片股（如 SMH -0.67%, AMD -1.34%），受美中貿易戰及出口管制憂慮拖累。",
-      "其他值得留意輪動：醫療生科板塊（如 LLY、XLV）表現穩健，國防航太（ITA、LMT）亦見資金泊入防守。"
+      "最強板塊：Crypto 相關（平均 +4.74%）",
+      "最弱板塊：航太 / 衛星（平均 -0.53%）"
     ],
     "shortTermSetups": [
       {
+        "symbol": "MSTR",
+        "name": "Strategy (MicroStrategy)",
+        "category": "Crypto 相關",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$62.29 - $64.55",
+        "topProfit": "$72.67",
+        "stopLoss": "$58.23",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$66.21），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $58.23 或放量跌破關鍵支撐"
+      },
+      {
         "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
+        "name": "iShares Bitcoin Trust ETF",
+        "category": "Crypto 相關",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$27.11 - $27.73",
+        "topProfit": "$29.96",
+        "stopLoss": "$25.99",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$28.12），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $25.99 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase Global",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$27.50 - $28.10",
-        "topProfit": "$30.50",
-        "stopLoss": "$26.80",
-        "riskReward": "1 : 2.5",
+        "confidence": "中低",
+        "entryZone": "$98.98 - $101.72",
+        "topProfit": "$113.90",
+        "stopLoss": "$93.19",
+        "riskReward": "1 : 1.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日大升 +5.36% 帶量突破，RSI 處於 52.6 健康水平，配合市場對 Crypto ETF 的強烈情緒，短線有望挑戰前高。",
-        "invalidation": "若不幸跌穿 $26.80（約 SMA20 附近重要 Support）則表示突破失敗。"
+        "thesis": "股價站穩 20 日均線（$98.6）上方，量比 0.56x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $93.19 或放量跌破關鍵支撐"
       },
       {
         "symbol": "ANT",
         "name": "Anthropic",
         "category": "AI / 晶片",
         "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$152.00 - $157.05",
-        "topProfit": "$175.00",
-        "stopLoss": "$145.00",
-        "riskReward": "1 : 2.3",
+        "confidence": "中低",
+        "entryZone": "$151.73 - $157.05",
+        "topProfit": "$180.69",
+        "stopLoss": "$140.50",
+        "riskReward": "1 : 1.4",
         "timeframe": "1-5 個交易日",
-        "thesis": "受惠 Opus 產品熱度刺激，5日累積漲幅達 14.22%，股價創歷史新高，動能強勁。",
-        "invalidation": "若失守 $145.00 支撐位，顯示獲利回吐壓力加大。"
+        "thesis": "股價站穩 20 日均線（$126.47）上方，量比 0.56x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $140.50 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
-        "category": "大市 ETF",
+        "symbol": "MARA",
+        "name": "MARA Holdings",
+        "category": "Crypto 相關",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$735.00 - $740.23",
-        "topProfit": "$755.00",
-        "stopLoss": "$725.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "3-7 個交易日",
-        "thesis": "大市穩企 SMA20 ($720.7) 之上，VIX 處於低位 14.82，指數偏向震盪向上，適合逢低吸納大市 ETF。",
-        "invalidation": "若跌破 SMA20 且 VIX 急升，則需暫停淡倉部署。"
-      },
-      {
-        "symbol": "LLY",
-        "name": "Eli Lilly",
-        "category": "醫療 / 生科",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$1330.00 - $1349.81",
-        "topProfit": "$1395.00",
-        "stopLoss": "$1310.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "2-5 個交易日",
-        "thesis": "RSI 處於超賣邊緣（27.3），股價靠近 SMA20 附近整固，防守性板塊迎來資金輪動機會。",
-        "invalidation": "若跌穿 $1310.00，顯示下行趨勢持續。"
-      },
-      {
-        "symbol": "LMT",
-        "name": "Lockheed Martin",
-        "category": "航太 / 衛星",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$615.00 - $624.79",
-        "topProfit": "$650.00",
-        "stopLoss": "$602.00",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治局勢緊張，帶動國防軍工板塊走強，5日升幅達 7.23%，高於 SMA20 ($609.15)，走勢穩健。",
-        "invalidation": "若跌穿 $602.00 則技術結構轉弱。"
+        "confidence": "中低",
+        "entryZone": "$4.52 - $4.76",
+        "topProfit": "$5.61",
+        "stopLoss": "$4.10",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$5.06），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $4.10 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "需密切留意美中晶片出口限制與關稅政策發展，隨時可能觸發半導體板塊及宏觀市場的震盪；同時 2027 年加息預期與通脹數據亦會對債市及高估值科技股構成壓力。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }
