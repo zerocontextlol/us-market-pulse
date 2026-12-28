@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T15:04:05Z",
+    "updatedAtHkt": "2026-12-28 23:04 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "美軍空襲古巴引發地緣政治震盪，VIX急升拖累科技股及大市回吐",
+    "summary": "今日美股開市受突發嘅美國對古巴空襲地緣政治事件影響，市場避險情緒升溫，恐慌指數 VIX 急升超過13%至16.79。大市 ETF 如 SPY (-0.61%) 及 QQQ (-0.93%) 呈現回調，Mag 7 與 AI 晶片股普遍受壓，TSLA、MU 跌幅顯著。資金短暫從高位股份流出，防守性板塊表現相對平穩。整體短線維持震盪觀望，需密切留意事件後續發展及市場 Support 位表現。",
+    "spyChangePct": -0.61,
+    "qqqChangePct": -0.93,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T14:01:46Z",
     "updatedAtHkt": "2026-12-28 22:01 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.0,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T09:45:08Z",
-    "updatedAtHkt": "2026-12-25 17:45 HKT",
-    "mode": "hourly",
-    "sentiment": "bullish",
-    "sentimentLabel": "偏多樂觀",
-    "headline": "聖誕前夕美股氣氛回暖，VIX回落，AI與Crypto板塊成焦點",
-    "summary": "美股在盤前交易時段維持向好氣氛，SPY與QQQ分別錄得升幅，VIX大幅回落逾5%，反映市場恐慌情緒消散。宏觀面上，雖然PCE通脹數據黏性令市場對2027年Fed Rate Hikes保持警惕，但中美貿易休戰延長及特朗普對晶片法案的動向暫時緩和了外交憂慮。AI股份如Anthropic (ANT) 創歷史新高，帶動科技與Crypto相關嘅IBIT、MSTR表現強勢，資金流向明顯偏向風險資產。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
-    "engine": "gemini"
   }
 ]
