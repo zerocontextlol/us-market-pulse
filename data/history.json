@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T17:06:09Z",
+    "updatedAtHkt": "2026-12-29 01:06 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹頑固兼地緣政治升溫，VIX彈升美股受壓回吐",
+    "summary": "今日美股開市受多重宏觀壓力夾擊。美國通脹持續頑固，市場預期Fed在2027年將進一步加息，加上美國對古巴進行空襲等突發地緣政治消息，引發市場避險情緒升溫。恐慌指數VIX急升逾8%至16.03，大市ETF如SPY與QQQ普遍向下，資金暫時由高位科技股及Crypto相關板塊流出。整體操作策略宜保持防守，留意Support位表現。",
+    "spyChangePct": -0.4,
+    "qqqChangePct": -0.7,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T16:02:05Z",
     "updatedAtHkt": "2026-12-29 00:02 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T11:38:03Z",
-    "updatedAtHkt": "2026-12-25 19:38 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市窄幅高開，通脹黏性與AI概念板塊交織分化",
-    "summary": "美股盤前維持偏好，SPY與QQQ延續5日升勢，VIX回落至14.82，反映市場恐慌情緒暫緩。宏觀面上，美國PCE通脹數據維持黏性，市場甚至預期2027年Fed仍有加息壓力；加上特朗普關稅及晶片政策帶來地緣政治不確定性。然而，AI相關股份（如Anthropic概念 ANT）表現亮眼創新高，Crypto板塊（IBIT、MSTR）亦受資金追捧強彈。整體資金在宏觀陰霾與特定科技板塊狂熱中拉鋸，短線需防範政策與利率預期反覆。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
     "engine": "gemini"
   }
 ]
