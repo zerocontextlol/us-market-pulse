@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T02:02:13Z",
+    "updatedAtHkt": "2026-12-28 10:02 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "大市高位震盪，AI板塊分化與地緣貿易摩擦成焦點",
+    "summary": "周末休市期間，美股整體維持強勢，SPY與QQQ企穩於SMA20上方，但VIX跌至14.82顯示市場短線波動收窄。宏觀面上，Sticky US inflation令Fed維持2027年加息預期，加上Trump對AI晶片出口限制及貿易戰風險的言論，為市場增添變數。資金流向顯示Anthropic相關概念股（如ANT）大熱爆升，而Crypto相關的IBIT及MSTR因ETF優勢與散戶追捧錄得強勁反彈。整體策略宜審慎樂觀，留意板塊輪動與政策消息。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "ANT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T00:55:13Z",
     "updatedAtHkt": "2026-12-28 08:55 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪偏淡",
     "headline": "PCE通脹黏性升溫加息預期，Crypto反彈但大市遇阻",
     "summary": "最新PCE通脹數據顯示美國通脹持續有黏性，市場對聯儲局（Fed）2027年再度加息的憂慮升溫，美債（TLT）與黃金（GLD）受壓，VIX顯著回落至14.82。大市指數如SPY、QQQ微升，但AI晶片股普遍回調。同時，Crypto相關標的如IBIT與MSTR錄得強勁反彈，資金在不同板塊間快速輪動，短線操作需警惕利率路徑帶來的宏觀波動。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-24T22:09:11Z",
-    "updatedAtHkt": "2026-12-25 06:09 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "PCE通脹黏性強化聯儲局加息預期，大市於高位審慎震盪",
-    "summary": "最新PCE通脹數據顯示物價壓力持續，市場對Fed未來加息及維持高利率的憂慮升溫，配合特朗普擬簽署晶片出口限制法案，增添地緣貿易變數。大市ETF雖延續近期反彈，但VIX回落至14.82暗示市場或過於鬆懈。資金在科技股與防守板塊間輪動，Crypto概念股如IBIT及MSTR受短線資金追捧展現異動，整體策略宜保持靈活，嚴控注碼。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
