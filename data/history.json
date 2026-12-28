@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T12:53:40Z",
+    "updatedAtHkt": "2026-12-28 20:53 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治升溫夾擊通脹頑固，VIX急彈累美股盤前承壓",
+    "summary": "今日盤前市場受多重宏觀風險夾擊：美國對古巴採取軍事行動刺激美元走強，加上通脹數據持續Sticky引發市場對2027年Fed繼續加息的憂慮，拖累股指期貨走弱。恐慌指數VIX單日飆升超過16%至17.24，顯示資金避險情緒急升。雖然大市ETF早前錄得5日漲幅，但在晶片法案陰霾及利率走高陰影下，短線震盪加劇，資金明顯流向Crypto（如IBIT、MSTR）及防守板塊尋求短線套利。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T11:45:29Z",
     "updatedAtHkt": "2026-12-28 19:45 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪偏多 / 審慎觀望",
     "headline": "大市假期前微升，通脹黏性與中美晶片角力令市場夾雜觀望情緒",
     "summary": "美股在聖誕假期前夕表現平穩，SPY與QQQ延續5日升勢分別收報740.23與680.84，VIX大跌逾5%至14.82顯示市場恐慌情緒暫消退。然而，宏觀面上美國PCE等通脹數據持續黏性，市場甚至押注Fed在2027年進一步加息；疊加特朗普簽署晶片打擊法案及中美延長貿易休戰期六個月，外交與關稅變數增多。板塊表現分化，Anthropic概念（ANT）及Crypto相關的IBIT、MSTR顯著造好，而傳統晶片及防守板塊則呈高位震盪。資金短線聚焦於AI創新應用及Crypto動能板塊，操作上宜控管倉位，嚴守Support/Resistance。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T06:58:40Z",
-    "updatedAtHkt": "2026-12-25 14:58 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美股假期前夕企穩上揚，惟通脹黏性與2027年加息預期增添宏觀變數。",
-    "summary": "聖誕假期前夕美股大市靠穩，SPY與QQQ分別錄得溫和升幅，VIX跌至14.82反映市場恐慌情緒暫消退。然而，最新PCE通脹數據持平且顯示黏性，引發市場對Fed在2027年進一步加息嘅憂慮。板塊方面，AI板塊受Anthropic嘅Claude Opus 5.6表現亮眼及ANT股價破頂激勵，資金持續聚焦；同時Crypto相關股如IBIT與MSTR單日強彈，帶動市場風險偏好。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
