@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T22:12:01Z",
+    "updatedAtHkt": "2026-12-29 06:12 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治衝突與通脹憂慮升溫，美股盤後偏軟觀望",
+    "summary": "受美國對古巴發動軍事打擊及晶片出口禁令等突發地緣政治風險影響，大市受壓，VIX 彈升 4.12% 至 15.43。同時，Sticky CPI 數據令市場對 Fed 在 2027 年的 rate hikes 預期升溫，加上總統特朗普公開批評 Fed 政策，宏觀不確定性增加。資金在板塊間加速輪動，防守性板塊相對企穩，而高估值科技股、Crypto 及生科板塊則錄得較明顯回調。",
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.32,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-28T21:23:21Z",
     "updatedAtHkt": "2026-12-29 05:23 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T17:13:18Z",
-    "updatedAtHkt": "2026-12-26 01:13 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高企但通脹憂慮升溫，AI強勢與Crypto反彈對沖政策風險",
-    "summary": "美股今日於開市中保持堅挺，SPY與QQQ延續5日升勢。然而，宏觀面上Sticky US inflation引發對Fed 2027年繼續rate hikes的憂慮，加上中美貿易摩擦及晶片法案陰霾，令市場不敢過分冒進。資金板塊輪動明顯，ANT（Anthropic概念）受 Opus 刺激創新高飆升，带动 AI 板塊局部活躍；Crypto 相關 ETF 如 IBIT 及 MSTR 亦大幅反彈。整體 VIX 回落至 14.82，市場氣氛雖暫時偏暖，但通脹與政策面風險仍需高度防範。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
-    "engine": "gemini"
   }
 ]
