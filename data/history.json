@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T14:01:46Z",
+    "updatedAtHkt": "2026-12-28 22:01 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 17.02",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 17.02。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": 0.79,
+    "qqqChangePct": 0.53,
+    "topSetup": "MSTR",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-28T13:35:57Z",
     "updatedAtHkt": "2026-12-28 21:35 HKT",
     "mode": "daily",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T08:53:42Z",
-    "updatedAtHkt": "2026-12-25 16:53 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市假期前靠穩，通脹黏性與關稅變數牽動利率及板塊輪動",
-    "summary": "市場正處於聖誕假期休市時段，美股三大指數近期延續反彈，SPY與QQQ企穩於SMA20上方，VIX進一步回落至14.82。然而，宏觀面上通脹數據保持黏性，市場對聯儲局（Fed）在2027年繼續加息的預期升溫；疊加特朗普對晶片法案的政策變數及中美貿易戰動態，短線科技與晶片股受壓，資金轉向Anthropic相關概念（ANT）及Crypto相關標的（如IBIT、MSTR）尋求短線動力。整體交投清淡，投資者宜審慎管理倉位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
