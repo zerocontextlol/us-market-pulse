@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-28T17:57:34Z",
+    "updatedAtHkt": "2026-12-29 01:57 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.42% / QQQ -0.81% / VIX 15.90",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.42%，納指 ETF（QQQ）變動 -0.81%，恐慌指數 VIX 報 15.90。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.42,
+    "qqqChangePct": -0.81,
+    "topSetup": "MRNA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-28T17:06:09Z",
     "updatedAtHkt": "2026-12-29 01:06 HKT",
     "mode": "check",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "市場受2027年加息預期與通脹黏性困擾，美股窄幅震盪等待方向",
     "summary": "截至2026年12月25日盤前，宏觀面受PCE通脹黏性及Traders押注Fed於2027年繼續rate hikes影響，債市與大市承壓，VIX回落至14.82。盤面資金局部活躍於Crypto相關標的（如IBIT、MSTR）及AI新星ANT（Anthropic概念創新高），但傳統晶片股及防守板塊現分化。整體策略宜保持謹慎，嚴控倉位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-25T12:46:56Z",
-    "updatedAtHkt": "2026-12-25 20:46 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "大市盤前偏好但受2027年加息預期及晶片法案變數夾擊",
-    "summary": "美股盤前整體情緒偏向謹慎。雖然VIX大跌逾5%至14.82，SPY與QQQ等大市ETF企穩於SMA20上方，但宏觀面上通脹黏性令市場憂慮Fed在2027年進一步加息。加上特朗普對晶片法案帶來政策不明朗，半導體與晶片板塊受壓。資金近期轉向AI應用（如Anthropic概念股ANT急升）及Crypto相關標的（IBIT、MSTR漲幅顯著），呈現明顯嘅板塊輪動格局。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
