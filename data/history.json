@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T10:48:40Z",
+    "updatedAtHkt": "2026-12-29 18:48 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.92",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.92。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.32,
+    "topSetup": "MRNA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-29T09:50:16Z",
     "updatedAtHkt": "2026-12-29 17:50 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "大市高位窄幅偏穩，通脹黏性升溫與 Fed 2027 續加息預期成隱憂",
     "summary": "美股大市於聖誕假期前夕表現偏穩，SPY 與 QQQ 5日漲幅保持正數，VIX 顯著回落至 14.82 顯示恐慌情緒暫消退。然而宏觀面上，PCE 等通脹數據顯示美國通脹黏性持續，市場對 Fed 在 2027 年進一步加息的預期升溫，壓抑債市（TLT 微跌）。板塊表現分化，AI 概念股如 Anthropic (ANT) 帶動相關晶片股造好，而 Crypto 相關如 MSTR 及 IBIT 亦因市場投機熱情錄得顯著單日漲幅。整體資金在假期交投清淡下維持板塊輪動，但高息環境陰霾未散，短線操作宜保持審慎。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T02:43:21Z",
-    "updatedAtHkt": "2026-12-26 10:43 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高企但通脹陰霾揮之不去，AI焦點轉向Anthropic引發板塊分化",
-    "summary": "美股大市於假期前夕窄幅靠穩，SPY與QQQ連升數日後於SMA20上方整固，VIX急跌至14.82顯示市場恐慌情緒暫消。然而，宏觀面上Sticky US inflation與PCE數據令市場憂慮Fed 2027年將繼續Rate Hikes，對債市（TLT）與高估值股份構成壓力。板塊方面，AI板塊焦點轉向Anthropic（ANT創新高），而晶片股普遍回調；Crypto相關如MSTR與IBIT因資金追捧單日表現搶眼。整體策略宜保持精選個股（Stock Picking），嚴控Risk/Reward。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "SPY",

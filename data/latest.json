@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-29T09:50:16Z",
-  "updatedAtHkt": "2026-12-29 17:50 HKT",
+  "updatedAtUtc": "2026-12-29T10:48:40Z",
+  "updatedAtHkt": "2026-12-29 18:48 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-29 04:50 EST"
+    "etTime": "2026-12-29 05:48 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,15 +142,15 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 15.8,
+      "price": 15.92,
       "prevClose": 15.43,
-      "changePct": 2.4,
-      "change5dPct": -7.06,
-      "dayHigh": 15.81,
+      "changePct": 3.18,
+      "change5dPct": -6.35,
+      "dayHigh": 15.98,
       "dayLow": 15.5,
-      "sma20": 20.03,
-      "rsi14": 37.4,
-      "atr14": 2.77,
+      "sma20": 20.04,
+      "rsi14": 37.7,
+      "atr14": 2.78,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -1075,6 +1075,15 @@
       "urgent": true
     },
     {
+      "category": "美股大市",
+      "title": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
+      "link": "https://www.fool.com/investing/2026/12/29/prediction-if-the-s-and-p-500-crashes-in-2027-it-won-t-be-as-bad-as-these-5-historic-bear-markets/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 09:50:02 +0000",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
       "category": "航太 & 衛星",
       "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5",
@@ -1220,6 +1229,24 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+      "source": "Bloomberg",
+      "published": "Mon, 28 Dec 2026 21:10:02 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
       "source": "Al Jazeera",
@@ -1228,20 +1255,20 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
-      "source": "WSJ",
-      "published": "Tue, 29 Dec 2026 00:56:00 GMT",
+      "category": "美股大市",
+      "title": "The Stock Market's Most Pessimistic Strategist Sees the S&P 500 Plunging by 33% in 2027 (and History Says He May Be Right!)",
+      "link": "https://www.fool.com/investing/2026/12/29/stock-market-most-pessimistic-strategist-sees-sp-500-plunging-33-in-2027-history-says-hes-right/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 10:21:01 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - AP News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
-      "source": "AP News",
-      "published": "Mon, 28 Dec 2026 21:28:00 GMT",
+      "category": "美股大市",
+      "title": "Stock Market News for Dec 29, 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 09:28:00 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1264,30 +1291,12 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
-      "link": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 05:20:02 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-      "link": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 03:03:00 +0000",
+      "category": "航太 & 衛星",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT054c2Zpb2Z1ZkwwZE9ZMXdnSVNCRFFKcl9FTjA4WXp2cUpEV0NrM1dPMTNGQmp6SVhuTHphaUF6MzYzS3o0YUdSN29rVGNmWXJvWVFrdUpOMjlPOWd0V0FkbjUyUWk2OG9Tdktka3BQRFFlNEp6Zmx6U1VlaUIwSkFQUm9FbktnWnNZd1FNVldsQTBhTTEzYVhOTTZLN1djTS11NkJHeTJOVnF4UHZINndKSjdIUjNGQ1EzZU9odlFFVEhNV0l4MElPMFZMOHM?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 29 Dec 2026 00:00:00 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 02:59:35 +0000",
-      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1296,15 +1305,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQy13NFJxYXN5T0UyWGdValVWeHYtSW9acS16c3Y0WGtid0FObDlTSzMwcWk5N3BaTDhHRTZzM25zYmMxaFVUMEJRcW12ZWl4WEI3ajFmMHQtUTA2RTF0ajV0aWlVNlY3eDhfdWRvVlB6aEtudGIzREVLOXM3Z0lQTUROUFdlajZBRlRsVk1aRmFFMWRUUVBFd084dG9QUlk?oc=5",
       "source": "Investor's Business Daily",
       "published": "Mon, 28 Dec 2026 19:24:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Musk says millions of newly claimed Trump Accounts will get free SpaceX stock 'as soon as possible' - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0JpOFV5T2JNbTl4T3AtMV9zcGZzN2JjdHNuX0FqbEkyc0JQRlVPVllVNmRXa2xRY3pYMXE2MWNYVS1LNUNEM2haR1FROHphMkV2SkMzY2o0dGFmX0ZHaTRUaENGMmVoZnRwYWc0dzFvUDBWbkljODNYWTNjRmpSY0x5TF83RGZvdlJJY2RId2NNd05oZWZmV1QzU0VpNXNaQ1BwVXdUclRQREFaeGNrX2UyZU1uVi12b1JaVmNjT1NiOURSRmhfaE53NVNOdHk5QlpDY05PSFAtdWJ5bWxydmJaQzEzb3ZqN1paWjBB?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Mon, 28 Dec 2026 13:34:37 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1336,12 +1336,12 @@
     "model": "quantitative-fallback",
     "sentiment": "cautious",
     "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.80",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.80。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.92",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.92。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
       "Why Anthropic Stock Surged Today - Nasdaq",
       "Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı",
-      "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St."
+      "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets"
     ],
     "sectorHighlights": [
       "最強板塊：AI / 晶片（平均 +0.23%）",
