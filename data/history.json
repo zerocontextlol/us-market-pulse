@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T20:19:08Z",
+    "updatedAtHkt": "2026-12-30 04:19 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治升溫疊加美聯儲壓力，大市偏軟晶片股受壓",
+    "summary": "美股開市中，受古巴軍事衝突等地緣政治緊張局勢升溫，加上中美晶片出口限制與聯儲局政策憂慮，大市三大指數偏軟。標普500與納指分別跌0.32%與0.62%，VIX微升至15.62。AI與半導體板块（如SMH、SOXX、MU）顯著回調，資金避險情緒升溫，能源股（XLE）逆市走強，市場正審慎評估宏觀風險與假期前後的流動性。",
+    "spyChangePct": -0.32,
+    "qqqChangePct": -0.62,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T19:29:08Z",
     "updatedAtHkt": "2026-12-30 03:29 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T12:42:48Z",
-    "updatedAtHkt": "2026-12-26 20:42 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
-    "engine": "rule-based"
   }
 ]
