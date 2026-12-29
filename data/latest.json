@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-29T22:32:59Z",
-  "updatedAtHkt": "2026-12-30 06:32 HKT",
-  "mode": "hourly",
+  "updatedAtUtc": "2026-12-29T22:41:02Z",
+  "updatedAtHkt": "2026-12-30 06:41 HKT",
+  "mode": "daily",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-29 17:32 EST"
+    "etTime": "2026-12-29 17:41 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1058,10 +1058,10 @@
   "news": [
     {
       "category": "政治 & 外交",
-      "title": "Stocks under pressure from strikes on Cuba, US chip export ban - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS0hPTjNaSFEtQ3hBeHU0aVpqN3dRRUxldVZlVG1wZjlVZjJtTnNickFPSkNoX3BoY1Q3OEpSUU50eUw4b3pnamJrWmFvRFNDRGhfSnllSW12SmpnZ0ROWnVQYnVwcHJxVi1tUnV3U1dmSGZYdkF3UTFlTkNNNDJqdi1R?oc=5",
-      "source": "AFP.com",
-      "published": "Mon, 28 Dec 2026 16:03:34 GMT",
+      "title": "Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ05ndy14SHR1ZUxDWmVpZVFsaE5yeTVDc1pudWhlUTBXT0N4TUdrY1k1UFNsRHJQaXR6SUItZUM4d2dRakluQzI5NUpZTk9VMmdxZ1o4RVBSRG5wTmRIRXAzaWhXcGZHbzA1bEQ4TzdrdVVZUGRaOWNiem5jUnR1N005ZEQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "Mon, 28 Dec 2026 16:56:13 GMT",
       "sentiment": "neutral",
       "urgent": true
     },
@@ -1157,6 +1157,15 @@
     },
     {
       "category": "Fed & 息率",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 02:28:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year - Newsweek",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
       "source": "Newsweek",
@@ -1184,15 +1193,6 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-      "source": "CNBC",
-      "published": "Mon, 28 Dec 2026 02:28:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
       "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
       "source": "NPR",
@@ -1202,38 +1202,38 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Stocks little changed in US, Europe a day after Cuba strike - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
-      "source": "Reuters",
-      "published": "Tue, 29 Dec 2026 18:55:30 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Asian stocks sink as Trump to allow US chip bill to become law - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
+      "title": "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVTZUTTRCT2w0dWlENnE1LVo5RkJOSWliVFNId1RiQVFySkJXSngwMTlodW1HVDBkZTNyRTZEby1HZmFERkozVmZ6UU1hLXJKX2EyUUU0NDNtUlYwbzBlbEZrYU4zQVhOSGZaN1M4X0tmbWZ4TUgwcTh0SktiMmRZa1BpTHkxOWF3a3F6ZVFrRzdXN2MxOTVXS0pKclQwUjRNMjdOa09CSno5R0QwV2ZDdi1XVVcwRDBUNldrakM4TlhaUlFZcEhjRDNXanhHZw?oc=5",
       "source": "Yahoo Finance",
-      "published": "Mon, 28 Dec 2026 02:45:00 GMT",
+      "published": "Tue, 29 Dec 2026 15:04:31 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "source": "Reuters",
+      "published": "Tue, 29 Dec 2026 01:46:09 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
-      "source": "WSJ",
-      "published": "Tue, 29 Dec 2026 00:56:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stock market sinks after U.S. airstrikes against Cuba - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-      "source": "CBS News",
-      "published": "Mon, 28 Dec 2026 13:50:00 GMT",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
+      "source": "Al Jazeera",
+      "published": "Mon, 28 Dec 2026 16:45:27 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1333,84 +1333,95 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（政治 & 外交）：Stocks under pressure from strikes on Cuba, US chip export ban - AFP.com"
+      "message": "重要宏觀/突發消息（政治 & 外交）：Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance UK"
     }
   ],
   "analysis": {
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "古巴衝突與晶片禁令夾擊大市，美股盤後承壓震盪",
-    "summary": "受美國對古巴空襲以及新晶片出口限制等政治地緣政治風險升溫影響，美股三大指數及主要科技板塊（如 SOXX、MU）盤後出現回檔。標普 SPY 與納指 QQQ 分別跌 0.31% 及 0.58%。市場同時消化 2027 年通脹與 FOMC 息率預期升溫，資金流向防守板塊如能源 (XLE) 與醫療 (XLV)，VIX 微升至 15.55，短線操作宜保持審慎，嚴守 Support 位。",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.31% / QQQ -0.58% / VIX 15.55",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.31%，納指 ETF（QQQ）變動 -0.58%，恐慌指數 VIX 報 15.55。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "古巴軍事打擊與美國晶片出口禁令引发地緣與供應鏈憂慮",
-      "聯儲局 2027 年息率與通脹憂慮升溫，債市與股市承壓",
-      "AI 及晶片股（如 MU、SOXX）受出口政策衝擊出現回吐調節"
+      "Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance UK"
     ],
     "sectorHighlights": [
-      "能源板塊 (XLE) 逆市走強 (+1.3%)，受惠地緣政治與商品避險需求",
-      "AI / 晶片板塊 (SOXX, MU) 領跌，受出口禁令與前期升幅過大影響，MU 單日下挫 4.54%",
-      "生科醫療板塊 (MRNA) 表現突出，MRNA 單日急升 6.89% 成為資金避險焦點"
+      "最強板塊：醫療 / 生科（平均 +0.59%）",
+      "最弱板塊：Crypto 相關（平均 -2.25%）"
     ],
     "shortTermSetups": [
       {
         "symbol": "MRNA",
-        "name": "莫德納",
+        "name": "Moderna",
         "category": "醫療 / 生科",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$248.00 - $253.00",
-        "topProfit": "$280.00",
-        "stopLoss": "$235.00",
-        "riskReward": "1 : 2.2",
+        "confidence": "中低",
+        "entryZone": "$243.15 - $251.00",
+        "topProfit": "$290.20",
+        "stopLoss": "$224.53",
+        "riskReward": "1 : 1.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日放量飆升 6.89%，突破 20 日均線（$243.15），短線資金湧入生科避險，momentum 強勁。",
-        "invalidation": "若失守 20 日均線 $243.15 則多頭結構破壞"
-      },
-      {
-        "symbol": "XLE",
-        "name": "能源 ETF",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "高",
-        "entryZone": "$62.50 - $63.20",
-        "topProfit": "$66.00",
-        "stopLoss": "$61.00",
-        "riskReward": "1 : 1.9",
-        "timeframe": "2-5 個交易日",
-        "thesis": "地緣政治緊張（古巴衝突）推升能源需求預期，板塊量比達到 1.01x，突破 SMA20 ($60.88) 後呈強勢整理。",
-        "invalidation": "跌穿 SMA20 ($60.88) 支援位"
+        "thesis": "股價站穩 20 日均線（$243.15）上方，量比 0.77x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $224.53 或放量跌破關鍵支撐"
       },
       {
         "symbol": "MU",
-        "name": "美光科技",
+        "name": "Micron Technology",
         "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$690.00 - $705.00",
-        "topProfit": "$745.00",
-        "stopLoss": "$675.00",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "受晶片禁令拖累單日急跌 4.54% 至 $712.35，迫近 SMA20 ($750.00) 下方，關注超賣後在大型支援位嘅撈底機會。",
-        "invalidation": "若量比放大且跌破 $675 則代表恐慌拋售未完"
+        "confidence": "中低",
+        "entryZone": "$669.62 - $696.33",
+        "topProfit": "$792.47",
+        "stopLoss": "$621.55",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$750.0），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $621.55 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "SPY",
-        "name": "標普 500 ETF",
-        "category": "大市 ETF",
-        "direction": "HEDGE",
-        "confidence": "中高",
-        "entryZone": "$735.00 - $737.00",
-        "topProfit": "$715.00",
-        "stopLoss": "$743.00",
-        "riskReward": "1 : 2.6",
-        "timeframe": "1-3 個交易日",
-        "thesis": "大市受地緣政治與政策打壓，短線 RSI (56.9) 溫和回落，配合 VIX 微升，適合作為短期淡倉對沖工具。",
-        "invalidation": "若重返 $743 以上並突破近期高位則需止損"
+        "symbol": "MARA",
+        "name": "MARA Holdings",
+        "category": "Crypto 相關",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$4.37 - $4.60",
+        "topProfit": "$5.43",
+        "stopLoss": "$3.96",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$4.97），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $3.96 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "ARM",
+        "name": "Arm Holdings",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$171.13 - $176.54",
+        "topProfit": "$196.03",
+        "stopLoss": "$161.38",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$173.12），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $161.38 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius Group",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$85.15 - $88.88",
+        "topProfit": "$102.28",
+        "stopLoss": "$78.45",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$96.15），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $78.45 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "地緣政治局勢（古巴及晶片出口新規）隨時可能進一步發酵；新年假期前後市場流動性較低，容易放大 VIX 波動與單日回撤風險。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }
