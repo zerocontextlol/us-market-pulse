@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T12:51:24Z",
+    "updatedAtHkt": "2026-12-29 20:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政局緊張與通脹隱憂升溫，盤前大市受壓震盪",
+    "summary": "美國對古巴採取軍事行動及地緣政治緊張引發市場避險情緒，加上市場對1月Fed加息預期急升（高達89%），令大市受壓。標普500與納指期貨在盤前偏軟，VIX微升至15.9。AI與晶片股受Anthropic相關熱話及Michael Burry言論影響波動，而Crypto板塊則受Mt. Gox轉移比特幣及ETF資金流影響回落。短線資金傾向保守，需密切留意息口走向與地緣局勢發展。",
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.32,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T11:43:46Z",
     "updatedAtHkt": "2026-12-29 19:43 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T04:43:16Z",
-    "updatedAtHkt": "2026-12-26 12:43 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹黏性推動Fed加息預期，AI概念分化但 Crypto 板塊逆市造好",
-    "summary": "截至2026年12月25日，美股大市於假期氣氛與宏觀數據交織下窄幅上行，SPY微升0.79%，VIX急跌逾27%至14.82，反映市場恐慌情緒短暫消退。然而，最新PCE與CPI數據顯示美國通脹具黏性，市場押注Fed 2027年將進一步加息。AI與晶片板塊近期出現高位回調（如SMH、SOXX偏軟），但Anthropic（ANT）概念股受 Opus 消息激勵爆發，大升2.71%（5日累計漲幅超14%）。同時，Crypto相關資產如IBIT (+5.36%) 與 MSTR (+7.31%) 展現強勁資金流入，呈現明顯嘅板塊輪動與資金分化現象。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.0,
-    "topSetup": "ANT",
     "engine": "gemini"
   }
 ]
