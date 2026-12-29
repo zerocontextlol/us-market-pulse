@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T22:32:59Z",
+    "updatedAtHkt": "2026-12-30 06:32 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "古巴衝突與晶片禁令夾擊大市，美股盤後承壓震盪",
+    "summary": "受美國對古巴空襲以及新晶片出口限制等政治地緣政治風險升溫影響，美股三大指數及主要科技板塊（如 SOXX、MU）盤後出現回檔。標普 SPY 與納指 QQQ 分別跌 0.31% 及 0.58%。市場同時消化 2027 年通脹與 FOMC 息率預期升溫，資金流向防守板塊如能源 (XLE) 與醫療 (XLV)，VIX 微升至 15.55，短線操作宜保持審慎，嚴守 Support 位。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T22:10:08Z",
     "updatedAtHkt": "2026-12-30 06:10 HKT",
     "mode": "check",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "黏性通脹憂慮升溫壓抑債市，AI板塊焦點轉移帶動Anthropic炒作",
     "summary": "截至2026年12月26日週末休市，美股大市整體維持向好，SPY與QQQ近期分別錄得3.27%與2.19%的5日升幅，VIX回落至14.82，反映市場恐慌情緒暫緩。然而宏觀面上，美國PCE與黏性通脹數據引發市場對Fed 2027年持續加息的憂慮，導致TLT及GLD受壓。資金流向方面，AI及晶片板塊受Anthropic（ANT）暴漲及IPO相關新聞帶動吸引眼球，Crypto相關資產（如IBIT、MSTR）亦受惠盤後流動性集中而錄得顯著單日反彈。短線投資者需兼顧通脹利率走勢與板塊輪動機會。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T00:50:10Z",
-    "updatedAtHkt": "2026-12-27 08:50 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹黏性憂慮升溫，VIX急跌但市場交投觀望",
-    "summary": "美股喺假期休市期間受通脹數據及Fed 2027年息率預期困擾，黏性CPI與PCE令市場對利率去向保持警惕。大市ETF如SPY與QQQ近期雖有反彈，但ATR與RSI顯示上行力度受阻。資金輪動至AI應用（如Anthropic相關ANT）及Crypto相關（IBIT、MSTR）表現突出一日，但傳統晶片與半導體板塊則面臨回吐壓力，VIX單日大跌5.48%至14.82，反映短線恐慌情緒暫緩，但宏觀變數仍多。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
