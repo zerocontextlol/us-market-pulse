@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T21:16:35Z",
+    "updatedAtHkt": "2026-12-30 05:16 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.31% / QQQ -0.58% / VIX 15.51",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.31%，納指 ETF（QQQ）變動 -0.58%，恐慌指數 VIX 報 15.51。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-29T20:19:08Z",
     "updatedAtHkt": "2026-12-30 04:19 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T22:30:21Z",
-    "updatedAtHkt": "2026-12-27 06:30 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市假期交投清淡，黏性CPI與Fed加息預期成隱憂",
-    "summary": "市場正值週末休市，大市ETF如SPY與QQQ近期雖展現韌性，但宏觀面受累於美國Sticky Inflation與PCE數據激化Fed 2027年繼續Rate Hike的預期，配合特朗普關稅政策及晶片禁令等地緣政治風險，投資情緒轉趨審慎。資金流向方面，AI概念股如Anthropic (ANT) 表現亮眼，Crypto相關ETF (IBIT) 及MSTR亦因資金集中盤後吸納而錄得強勁升幅。整體而言，短線走勢面臨Support與Resistance之間的拉鋸，需提防高位回調風險。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
