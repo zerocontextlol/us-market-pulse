@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T17:42:57Z",
+    "updatedAtHkt": "2026-12-30 01:42 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治緊張與Fed利率憂慮夾擊，美股開市偏軟，資金湧入能源避險",
+    "summary": "美股於2026年12月29日開市中呈現震盪回吐格局。大市受美國針對古巴軍事打擊引發的地緣政治緊張、中國限制措施，以及聯儲局在政治壓力下加息的滯後影響所壓抑，SPY、QQQ 等主要 ETF 普遍下跌。VIX 微升至 15.79 反映市場避險情緒升溫。AI 晶片股如 MU、NVDA 錄得回調，而能源板塊（XLE）逆市走強（+1.23%），反映資金正從高位科技股流向防守與實物資產。",
+    "spyChangePct": -0.38,
+    "qqqChangePct": -0.39,
+    "topSetup": "XLE",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T16:46:48Z",
     "updatedAtHkt": "2026-12-30 00:46 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T10:32:00Z",
-    "updatedAtHkt": "2026-12-26 18:32 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市假期交投清淡，通脹黏性與AI概念板塊輪動成焦點",
-    "summary": "正值假期休市期間，美股三大指數近期延續反彈，但宏觀面上PCE等通脹數據展現黏性，市場預期Fed面臨2027年持續加息壓力。資金流向方面，AI及晶片股如Anthropic相關概念受關注，Crypto板塊如IBIT及MSTR單日亦見強勁反彈；然而，VIX回落至14.82，反映市場避險情緒暫緩，但短線需防範政策與利率預期反覆帶來的波動。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "SPY",
     "engine": "gemini"
   }
 ]
