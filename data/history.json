@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T15:46:26Z",
+    "updatedAtHkt": "2026-12-29 23:46 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "美股開市窄幅偏軟，聯儲局政策憂慮與板塊輪動交織",
+    "summary": "今日美股開市中，大市 ETF 如 SPY (-0.22%) 及 QQQ (-0.04%) 窄幅偏軟，VIX 微升至 15.58。宏觀面上，市場受壓於聯儲局獨立性憂慮及 2027 年通脹與利率預期升溫，政治壓力與經濟數據成焦點。板塊表現分化，AI 概念股 ANT 表現強勢，反觀 Crypto 相關股份與晶片股受壓回吐。資金在不同板塊間快速輪動，短線投資者宜嚴控風險，聚焦個別有技術支撐或資金追捧的主題 ETF 與強勢股。",
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.04,
+    "topSetup": "SPCX",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T14:49:56Z",
     "updatedAtHkt": "2026-12-29 22:49 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T08:40:18Z",
-    "updatedAtHkt": "2026-12-26 16:40 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市節節上升但通脹隱憂浮現，Crypto及AI板塊成焦點",
-    "summary": "市場於假期期間維持休市，但早前美股展現韌性，SPY與QQQ企穩SMA20上方，VIX大跌逾27%至14.82。然而，宏觀面上美國通脹數據Sticky，令FOMC在2027年加息預期升溫；政治及外交層面則聚焦中美晶片關稅及貿易戰動向。資金流向方面，Crypto相關股份（如IBIT、MSTR）受惠資金炒作單日急彈，而AI相關股份（如ANT）亦因Anthropic相關消息成市場焦點，惟投資者需警惕高息環境對估值嘅壓抑。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
