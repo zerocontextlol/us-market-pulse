@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-29T13:29:24Z",
-  "updatedAtHkt": "2026-12-29 21:29 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2026-12-29T13:57:21Z",
+  "updatedAtHkt": "2026-12-29 21:57 HKT",
+  "mode": "check",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-29 08:29 EST"
+    "etTime": "2026-12-29 08:57 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1057,15 +1057,6 @@
   ],
   "news": [
     {
-      "category": "Fed & 息率",
-      "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
-      "source": "Anadolu Ajansı",
-      "published": "Tue, 29 Dec 2026 07:02:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
       "category": "航太 & 衛星",
       "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5",
@@ -1076,10 +1067,10 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
+      "title": "Could Investing $5,000 in Anthropic Help Make You a Millionaire? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFlta1FLcXB0OE5LdVpNeTNucnpPRGZydTIzR2ZjamdjQWVaVjJaZlJ4WkRDMDFnN1BXd3k1SWFNYlpqU3lqcnBKcFFsX3VmcVNySHZSUkNXQnhvN3NXSEJ0ckxNSGNUUVhqeU8zZDZWR21uUmNkRDdYZTNOelNlckVpRkhsRDRPNDE4NVVlcHFwVjQ1VnVrbHd4MjBvNXEyNTVfNGowWQ?oc=5",
       "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 01:00:00 GMT",
+      "published": "Tue, 29 Dec 2026 13:16:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1130,20 +1121,20 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Mt. Gox Transfers 34,000 BTC: Coinbase (COIN.US) Stock Falls 4.1% - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVI0VzJkcGN2Nk9VYmVJLWprVWJlWmpEcUJ3b001R1d0aV9GSGNRTXZmN1E5WktpY3VXMHV6TUI3N2dVZEhPanV6RHBYNUtpYmVJcFpnX2J5T0pyXzItVVRkZ2hfNTU0QllkYlBJcjdtOGxyek9uR19XR3FIUFEycmhoNEg4WFAyRk5PcGFseFRKcmdGVFdZSzhnQlVEaTRzLVE?oc=5",
-      "source": "Moomoo",
-      "published": "Tue, 29 Dec 2026 01:55:39 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "IBIT ETF Price Forecast — IBIT ($27.49) $31.10 Upside Target on $281.7M Christmas Eve Bitcoin ETF Inflow - TradingNEWS",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFFSV005QWk3S3dUZ1RiV0xpdzQxRGo2MnhsTTc1eEc1cC1kZEtXdVk0aFR6SlJKaFNDSW5rTnY0TGhyTVZ5bThlRzh0RkNScXlCeDBzWS1HTTRpUnBtLTFkRWRiVThJZ19UclFQZG1od2FscWdJdTZidDVKelI1MUM1bGk0bGFsdE9NZXUyWWprVWVVQldLSXZITWhVRVhsVnk1SUV2WTdZaG9RNzBvSnVtSGlIU0d5a3dV?oc=5",
       "source": "TradingNEWS",
       "published": "Tue, 29 Dec 2026 02:34:10 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "Mt. Gox Transfers 34,000 BTC: Coinbase (COIN.US) Stock Falls 4.1% - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVI0VzJkcGN2Nk9VYmVJLWprVWJlWmpEcUJ3b001R1d0aV9GSGNRTXZmN1E5WktpY3VXMHV6TUI3N2dVZEhPanV6RHBYNUtpYmVJcFpnX2J5T0pyXzItVVRkZ2hfNTU0QllkYlBJcjdtOGxyek9uR19XR3FIUFEycmhoNEg4WFAyRk5PcGFseFRKcmdGVFdZSzhnQlVEaTRzLVE?oc=5",
+      "source": "Moomoo",
+      "published": "Tue, 29 Dec 2026 01:55:39 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1201,21 +1192,21 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "Stocks rise as markets shrug off US attack on Cuba - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3duSGU5cnNzUXBIV3VHSGg5ZzVBWUFlSmpqa0J3TnZsNzE3UkI3UlRTSTc5QmhQN3lSSDhybUhZWE5ESWZyZUJjSjE0OGdJV0NSU2lmRDRjMjVBaUxrd3VOZVVaS1Z2ZW9taG9YckNOSG1CLUJzNkwwb3AxRDR0SXY4S0psbkxFRDZ0blp3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 10:11:59 GMT",
-      "sentiment": "neutral",
+      "category": "Fed & 息率",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
+      "source": "NPR",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
-      "sentiment": "bullish",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 29 Dec 2026 13:26:54 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1234,6 +1225,15 @@
       "source": "Al Jazeera",
       "published": "Mon, 28 Dec 2026 16:45:27 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1274,19 +1274,19 @@
     },
     {
       "category": "美股大市",
-      "title": "Where Will VDC Be in 20 Years? Here's What History Suggests.",
-      "link": "https://www.fool.com/investing/2026/12/29/where-will-vdc-be-in-20-years-here-s-what-history-suggests/?.tsrc=rss",
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 12:20:02 +0000",
+      "published": "Tue, 29 Dec 2026 13:41:09 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
+      "title": "Chevron Owners Are Watching The Wrong Price",
+      "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29?.tsrc=rss",
       "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 12:16:51 +0000",
+      "published": "Tue, 29 Dec 2026 13:25:24 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1328,96 +1328,84 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（Fed & 息率）：Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı"
+      "message": "重要宏觀/突發消息（航太 & 衛星）：'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk"
     }
   ],
   "analysis": {
-    "engine": "rule-based",
-    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.80",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.80。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治緊張與Fed利率擔憂夾擊，美股盤前偏弱震盪",
+    "summary": "美國對古巴軍事行動及地緣政治緊張升溫，加上Fed利率政策與通脹隱憂，拖累環球股市表現。大市 ETF 如 SPY、QQQ 盤前輕微回落，VIX 微升至 15.8 反映市場避險情緒升溫。AI 晶片股維持局部輪動（如 AVGO、ARM 靠穩），而 Crypto 相關及航太衛星板塊受壓。資金流向偏向防守，短線操作宜控制倉位，留意 Support 位表現。",
     "keyDrivers": [
-      "Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı",
-      "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St."
+      "美軍對古巴打擊及地緣政治緊張，打擊市場風險偏好",
+      "Fed 利率路徑與通脹擔憂，市場權衡降息壓力",
+      "板塊呈兩極化輪動，AI 晶片強勢但部分高位股份面臨沽壓"
     ],
     "sectorHighlights": [
-      "最強板塊：AI / 晶片（平均 +0.23%）",
-      "最弱板塊：Crypto 相關（平均 -2.03%）"
+      "AI / 晶片板塊：AVGO (+1.44%) 與 ARM (+1.26%) 逆市造好，顯示資金仍集中強勢 AI 供應鏈",
+      "Crypto 相關板塊：受 Mt. Gox 轉移大額 BTC 影響，IBIT、COIN、MSTR 集體受壓",
+      "航太 / 衛星板塊：RKLB (-3.96%) 與 ASTS (-4.78%) 回檔，惟 SpaceX 概念仍受長期關注"
     ],
     "shortTermSetups": [
       {
-        "symbol": "MRNA",
-        "name": "Moderna",
-        "category": "醫療 / 生科",
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "category": "AI / 晶片",
         "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$232.47 - $235.99",
-        "topProfit": "$277.08",
-        "stopLoss": "$213.69",
-        "riskReward": "1 : 1.8",
+        "confidence": "中高",
+        "entryZone": "$395.00 - $404.00",
+        "topProfit": "$430.00",
+        "stopLoss": "$388.00",
+        "riskReward": "1 : 2.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "RSI 37.3 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
-        "invalidation": "有效跌穿 $213.69 或放量跌破關鍵支撐"
+        "thesis": "5日表現強勢（+3.53%），遠高於 SMA20 ($355.01)，動力極強，順勢回調吸納。",
+        "invalidation": "若跌穿 $388.00 或失守 5 天線則勢頭轉弱。"
       },
       {
-        "symbol": "ASTS",
-        "name": "AST SpaceMobile",
-        "category": "航太 / 衛星",
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "category": "大市 ETF",
         "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$24.43 - $25.72",
-        "topProfit": "$30.38",
-        "stopLoss": "$22.10",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$27.29），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $22.10 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "RKLB",
-        "name": "Rocket Lab",
-        "category": "航太 / 衛星",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$51.15 - $53.06",
-        "topProfit": "$59.94",
-        "stopLoss": "$47.71",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$56.95），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $47.71 或放量跌破關鍵支撐"
+        "confidence": "中",
+        "entryZone": "$730.00 - $735.00",
+        "topProfit": "$750.00",
+        "stopLoss": "$722.00",
+        "riskReward": "1 : 2.0",
+        "timeframe": "3-7 個交易日",
+        "thesis": "RSI 59.5 處於健康區間，距離 SMA20 ($721.33) 有一定安全邊際，候低觀察 Support。",
+        "invalidation": "跌破 SMA20 ($721.33) 則需放棄 Long 頭寸。"
       },
       {
         "symbol": "COIN",
         "name": "Coinbase Global",
         "category": "Crypto 相關",
-        "direction": "WATCH",
+        "direction": "HEDGE",
         "confidence": "中低",
-        "entryZone": "$93.44 - $96.34",
-        "topProfit": "$106.78",
-        "stopLoss": "$88.22",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$98.15），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $88.22 或放量跌破關鍵支撐"
+        "entryZone": "$95.00 - $98.00",
+        "topProfit": "$88.00",
+        "stopLoss": "$102.00",
+        "riskReward": "1 : 1.8",
+        "timeframe": "1-3 個交易日",
+        "thesis": "受比特幣波動及大額轉移拖累短線偏弱（-3.58%），測試 SMA20 ($98.15) 附近阻力可作短空或觀望。",
+        "invalidation": "若突破 $102.00 且量比放大則代表空頭失效。"
       },
       {
-        "symbol": "MSTR",
-        "name": "Strategy (MicroStrategy)",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$60.00 - $62.25",
-        "topProfit": "$70.35",
-        "stopLoss": "$55.95",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$65.31），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $55.95 或放量跌破關鍵支撐"
+        "symbol": "XLU",
+        "name": "Utilities / 防守板塊",
+        "category": "其他板塊",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$88.00 - $89.20",
+        "topProfit": "$92.00",
+        "stopLoss": "$87.00",
+        "riskReward": "1 : 1.5",
+        "timeframe": "3-5 個交易日",
+        "thesis": "地緣政治與大市震盪期間，防守資金有望流入低 RSI、高穩定性板塊作避險配置。",
+        "invalidation": "跌穿 $87.00 止損。"
       }
     ],
-    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
+    "riskWatch": "地緣政治風險（古巴及國際局勢）持續發酵，加上 1 月初將迎來 Anthropic 解禁潮及 Fed 利率政策動向，VIX 短期容易出現突發性拉升，操作上務必嚴格執行 Stop-Loss。",
+    "engine": "gemini",
+    "model": "gemini-3.5-flash-lite"
   }
 }
