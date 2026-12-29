@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T08:53:02Z",
+    "updatedAtHkt": "2026-12-29 16:53 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治與通脹憂慮升溫，美股承壓震盪整理",
+    "summary": "市場受古巴軍事衝突、美國晶片出口禁令等外地緣政治因素打擊，配合聯儲局加息及通脹憂慮（1月加息預期急升），大市ETF如 SPY、QQQ 錄得輕微回吐。資金在不同板塊間輪動，防守性資產與部分強勢AI概念股表現分化，VIX 波動率指數溫和回升，短線市況維持高波動格局，投資者宜控制注碼並關注 Support 位表現。",
+    "spyChangePct": -0.22,
+    "qqqChangePct": -0.32,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T07:13:49Z",
     "updatedAtHkt": "2026-12-29 15:13 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T00:52:11Z",
-    "updatedAtHkt": "2026-12-26 08:52 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市節節上升但通脹隱憂浮現，Crypto及AI板塊強勢交投活躍。",
-    "summary": "美股在假期盤後維持偏強格局，SPY及QQQ溫和向上，VIX顯著回落至14.82顯示市場恐慌情緒暫消。然而，宏觀面上Sticky US Inflation與PCE數據令市場預期Fed在2027年需進一步加息，加上川普對晶片法案及貿易政策的言論帶來不確定性。資金積極流入Crypto（IBIT、MSTR）及AI相關股份（如ANT/Anthropic相關消息熱炒），板塊輪動快速。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]

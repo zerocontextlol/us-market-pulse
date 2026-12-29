@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-29T07:13:49Z",
-  "updatedAtHkt": "2026-12-29 15:13 HKT",
+  "updatedAtUtc": "2026-12-29T08:53:02Z",
+  "updatedAtHkt": "2026-12-29 16:53 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-29 02:13 EST"
+    "etTime": "2026-12-29 03:53 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,15 +142,15 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 15.43,
-      "prevClose": 14.82,
-      "changePct": 4.12,
-      "change5dPct": -11.27,
-      "dayHigh": 17.29,
-      "dayLow": 15.42,
-      "sma20": 20.34,
-      "rsi14": 34.4,
-      "atr14": 2.9,
+      "price": 15.54,
+      "prevClose": 15.43,
+      "changePct": 0.71,
+      "change5dPct": -8.59,
+      "dayHigh": 15.57,
+      "dayLow": 15.5,
+      "sma20": 20.02,
+      "rsi14": 36.7,
+      "atr14": 2.75,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -785,24 +785,6 @@
       "trend": "上升趨勢"
     },
     {
-      "symbol": "VRTX",
-      "name": "Vertex Pharmaceuticals",
-      "type": "Stock",
-      "categoryId": "healthcare",
-      "categoryName": "醫療 / 生科",
-      "price": 522.51,
-      "prevClose": 525.41,
-      "changePct": -0.55,
-      "change5dPct": -0.47,
-      "dayHigh": 527.0,
-      "dayLow": 521.45,
-      "sma20": 528.1,
-      "rsi14": 35.4,
-      "atr14": 11.95,
-      "volRatio": 0.47,
-      "trend": "偏弱整理"
-    },
-    {
       "symbol": "NVO",
       "name": "Novo Nordisk ADR",
       "type": "Stock",
@@ -1094,20 +1076,20 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 01:00:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
       "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
       "source": "Yahoo Finance",
       "published": "Mon, 28 Dec 2026 19:56:05 GMT",
       "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 29 Dec 2026 01:00:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1139,11 +1121,11 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSS1ZUWF2WVdrM2xydEJkU3c3ZjRoelZyNDFMS1hWUzNPWHRPT0JNSXJFUHZKVnNobjlydHlzR3BnLVJYcG43emw1eW02dFpNVzVFUHZ5bmRZMXZZUVBQanp3ZjA0ajBtdlJmMENHMkNlMVpNMHlqRkVnekRiZDg4MVUxd2VrSVNDU1BhV3N5SGNoODg2MGwzaUpaUlVKSzhpaXdQLWJueTFOZHBtZkZ0bnNZOW9IMWtLS2M1T3hmVVRYYWhjMlJocXdrZ2IxRVVvN1dOb2wyalR1Wl9RZHpvbXpEcjRWZFktMXI3Ulg3OVNQY3hXenc?oc=5",
-      "source": "The Globe and Mail",
-      "published": "Mon, 28 Dec 2026 14:57:11 GMT",
-      "sentiment": "neutral",
+      "title": "Mt. Gox Transfers 34,000 BTC: Coinbase (COIN.US) Stock Falls 4.1% - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVI0VzJkcGN2Nk9VYmVJLWprVWJlWmpEcUJ3b001R1d0aV9GSGNRTXZmN1E5WktpY3VXMHV6TUI3N2dVZEhPanV6RHBYNUtpYmVJcFpnX2J5T0pyXzItVVRkZ2hfNTU0QllkYlBJcjdtOGxyek9uR19XR3FIUFEycmhoNEg4WFAyRk5PcGFseFRKcmdGVFdZSzhnQlVEaTRzLVE?oc=5",
+      "source": "Moomoo",
+      "published": "Tue, 29 Dec 2026 01:55:39 GMT",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1157,20 +1139,20 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSS1ZUWF2WVdrM2xydEJkU3c3ZjRoelZyNDFMS1hWUzNPWHRPT0JNSXJFUHZKVnNobjlydHlzR3BnLVJYcG43emw1eW02dFpNVzVFUHZ5bmRZMXZZUVBQanp3ZjA0ajBtdlJmMENHMkNlMVpNMHlqRkVnekRiZDg4MVUxd2VrSVNDU1BhV3N5SGNoODg2MGwzaUpaUlVKSzhpaXdQLWJueTFOZHBtZkZ0bnNZOW9IMWtLS2M1T3hmVVRYYWhjMlJocXdrZ2IxRVVvN1dOb2wyalR1Wl9RZHpvbXpEcjRWZFktMXI3Ulg3OVNQY3hXenc?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Mon, 28 Dec 2026 14:57:11 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share - CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR1Iwd3RqNXFUVmVGOTYyZm9PLTJ2bFpyal9nS2lhZjJTeElOaXdCWGM0TXVtUVZmeHkyRzF0NDlUOFl4UnRldE5EclpudzJEdUtzbDB3UTdNVG14QWp3LXdXLVpqalhSTjNSTF9qVzN4R0UzNTJWdGpzTUlVXzlhOUZUN0JqX0ZXMUMtWlZXWnlwRTNHYzdfcGlFSTJtMEQ5?oc=5",
       "source": "CryptoSlate",
       "published": "Sun, 27 Dec 2026 11:04:18 GMT",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "iShares Bitcoin Trust ETF (Coinbase Tokenized Stock) Price: IBITC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTdxYVo3dnoxVFhWMG9hc09GQWRRcVVUc2xfUkNKbkh4MWUwMVpoTWFtc1QyVDBVT0xoSW5xVFhESU9yYzF2THhFWWRubktjaTl5MG1iV0tfaXg3NHVuclRWc2lpM1l1a3ByTTdTczNuaUlxRkY5VkJCdEwzX2czQXJpY3liczhVeUNGN2h3?oc=5",
-      "source": "Coingecko",
-      "published": "Tue, 22 Dec 2026 19:40:51 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1247,6 +1229,15 @@
     },
     {
       "category": "美股大市",
+      "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy",
+      "link": "https://www.fool.com/investing/2026/12/29/if-stocks-fall-another-10-this-is-the-etf-i-ll-continue-to-buy/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 08:40:02 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
       "link": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
       "source": "美股大市",
@@ -1282,29 +1273,20 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Is It Too Late to Buy VOO? History Has Good and Bad News for Investors.",
-      "link": "https://www.fool.com/investing/2026/12/28/is-it-too-late-to-buy-voo-history-has-good-and-bad-news-for-investors/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Mon, 28 Dec 2026 23:41:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTZjYWNLVHRWc1A5R3RoQVFTcTBTb0kxcEU4Vnk1UFpCYVhTOV9faHEwUXZEVWhhSkU3VjEydmhGcklIb2VKZzdmR3dpME9NUHJlR1JlVDVZdkJHS3FJMWh0UWNRWHVKUU02VFFJaGlDNExPd3lTNTYzNHJkbFRpZklGZ1F4WlpmeXBhN2xnV0dfYlV3ZDZVdW9BU0dYaUVsTVAwcnQwbkxxRFltR2E3QQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 05:00:02 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "SpaceX Tops One Buy Point, Nears Another - Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQy13NFJxYXN5T0UyWGdValVWeHYtSW9acS16c3Y0WGtid0FObDlTSzMwcWk5N3BaTDhHRTZzM25zYmMxaFVUMEJRcW12ZWl4WEI3ajFmMHQtUTA2RTF0ajV0aWlVNlY3eDhfdWRvVlB6aEtudGIzREVLOXM3Z0lQTUROUFdlajZBRlRsVk1aRmFFMWRUUVBFd084dG9QUlk?oc=5",
       "source": "Investor's Business Daily",
       "published": "Mon, 28 Dec 2026 19:24:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "Musk says millions of newly claimed Trump Accounts will get free SpaceX stock 'as soon as possible' - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0JpOFV5T2JNbTl4T3AtMV9zcGZzN2JjdHNuX0FqbEkyc0JQRlVPVllVNmRXa2xRY3pYMXE2MWNYVS1LNUNEM2haR1FROHphMkV2SkMzY2o0dGFmX0ZHaTRUaENGMmVoZnRwYWc0dzFvUDBWbkljODNYWTNjRmpSY0x5TF83RGZvdlJJY2RId2NNd05oZWZmV1QzU0VpNXNaQ1BwVXdUclRQREFaeGNrX2UyZU1uVi12b1JaVmNjT1NiOURSRmhfaE53NVNOdHk5QlpDY05PSFAtdWJ5bWxydmJaQzEzb3ZqN1paWjBB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 13:34:37 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1332,93 +1314,94 @@
     }
   ],
   "analysis": {
-    "engine": "rule-based",
-    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.43",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.43。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治與通脹憂慮升溫，美股承壓震盪整理",
+    "summary": "市場受古巴軍事衝突、美國晶片出口禁令等外地緣政治因素打擊，配合聯儲局加息及通脹憂慮（1月加息預期急升），大市ETF如 SPY、QQQ 錄得輕微回吐。資金在不同板塊間輪動，防守性資產與部分強勢AI概念股表現分化，VIX 波動率指數溫和回升，短線市況維持高波動格局，投資者宜控制注碼並關注 Support 位表現。",
     "keyDrivers": [
-      "Why Anthropic Stock Surged Today - Nasdaq",
-      "Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı",
-      "Stocks under pressure from strikes on Cuba, US chip export ban - AFP.com"
+      "古巴軍事衝突與地緣政治緊張，削弱市場 Risk-on 風險胃納",
+      "聯儲局通脹壓力與利率憂慮升溫，1月加息預期顯著攀升",
+      "科技及晶片股受出口限制及 Anthropic 等同業競爭消息影響出現分化"
     ],
     "sectorHighlights": [
-      "最強板塊：AI / 晶片（平均 +0.23%）",
-      "最弱板塊：Crypto 相關（平均 -2.03%）"
+      "航太與國防板塊（如 LMT、ITA）：受惠地緣政治與國防需求，表現相對抗跌",
+      "Crypto 相關板塊（如 IBIT、COIN、MSTR）：受地緣局勢及交易所消息拖累，錄得較顯著回調",
+      "AI / 晶片板塊（如 AVGO、ANET）：個別股份強勢突破，但傳統晶片如 Micron、SNDK 則面臨沽壓"
     ],
     "shortTermSetups": [
       {
-        "symbol": "MRNA",
-        "name": "Moderna",
-        "category": "醫療 / 生科",
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "category": "大市 ETF",
+        "direction": "WATCH",
+        "confidence": "中高",
+        "entryZone": "$728.00 - $735.00",
+        "topProfit": "$755.00",
+        "stopLoss": "$715.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "3-7 個交易日",
+        "thesis": "大市雖受地緣政治拖累，但 RSI 處於 59.5 健康水平，若回測 SMA20 ($721.33) 附近 Support 展現承接，可伺機部署反彈。",
+        "invalidation": "若失守 SMA20 及 $715 Support 則短線走勢轉弱"
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "category": "AI / 晶片",
         "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$232.47 - $235.99",
-        "topProfit": "$277.08",
-        "stopLoss": "$213.69",
-        "riskReward": "1 : 1.8",
-        "timeframe": "1-5 個交易日",
-        "thesis": "RSI 37.3 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
-        "invalidation": "有效跌穿 $213.69 或放量跌破關鍵支撐"
+        "confidence": "高",
+        "entryZone": "$395.00 - $404.12",
+        "topProfit": "$435.00",
+        "stopLoss": "$380.00",
+        "riskReward": "1 : 1.5",
+        "timeframe": "2-5 個交易日",
+        "thesis": "AI 晶片需求強勁推動股價逆勢上揚，單日升幅 1.44%，動能良好，企穩於 SMA20 ($355.01) 上方，短線有望挑戰更高阻力。",
+        "invalidation": "跌穿 $380 關鍵支持位代表上升趨勢受破壞"
       },
       {
-        "symbol": "ASTS",
-        "name": "AST SpaceMobile",
+        "symbol": "LMT",
+        "name": "Lockheed Martin",
         "category": "航太 / 衛星",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$24.43 - $25.72",
-        "topProfit": "$30.38",
-        "stopLoss": "$22.10",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$27.29），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $22.10 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "RKLB",
-        "name": "Rocket Lab",
-        "category": "航太 / 衛星",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$51.15 - $53.06",
-        "topProfit": "$59.94",
-        "stopLoss": "$47.71",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$56.95），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $47.71 或放量跌破關鍵支撐"
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$615.00 - $623.61",
+        "topProfit": "$650.00",
+        "stopLoss": "$600.00",
+        "riskReward": "1 : 1.4",
+        "timeframe": "3-10 個交易日",
+        "thesis": "地緣政治緊張刺激國防需求，LMT 5日累積升幅正面，位於 SMA20 ($610.21) 之上展現防守兼備特色。",
+        "invalidation": "若跌穿 $600 關口及 20天線則需止賺離場"
       },
       {
         "symbol": "COIN",
         "name": "Coinbase Global",
         "category": "Crypto 相關",
         "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$93.44 - $96.34",
-        "topProfit": "$106.78",
-        "stopLoss": "$88.22",
-        "riskReward": "1 : 1.3",
+        "confidence": "中",
+        "entryZone": "$95.00 - $98.08",
+        "topProfit": "$108.00",
+        "stopLoss": "$90.00",
+        "riskReward": "1 : 1.7",
         "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$98.15），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $88.22 或放量跌破關鍵支撐"
+        "thesis": "受比特幣回調及盤面消息影響，COIN 單日跌 3.58%，但貼近 SMA20 ($98.15)，若市場情緒回穩有望出現超賣反彈。",
+        "invalidation": "跌破 $90 支撐代表沽壓持續加劇"
       },
       {
-        "symbol": "MSTR",
-        "name": "Strategy (MicroStrategy)",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$60.00 - $62.25",
-        "topProfit": "$70.35",
-        "stopLoss": "$55.95",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$65.31），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $55.95 或放量跌破關鍵支撐"
+        "symbol": "UNH",
+        "name": "UnitedHealth Group",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$350.00 - $355.21",
+        "topProfit": "$370.00",
+        "stopLoss": "$340.00",
+        "riskReward": "1 : 1.5",
+        "timeframe": "3-7 個交易日",
+        "thesis": "醫療板塊具備資金避險性質，UNH 近日展現抗跌力，逆市上升 1.39%，突破 SMA20 ($350.19) 後有望進一步上探。",
+        "invalidation": "失守 $340 則短線趨勢轉為盤整"
       }
     ],
-    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
+    "riskWatch": "密切留意FOMC加息預期升溫、地緣政治局勢（如古巴衝突發展）對環球股市嘅進一步衝擊，以及 VIX 會否由現時 15.54 突然急升觸發程式盤沽壓。",
+    "engine": "gemini",
+    "model": "gemini-3.5-flash-lite"
   }
 }
