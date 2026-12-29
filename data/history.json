@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T23:32:33Z",
+    "updatedAtHkt": "2026-12-30 07:32 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治升溫夾擊科技股回調，大市盤後震盪觀望",
+    "summary": "美股受古巴軍事打擊、晶片法案及通脹憂慮升溫影響，大市ETF如 SPY 及 QQQ 呈現回吐。AI與晶片板塊（如 MU、SOXX）受壓，資金流向防守或能源板塊（XLE）。Fed貨幣政策與政治壓力持續左右 Treasury Yields，VIX 微升反映市場避險情緒升溫，短線操作宜保持審慎，嚴控倉位。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T22:41:02Z",
     "updatedAtHkt": "2026-12-30 06:41 HKT",
     "mode": "daily",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "大市高位整固，通脹陰霾與AI板塊輪動成焦點",
     "summary": "美股於週末休市期間維持高位整固，SPY與QQQ近期走勢保持強勁，但宏觀面上Sticky US inflation令市場憂慮Fed 2027年利率去向，聯儲局加息陰霾拖累GLD等避險資產。AI板塊方面，Anthropic新聞與Opus熱潮持續牽動資金神經，而Crypto相關如IBIT與MSTR單日異動顯著，顯示資金在不同板塊間快速輪動，VIX回落至14.82反映市場恐慌情緒暫緩，但短線仍需提防地緣政治與關稅政策變數。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T02:45:26Z",
-    "updatedAtHkt": "2026-12-27 10:45 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高位震盪回氣，通脹黏性與聯儲局加息陰霾籠罩",
-    "summary": "美國市場處於週末休市階段，最新宏觀數據顯示通脹黏性持續，市場對聯儲局未來加息路徑保持警惕，拖累債市與部分防守資產表現。大市指數如 SPY 與 QQQ 近期維持反彈，但 VIX 回落至 14.82 顯示恐慌情緒暫消退。板塊方面，AI 及晶片股近期表現分化，資金在高位出現輪動；同時 Crypto 板塊受惠於 ETF 流動性與相關股份（如 IBIT、MSTR）顯著反彈。整體操作宜保持審慎，關注 Support 位並留意短期政策及通脹數據變化。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "SPY",
