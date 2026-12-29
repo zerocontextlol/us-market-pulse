@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-29T10:48:40Z",
-  "updatedAtHkt": "2026-12-29 18:48 HKT",
+  "updatedAtUtc": "2026-12-29T11:43:46Z",
+  "updatedAtHkt": "2026-12-29 19:43 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-29 05:48 EST"
+    "etTime": "2026-12-29 06:43 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,15 +142,15 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 15.92,
+      "price": 16.04,
       "prevClose": 15.43,
-      "changePct": 3.18,
-      "change5dPct": -6.35,
-      "dayHigh": 15.98,
+      "changePct": 3.95,
+      "change5dPct": -5.65,
+      "dayHigh": 16.05,
       "dayLow": 15.5,
-      "sma20": 20.04,
-      "rsi14": 37.7,
-      "atr14": 2.78,
+      "sma20": 20.05,
+      "rsi14": 38.1,
+      "atr14": 2.79,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -1084,15 +1084,6 @@
       "urgent": true
     },
     {
-      "category": "航太 & 衛星",
-      "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Mon, 28 Dec 2026 17:51:00 GMT",
-      "sentiment": "bullish",
-      "urgent": true
-    },
-    {
       "category": "AI & 晶片",
       "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
@@ -1193,19 +1184,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
-      "source": "NPR",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5",
+      "source": "The Guardian",
+      "published": "Tue, 29 Dec 2026 11:02:00 GMT",
       "sentiment": "bullish",
       "urgent": false
     },
     {
       "category": "Fed & 息率",
-      "title": "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjlQXzlKTExPVDBxNGlZb0RDbDRGV29RV0d0VmhjLXlEbjdSTE5T?oc=5",
-      "source": "The Hill",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "title": "Local Expert Explains Increased Interest Rate From Federal Reserve - Raccoon Valley Radio",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjd1VGZWRDVKT1VfWHpOT1V6dmg0eGxJa2RGVWZUWlFneVJXNVRTVnpjY09GaG4ta1B1VGlncm9DQzYwc28tejZsNUVGVkVMdkJ1YXdjc3dlZXZzNjg1b3J5Uy1OR2ZiTnhkQ0FSZW5aamM3YzdnV2QxaUJWQ3dMNmpfbTlwMlBFTmNELUtTYmZOS2NVUDgxbWEwNTM2ZHVoQkZCcVBTTmNBcmM5QWRqMEdIRQ?oc=5",
+      "source": "Raccoon Valley Radio",
+      "published": "Tue, 29 Dec 2026 11:35:54 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1229,15 +1220,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
       "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
       "source": "Bloomberg",
@@ -1247,10 +1229,37 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 28 Dec 2026 21:58:25 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
       "source": "Al Jazeera",
       "published": "Mon, 28 Dec 2026 16:45:27 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "2027 Could Bring More Volatility. Here Are 3 Habits That Help Investors Stay Calm.",
+      "link": "https://www.fool.com/investing/2026/12/29/2027-could-bring-more-volatility-here-are-3-habits-that-help-investors-stay-calm/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 11:30:01 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Morgan Stanley Sees the S&P 500 Hitting 8,700 as the Bull Market Enters Its Next Phase",
+      "link": "https://247wallst.com/investing/2026/12/29/morgan-stanley-sees-the-sp-500-hitting-8700-as-the-bull-market-enters-its-next-phase/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Tue, 29 Dec 2026 11:17:54 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1273,24 +1282,6 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
-      "link": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 09:16:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy",
-      "link": "https://www.fool.com/investing/2026/12/29/if-stocks-fall-another-10-this-is-the-etf-i-ll-continue-to-buy/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Tue, 29 Dec 2026 08:40:02 +0000",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT054c2Zpb2Z1ZkwwZE9ZMXdnSVNCRFFKcl9FTjA4WXp2cUpEV0NrM1dPMTNGQmp6SVhuTHphaUF6MzYzS3o0YUdSN29rVGNmWXJvWVFrdUpOMjlPOWd0V0FkbjUyUWk2OG9Tdktka3BQRFFlNEp6Zmx6U1VlaUIwSkFQUm9FbktnWnNZd1FNVldsQTBhTTEzYVhOTTZLN1djTS11NkJHeTJOVnF4UHZINndKSjdIUjNGQ1EzZU9odlFFVEhNV0l4MElPMFZMOHM?oc=5",
@@ -1305,6 +1296,15 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQy13NFJxYXN5T0UyWGdValVWeHYtSW9acS16c3Y0WGtid0FObDlTSzMwcWk5N3BaTDhHRTZzM25zYmMxaFVUMEJRcW12ZWl4WEI3ajFmMHQtUTA2RTF0ajV0aWlVNlY3eDhfdWRvVlB6aEtudGIzREVLOXM3Z0lQTUROUFdlajZBRlRsVk1aRmFFMWRUUVBFd084dG9QUlk?oc=5",
       "source": "Investor's Business Daily",
       "published": "Mon, 28 Dec 2026 19:24:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "Musk says millions of newly claimed Trump Accounts will get free SpaceX stock 'as soon as possible' - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPS0JpOFV5T2JNbTl4T3AtMV9zcGZzN2JjdHNuX0FqbEkyc0JQRlVPVllVNmRXa2xRY3pYMXE2MWNYVS1LNUNEM2haR1FROHphMkV2SkMzY2o0dGFmX0ZHaTRUaENGMmVoZnRwYWc0dzFvUDBWbkljODNYWTNjRmpSY0x5TF83RGZvdlJJY2RId2NNd05oZWZmV1QzU0VpNXNaQ1BwVXdUclRQREFaeGNrX2UyZU1uVi12b1JaVmNjT1NiOURSRmhfaE53NVNOdHk5QlpDY05PSFAtdWJ5bWxydmJaQzEzb3ZqN1paWjBB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 13:34:37 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1336,8 +1336,8 @@
     "model": "quantitative-fallback",
     "sentiment": "cautious",
     "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.92",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.92。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 16.04",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 16.04。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
       "Why Anthropic Stock Surged Today - Nasdaq",
       "Odds of January Fed rate hike climb to 89% as inflation concerns persist - Anadolu Ajansı",
