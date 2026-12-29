@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-29T19:29:08Z",
+    "updatedAtHkt": "2026-12-30 03:29 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治緊張與Fed加息陰霾拖累美股開市回落，資金避險情緒升溫",
+    "summary": "美股於2026年12月29日開市中段呈現震盪偏軟格局，SPY與QQQ分別下跌0.5%及0.78%。市場主要受雙重壓力夾擊：一方面美國對古巴進行軍事打擊引發地緣政治擔憂，削弱風險胃納；另一方面聯儲局（Fed）在特朗普施壓下依然加息以對抗通脹，加劇市場對2027年息率及通脹的憂慮。板塊方面，AI晶片股如MU與ARM受壓明顯，而VIX上升至15.81反映避險需求增加。短線資金呈防守態勢，留意能源股等防守板塊表現。",
+    "spyChangePct": -0.5,
+    "qqqChangePct": -0.78,
+    "topSetup": "MRNA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T17:42:57Z",
     "updatedAtHkt": "2026-12-30 01:42 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-26T11:29:20Z",
-    "updatedAtHkt": "2026-12-26 19:29 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "聯儲局加息陰霾籠罩，Crypto與AI板塊逆市展現強韌反彈",
-    "summary": "市場於週末休市期間消化最新宏觀變局。一方面，Sticky US inflation與聯儲局（Fed）的最新加息舉措持續壓抑債市與金價，TLT與GLD偏軟；另一方面，VIX大幅回落至14.82，反映市場恐慌情緒降溫。SPY與QQQ分別企穩在SMA20之上，表現靠穩。資金流向顯示，Crypto相關標的（如IBIT、MSTR）受惠強勁買盤支持顯著爆發；AI晶片新星ANT受Opus熱潮帶動急升，形成強烈板塊輪動格局。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
