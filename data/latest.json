@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-30T10:43:55Z",
-  "updatedAtHkt": "2026-12-30 18:43 HKT",
+  "updatedAtUtc": "2026-12-30T11:39:48Z",
+  "updatedAtHkt": "2026-12-30 19:39 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-30 05:43 EST"
+    "etTime": "2026-12-30 06:39 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,14 +142,14 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 15.72,
+      "price": 15.67,
       "prevClose": 15.55,
-      "changePct": 1.09,
-      "change5dPct": -9.39,
+      "changePct": 0.77,
+      "change5dPct": -9.68,
       "dayHigh": 15.85,
       "dayLow": 15.62,
-      "sma20": 19.85,
-      "rsi14": 39.0,
+      "sma20": 19.84,
+      "rsi14": 38.9,
       "atr14": 2.61,
       "volRatio": 1.0,
       "trend": "偏弱整理"
@@ -875,6 +875,24 @@
       "trend": "偏強超買"
     },
     {
+      "symbol": "RKLB",
+      "name": "Rocket Lab",
+      "type": "Stock",
+      "categoryId": "space",
+      "categoryName": "航太 / 衛星",
+      "price": 53.67,
+      "prevClose": 54.21,
+      "changePct": -0.99,
+      "change5dPct": -12.19,
+      "dayHigh": 56.9,
+      "dayLow": 53.4,
+      "sma20": 56.92,
+      "rsi14": 43.0,
+      "atr14": 3.8,
+      "volRatio": 0.78,
+      "trend": "偏弱整理"
+    },
+    {
       "symbol": "ASTS",
       "name": "AST SpaceMobile",
       "type": "Stock",
@@ -1039,192 +1057,30 @@
   ],
   "news": [
     {
-      "category": "航太 & 衛星",
-      "title": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTU3ZnMxM2ZKemFpQmhrS2RCaG1rb0FwVW9mbVhNUzdEWGNUbHNreUY3N2F1RjNqMmFxTEFTMzZ0Yy1HWkV6Zkhsby16QnZveUNUend6eElFTjdoN25sQmVyTHZyU3plSmctN2NWZ0I0Ulo0MDFFOWNFTTlwYlVVWnMwRk81U1dSTzNSWFRIZUhyM3QxemVR?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 30 Dec 2026 00:11:36 GMT",
-      "sentiment": "neutral",
+      "category": "美股大市",
+      "title": "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against",
+      "link": "https://beincrypto.com/raymond-james-fed-signal-lift-stocks/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 30 Dec 2026 10:50:24 +0000",
+      "sentiment": "bullish",
       "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 02:26:53 GMT",
+      "category": "美股大市",
+      "title": "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022",
+      "link": "https://www.fool.com/investing/2026/12/30/4-financial-stocks-to-buy-that-haven-t-had-a-losing-year-since-2022/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 30 Dec 2026 11:24:02 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "AI & 晶片",
-      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
-      "source": "Nasdaq",
-      "published": "Tue, 29 Dec 2026 18:23:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFNHNm9wZ2hIVURKQU5FTFVXZXpCemVCbGJ6eDlPX2lIWVhaTlktVmRZN0xObTJVeFNyY29WNmZmQmY3d3NVWmFnbDhtMWNEeGkyYXQ1MElMY3hHMmFQYVowSVBZb1NzZU1wRm5ZNlAtX1VxN1dockYwdWtBRWlNaTNqeGFPbHR5SkFYS3pWVzhRaE1oZ1RpSWtGVHlyVUNpaEJ4UE1KaG5GYWQta3hIb1F3SEdGQWo1WVpPaDZhM013SUV0cFVhOHF6MU9wLW8zcml3?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 18:03:02 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
-      "source": "BeInCrypto",
-      "published": "Wed, 30 Dec 2026 04:28:38 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbzkyVGlMa0V1cTdWSUJmUjdUalcyclJ5UXk2aGp4T0dwMDZzeGg3ajk4VGtISzh1MmdjUmpZRGZjNmxMYmxPaXJkU1phQmZudFZxS1lFT256UjVhTWtrWWFmV2ptV2gxN29kNlphWko4bmRVWXhRSzNzb0kxclRYeFZEZVdweHJ5a3A2QXlSSnRqUkwyb0VsNElWNXlBNFBZaEhNSkZWRTA4cWZQd1ROOG9LYmNSREpZelhjSzkwRmNGNElWOWlzb3oxRDlnYUxqeU5ZbWd3Y29TQzl2bl9lM3ctTWo0MVlON0tLUlFB?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Tue, 29 Dec 2026 17:52:00 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 20:00:02 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup - CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
-      "source": "CoinDesk",
-      "published": "Wed, 30 Dec 2026 05:04:37 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ29XZlMxOFpFa2ViTVMxYXR4MUFNSEp6cDQ0aE9yVDM4NWdrSXBOMm9NWUQtTDhkSGY1YXJZQVF4QXV0NnVjZUpsSXF0M1lQWnlYZHRqVUVaNzY0LS1Cckk4bVNnd1o3S2tncy1iRzZ1dXJVWDMwbGVZcHdLWXVGZUh6YTRaT1FBa1VrOC04X045d3VIOHlaZmZ1MWZnQlc2YXJ6OFdReWRlQWozaTJ5X1lzUk8zZkxSSmRzV3REaEp4VUdCZHY0SlM2ZW5yX0NWQ19Vbkh3d3RyWnM?oc=5",
-      "source": "Benzinga",
-      "published": "Tue, 29 Dec 2026 15:51:28 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "IBIT ETF Price Forecast — IBIT ($27.38) $31.10 Upside Target on $449.4M Three-Day Bitcoin ETF Inflows - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHZBa3o1SkpObWExTl9uZmx4ZnFuX3Nkc2lSWFdsTHpLNEk2OUNEMVAtcGZvYXhpeVdic1R0Ymc4UjdvTy1uSmlwbFU2QU1uWVBGT3llVld2WWE2UjYxd0dEUFBOZXBRZVJaZjNKcl9YRnctT2plUWJyNERpckVSOXVMSXN2N3d4b0dONFlpeE9OOW05bkU5a0c1VUQxS2ZLLU9jSlY4SEJoRjJOOC01RjhPbUhUamhUZjRhNGdncTZ2YTFoTW1F?oc=5",
-      "source": "TradingNEWS",
-      "published": "Tue, 29 Dec 2026 21:23:36 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "Court temporarily blocks single-stock perp trading on Coinbase, Kalshi - report (COIN) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMEVfTHotNzRZaHM3NGtHVFNiR29QSjd4bnFoTEtJVWJlRkhpSmhlMkVNemVqY0pkbXo5eFV0RWFDRF8zQTdFbG1ZTGQ4MC0tcHNjaEZKNlM5UW5rMHoxbTdIcFBqRURrdHdhaWhZdTdPYWNFY3hsN0ZsWXk0Ukh0ZW9aNC1sMXYwNWtaRHdxaERkWTBPQVhoMEgwOTFiX3BTZnZHVkVqTVloYm16VUhheWc4eDIwUE0?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Tue, 29 Dec 2026 18:34:01 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-      "source": "CBS News",
-      "published": "Tue, 29 Dec 2026 19:29:14 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB?oc=5",
-      "source": "CNBC",
-      "published": "Mon, 28 Dec 2026 02:28:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
-      "source": "Newsweek",
-      "published": "Mon, 28 Dec 2026 10:49:00 GMT",
+      "category": "美股大市",
+      "title": "Warren Buffett Once Said the Stock Market Transfers Money From the Impatient to the Patient. History Shows He Was Right Every Single Time.",
+      "link": "https://www.fool.com/investing/2026/12/30/warren-buffett-once-said-the-stock-market-transfers-money-from-the-impatient-to-the-patient-history-shows-he-was-right-every-single-time/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 30 Dec 2026 11:20:02 +0000",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEw0N2hINWc4OUlBbDN5TU9DdlpHZl9OdHdjekNDZjBNRzZNRHhDVUd0cHJlbk1nZEJhU01weUdTb3lKMldWRHp1Q1RuU2x6aTQzb3NyRjQ0cEFCX3pjbmtLYTV6SEQ1Y3h5MkZNSVVNb0Y3eDNZRlh4X2VNamppeTd2V24?oc=5",
-      "source": "Federal Reserve Bank of St. Louis",
-      "published": "Tue, 29 Dec 2026 12:06:53 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
-      "source": "NPR",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 28 Dec 2026 10:53:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 16:45:27 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stock market's geopolitical blind spots, a holiday sanity check, and crypto traders' fears - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVTZUTTRCT2w0dWlENnE1LVo5RkJOSWliVFNId1RiQVFySkJXSngwMTlodW1HVDBkZTNyRTZEby1HZmFERkozVmZ6UU1hLXJKX2EyUUU0NDNtUlYwbzBlbEZrYU4zQVhOSGZaN1M4X0tmbWZ4TUgwcTh0SktiMmRZa1BpTHkxOWF3a3F6ZVFrRzdXN2MxOTVXS0pKclQwUjRNMjdOa09CSno5R0QwV2ZDdi1XVVcwRDBUNldrakM4TlhaUlFZcEhjRDNXanhHZw?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 15:04:31 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Mon, 28 Dec 2026 21:10:02 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaVh3QmlWc2Q0ckthdkdGTzlkUGhFOGd2RV9aQnlDYjZ3SGJUcEpfLXhtNkdWSWdlOGgzMWZxUGhtY3ZGUDZXS3ZSYnZ4NjlOQUdpU25TelliMkhEbEdzaVVETVpNUER2Qk0tdFhIVGZSOFJ5b1VHdVhuUFdpdDVHNlR2SERFd0U?oc=5",
-      "source": "WSJ",
-      "published": "Tue, 29 Dec 2026 00:56:00 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1238,56 +1094,11 @@
     },
     {
       "category": "美股大市",
-      "title": "Prediction: A Bear Market Is Coming. This Investing Strategy Is the Best Way to Prepare.",
-      "link": "https://www.fool.com/investing/2026/12/30/prediction-a-bear-market-is-coming-this-investing-strategy-is-the-best-way-to-prepare/?.tsrc=rss",
+      "title": "Will the Santa Claus rally show up for Wall Street this year?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-show-wall-101423844.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 10:10:01 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?",
-      "link": "https://www.euronews.com/2026/12/30/bulgarias-stock-market-beat-wall-street-how-did-the-rest-of-europe-fare-in-2026?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 09:48:18 +0000",
+      "published": "Wed, 30 Dec 2026 10:14:23 +0000",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027",
-      "link": "https://stocktwits.com/news-articles/markets/equity/sp500-first-death-cross-trump-liberation-day-strategist-threat-ai-boom-2027/cNdyM3nRaQE?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 08:36:29 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Stock Market News for Dec 30, 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 08:22:00 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblBKQWVoWVdBVVBabjRGY204NVBHT2hNaWdJUURXaVkzMGdLUFVpUTdmWDRoaEZrbXB2NjhjZl9KUDR2a1MwbDVRMHA1MTQ4MUdwd21rdnlrdGhIUnhzQlN6YUxjaVJtQVZOZExYNDJBRmJvNldwcE13QnJKemFCZGZBOVRPRVZkSDExUkV4dzNnSjVSTnNocXU4UmY?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 15:15:01 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTC1YejJMWVE1djFJUzVRWC11Rkc2SWttMjEyWXJYNUNYV283NHdUeXJKR0JmMm4xMjFVVVo3SnFXNmdQQWgxME0yeHNxM01EUFRXY21Pdm5LZWZmMVBvTzc3VHc3MURIVDU3dnFfVi0wSlJYbnFSMDdxQUI0SEE4TTk4dTBveGJnaXcycjQzTVdodXJyOGtZSTR6Z2JBbk5od1RaVy11cURIaktHM0RZbk5MUjVUWW1UcS1EV01sSlYtek5nS21GN2tqM0doS0d6enAzN21FdnVQUmdY?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 16:10:04 GMT",
-      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1315,23 +1126,22 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（航太 & 衛星）：SpaceX: Debt Fears Should Fade As 2027 Profits Surge - Seeking Alpha"
+      "message": "重要宏觀/突發消息（美股大市）：Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against"
     }
   ],
   "analysis": {
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
     "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治升溫夾擊中概限制，美股盤前承壓震盪",
-    "summary": "美股盤前受古巴軍事打擊、中國監管限制及地緣政治緊張局勢影響，市場風險偏好（Risk Appetite）顯著降溫。大市如 SPY、QQQ 輕微回吐，VIX 微微回升至 15.72。聯準會（Fed）貨幣政策走向及 2027 年通脹憂慮持續發酵，加上川普再度施壓要求降息，令債市與匯市波動加劇。資金由 AI 晶片及高估值科技股流出，呈現局部板塊輪動格局。",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.31% / QQQ -0.58% / VIX 15.67",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.31%，納指 ETF（QQQ）變動 -0.58%，恐慌指數 VIX 報 15.67。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "古巴軍事打擊與地緣政治緊張，打壓全球投資者風險胃納",
-      "中國最新監管限制（China Curbs）與美股盤前期貨回落",
-      "聯準會獨立性與 2027 年利率、通脹預期之博弈"
+      "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against"
     ],
     "sectorHighlights": [
-      "能源板塊（XLE）相對抗跌並逆市上揚 +1.30%，受惠地緣政治風險及商品需求",
-      "AI / 晶片板塊（SOXX, MU, ARM）受獲利回吐及估值壓力拖累跌幅顯著",
-      "醫療生科板塊（MRNA 漲超 6%）出現明顯的個股資金對衝及防守性配置"
+      "最強板塊：醫療 / 生科（平均 +0.59%）",
+      "最弱板塊：Crypto 相關（平均 -2.25%）"
     ],
     "shortTermSetups": [
       {
@@ -1339,60 +1149,72 @@
         "name": "Moderna",
         "category": "醫療 / 生科",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$248.00 - $253.00",
-        "topProfit": "$280.00",
-        "stopLoss": "$235.00",
-        "riskReward": "1 : 2.1",
+        "confidence": "中低",
+        "entryZone": "$243.15 - $251.00",
+        "topProfit": "$290.20",
+        "stopLoss": "$224.53",
+        "riskReward": "1 : 1.5",
         "timeframe": "1-5 個交易日",
-        "thesis": "單日強勢飆升 +6.89%，量比活躍並突破短期均線，資金明顯流入醫療生科板塊避險兼炒作。",
-        "invalidation": "若失守 SMA20（$243.15）或跌穿 $235 止損位則勢頭轉弱。"
+        "thesis": "股價站穩 20 日均線（$243.15）上方，量比 0.77x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $224.53 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$62.50 - $63.10",
-        "topProfit": "$65.50",
-        "stopLoss": "$61.50",
-        "riskReward": "1 : 2.0",
-        "timeframe": "1-5 個交易日",
-        "thesis": "地緣政治衝突升溫直接利好能源板塊，XLE 盤前逆市升 1.30%，動能強於大市。",
-        "invalidation": "若跌破 SMA20（$60.88）或地緣危機迅速降溫則取消部署。"
-      },
-      {
-        "symbol": "GLD",
-        "name": "SPDR Gold Shares",
-        "category": "大市 ETF",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$320.00 - $324.00",
-        "topProfit": "$336.00",
-        "stopLoss": "$315.00",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-7 個交易日",
-        "thesis": "金價近期有所回調（5日跌幅逾 2%），但地緣政局不穩有機會吸引資金重新流入黃金避險。",
-        "invalidation": "若跌破 $315 支撐位代表避險資金未有進場，走勢將進一步向下。"
-      },
-      {
-        "symbol": "SOXX",
-        "name": "iShares Semiconductor ETF",
+        "symbol": "MU",
+        "name": "Micron Technology",
         "category": "AI / 晶片",
-        "direction": "HEDGE",
-        "confidence": "中",
-        "entryZone": "$138.50 - $140.50",
-        "topProfit": "$130.00",
-        "stopLoss": "$144.50",
-        "riskReward": "1 : 2.0",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$669.62 - $696.33",
+        "topProfit": "$792.47",
+        "stopLoss": "$621.55",
+        "riskReward": "1 : 1.3",
         "timeframe": "1-5 個交易日",
-        "thesis": "晶片板塊近期受壓（SOXX 單日跌 -1.85%），短線面臨技術性回調壓力，適合進行短線風險對衝。",
-        "invalidation": "若收盤企穩並突破 $144.50 阻力，顯示下行壓力解除。"
+        "thesis": "短線仍受制 20 日均線（$750.0），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $621.55 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "MARA",
+        "name": "MARA Holdings",
+        "category": "Crypto 相關",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$4.37 - $4.60",
+        "topProfit": "$5.43",
+        "stopLoss": "$3.96",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$4.97），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $3.96 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "ARM",
+        "name": "Arm Holdings",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$171.13 - $176.54",
+        "topProfit": "$196.03",
+        "stopLoss": "$161.38",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$173.12），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $161.38 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "NBIS",
+        "name": "Nebius Group",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$85.15 - $88.88",
+        "topProfit": "$102.28",
+        "stopLoss": "$78.45",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$96.15），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $78.45 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "地緣政治局勢（如古巴及中東發展）隨時可能引發市場突發性波動；同時需密切留意 Fed 官員對 2027 年利率路徑的最新言論及 VIX 指數有否突破 18 關口。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }
