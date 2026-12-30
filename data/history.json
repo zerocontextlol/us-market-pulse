@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T12:49:45Z",
+    "updatedAtHkt": "2026-12-30 20:49 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治升溫夾擊FOMC息率陰霾，大市盤前震盪偏軟",
+    "summary": "今日美股盤前承壓，主要受美國對古巴軍事行動引發的地緣政治緊張局勢，以及中國相關限制措施影響，市場情緒轉趨審慎。宏觀層面上，投資者正密切關注即將公佈的FOMC會議紀要，以尋找關於1月可能加息的線索，加上通脹憂慮再起，壓抑了風險胃納。大市ETF如SPY與QQQ在盤前溫和回吐，資金在板塊間輪動，能源股（XLE）受惠油價表現相對硬淨，而晶片與Crypto相關資產則出現較明顯調整。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "XLE",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T11:39:48Z",
     "updatedAtHkt": "2026-12-30 19:39 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T00:55:13Z",
-    "updatedAtHkt": "2026-12-28 08:55 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高位震盪回落，晶片股捱沽但Crypto與AI概念股受資金追捧",
-    "summary": "美股大市處於週末休市，但環球宏觀焦點聚焦於聯儲局（Fed）最新加息及黏性CPI帶動的2027年rate hikes預期，加上特朗普簽署AI晶片出口限制法案，觸發地緣政治與貿易戰憂慮，拖累SMH及SOXX等晶片ETF表現。相反，Crypto相關股份如IBIT及MSTR在ETF強勢護航下逆市炒上，資金在不同板塊間呈現高度輪動。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
