@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T21:14:42Z",
+    "updatedAtHkt": "2026-12-31 05:14 HKT",
+    "mode": "check",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.89% / QQQ -0.75% / VIX 16.86",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.89%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 16.86。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.89,
+    "qqqChangePct": -0.75,
+    "topSetup": "MARA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-30T20:16:09Z",
     "updatedAtHkt": "2026-12-31 04:16 HKT",
     "mode": "check",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "VIX急升+15%夾擊通脹頑固，美股盤前承壓觀望",
     "summary": "美國通脹數據持續頑固，市場憂慮Fed於2027年繼續加息，加上美國對古巴採取行動及地緣政治與晶片限制陰霾，令恐慌指數VIX單日急升逾15%至17.15。大市雖然受到年結效應及部分科技股支撐（如Mag 7造好），但債息及美元走強對高估值股份構成壓力。Crypto概念（如IBIT、MSTR）盤前逆市強勢，板塊輪動加快，投資者宜控制注碼，注視Support防守位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T10:51:12Z",
-    "updatedAtHkt": "2026-12-28 18:51 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "VIX急升與通脹黏性困擾聯儲局，大市盤前震盪觀望",
-    "summary": "美國最新通脹數據維持黏性，市場預期Fed在2027年將持續加息，疊加特朗普關稅與地緣政治陰霾，引發恐慌指數VIX單日急升近16%至17.16。雖然SPY與QQQ近期維持在SMA20上方震盪上行，但晶片股受壓，OpenAI供應商消息及AI板塊高位回吐。資金流向呈現分化，Crypto相關股份（如IBIT、MSTR）與防守板塊見資金抱團，整體短線操作宜控制倉位，留意VIX波動及Fed貨幣政策走向。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
