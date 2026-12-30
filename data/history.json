@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T22:00:00Z",
+    "updatedAtHkt": "2026-12-31 06:00 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要偏鷹派加息預期升溫，VIX急彈拖累美股連續回落",
+    "summary": "今日美股受壓，主要受12月FOMC會議紀要顯示Fed官員對通脹受阻感到憂慮、傾向2027年採取更進取加息步伐所影響。美股三大指數連跌，標普SPY收報729.61（跌0.9%），納指QQQ跌0.75%。恐慌指數VIX急升8.17%至16.82，反映市場避險情緒升溫。加上地緣政治 tensions（如古巴軍事行動）及晶片法案落地等因素，資金流向防守或觀望，Crypto相關板塊如MARA、COIN同步回調，市場短線面臨較大震盪壓力。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T21:14:42Z",
     "updatedAtHkt": "2026-12-31 05:14 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T11:45:29Z",
-    "updatedAtHkt": "2026-12-28 19:45 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "VIX急升+15%夾擊通脹頑固，美股盤前承壓觀望",
-    "summary": "美國通脹數據持續頑固，市場憂慮Fed於2027年繼續加息，加上美國對古巴採取行動及地緣政治與晶片限制陰霾，令恐慌指數VIX單日急升逾15%至17.15。大市雖然受到年結效應及部分科技股支撐（如Mag 7造好），但債息及美元走強對高估值股份構成壓力。Crypto概念（如IBIT、MSTR）盤前逆市強勢，板塊輪動加快，投資者宜控制注碼，注視Support防守位。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
     "engine": "gemini"
   }
 ]
