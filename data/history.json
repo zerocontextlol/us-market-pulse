@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T08:02:13Z",
+    "updatedAtHkt": "2026-12-30 16:02 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.31% / QQQ -0.58% / VIX 15.55",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.31%，納指 ETF（QQQ）變動 -0.58%，恐慌指數 VIX 報 15.55。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-30T06:59:19Z",
     "updatedAtHkt": "2026-12-30 14:59 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎震盪",
     "headline": "聯儲局加息陰霾與晶片貿易戰憂慮升溫，市場高位整固",
     "summary": "美股於週末休市期間正消化通脹黏性導致 Fed 2027 年持續加息之預期，加上 Trump 警告晶片出口限制恐引發貿易戰，為科技股帶來壓力。不過，Crypto 板塊如 IBIT 及 MSTR 在 ETF 資金推動下逆市反彈 +5% 至 +7%，Anthropic 相關 AI 概念股亦成市場焦點。VIX 急跌至 14.82 反映恐慌情緒暫緩，但資金在宏觀變數下轉趨審慎，短線宜採取防守性策略並留意板塊輪動。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T10:31:02Z",
-    "updatedAtHkt": "2026-12-27 18:31 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市窄幅靠穩，黏性通脹與晶片貿易戰陰霾壓抑高估值板塊",
-    "summary": "美國市場處於週末休市，大市ETF如SPY、QQQ近期雖維持反彈勢頭（5日升幅超2%），但VIX急跌後回落至14.82水平，反映市場處於低波震盪。宏觀上，Sticky US inflation令Fed維持2027年加息路徑預期，而特朗普對晶片出口限制法案嘅表態亦增添貿易戰風險，壓抑部分半導體股表現。資金轉向Crypto相關資產（如IBIT、MSTR單日強勢反彈）及部分AI應用股份（如Anthropic相關概念），板塊輪動明顯。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
