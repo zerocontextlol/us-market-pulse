@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-30T22:45:03Z",
-  "updatedAtHkt": "2026-12-31 06:45 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2026-12-30T23:33:57Z",
+  "updatedAtHkt": "2026-12-31 07:33 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-30 17:45 EST"
+    "etTime": "2026-12-30 18:33 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1094,20 +1094,20 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 02:26:53 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
       "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
       "source": "Investor's Business Daily",
       "published": "Wed, 30 Dec 2026 20:34:00 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 02:26:53 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1166,11 +1166,11 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Coinbase Shares Trail Bitcoin ETF After 57% Drop - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3BVVjRuVWpXUDhPWkJCUmtfSlRkS2MzZ0RBblhUZjZSSWZMQUdCQzRjR1hoaGFNLXdSRVp0QUhIT2JEMTUyNHNXY21heTJtV3NvUno0S1NBSzN5elNhNGJZZWl4a0JrTnFVSlZqeERsV3RSVnVSeS14QTdjNUFBaXRtaUdYbTVKd3Y4azdjWQ?oc=5",
-      "source": "The Defiant",
-      "published": "Mon, 28 Dec 2026 08:00:00 GMT",
-      "sentiment": "bearish",
+      "title": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound - Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlBBc24xeWpRMk9ZbjdkMUsxUEllNVNnMjI4bUZieV9MSjlnQzUtUVN1eFh3Sm1CN1lzb3hVOHpLOVdaYjcxQzJ2bmkzYTZkaWhRUTFocEs5NlJpSVJ3dkE0ZlRjOXQzbXNoNVQtUlBxWVdOS1gtaDdxRWc2REx2X1BkYU1jaFBXWjQ3cDQxMDQ5OWVmWGJmRUZzeUJpYzNPRE80RUtoYXNXeFE?oc=5",
+      "source": "Bitcoin News",
+      "published": "Wed, 30 Dec 2026 23:05:17 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1189,15 +1189,6 @@
       "source": "Newsweek",
       "published": "Mon, 28 Dec 2026 10:49:00 GMT",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "The 2027 Market Calendar Has a Geopolitics Problem - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkVxSEFrcHUzYU5XMVVNR2N5NGtTUG92QnRWWnh6V3VTeGRmSmJJcng0TnBxS2Q0cTJBNUk3TEszVFRXdHJyOGhrU0J6OTdObll6VVpkWHJRaGM5VG5Zd2JUOUI2a1R5LW9ILWJmeUxwX2xtSFVua1MydWFuMHFjVm5nZkw1S056MGN3Y0FLR1hVZnpsNXk4?oc=5",
-      "source": "Barron's",
-      "published": "Wed, 30 Dec 2026 22:36:00 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1237,48 +1228,57 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 21:47:38 +0000",
+      "category": "政治 & 外交",
+      "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+      "source": "Bloomberg",
+      "published": "Mon, 28 Dec 2026 21:10:02 GMT",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "How major US stock indexes fared Wednesday 12/30/2026",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html?.tsrc=rss",
+      "title": "If I Only Had $100 per Month to Invest, Here's the ETF I'd Buy Without a Second Thought",
+      "link": "https://www.fool.com/investing/2026/12/30/if-i-only-had-usd100-per-month-to-invest-here-s-the-etf-i-d-buy-without-a-second-thought/?.tsrc=rss",
       "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 21:42:25 +0000",
+      "published": "Wed, 30 Dec 2026 22:57:02 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "link": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
+      "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 21:24:36 +0000",
+      "published": "Wed, 30 Dec 2026 22:15:05 +0000",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
-      "link": "https://www.fool.com/investing/2026/12/30/the-s-and-p-500-may-have-cooled-off-in-recent-months-but-one-of-warren-buffett-s-favorite-market-indicators-is-still-sending-an-ominous-warning-to-wall-street/?.tsrc=rss",
+      "title": "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-d-suffers-larger-221505358.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 20:55:01 +0000",
+      "published": "Wed, 30 Dec 2026 22:15:05 +0000",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-      "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
+      "title": "Waste Management (WM) Declines More Than Market: Some Information for Investors",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/waste-management-wm-declines-more-221505079.html?.tsrc=rss",
       "source": "美股大市",
-      "published": "Wed, 30 Dec 2026 20:35:03 +0000",
-      "sentiment": "bullish",
+      "published": "Wed, 30 Dec 2026 22:15:05 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Why M/I Homes (MHO) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-m-homes-mho-dipped-221504518.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Wed, 30 Dec 2026 22:15:04 +0000",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1301,11 +1301,11 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "SpaceX: A $2 Trillion Losing Bet On The AI Bubble (NASDAQ:SPCX) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUVxRjNRQ1RBQ1V3Z19kaXhFMTVHb2dzaDVqNE0yeGdjaTZ6U1NkdWRUeE12M2hXZTJIbGJ1WElNWl9ZNjAxa3d1NzF5V29PTEcwTEJ5OEY5X3VPYnZTWW82TS1ST1psRFhYcFEtOE9WQ0ZJVEQ4aEU5eVo4Y1U3VkoxS05NbEMzVl93QXBrYUZmQQ?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 30 Dec 2026 18:59:16 GMT",
-      "sentiment": "neutral",
+      "title": "AST SpaceMobile Is Down 7% Today and 66% This Year as Its Carrier-Deal Rally Fades. What Will It Take to Get ASTS Stock Back to $30? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWWZOOVlabzh2aVUzVDRkS2dCSXc3cGxxdk5qQXc4VFZPekRCTEc2TFpjNjh3M0pmOFVTb1lwR1NpSjZBa2taRFQ3TjhIMlpIT2tXQnN2ZTlOUUJRdmI2cW4wWFFvTFZOT1NYeENwOElRbVo2QmV3TjRoak8wRlRCdU5xVVFjS1gyZmlWQnJqRUxjbTI5ZFNEMmU3bmlFdFFQWm54aVl2eTl6UVVmc0RlbU9NLU9PUDJPWGdGNlQ4QUFfTkFKa0VaTmh2VGItQ1dENTF2eDNhMHhfdFk1dGQxTzNBS1NxbGhlcjg2aEpSVExOYWo1VlVtVWZCN2NDVFl6?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Wed, 30 Dec 2026 16:54:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     }
   ],
@@ -1339,19 +1339,33 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "Fed會議紀要放鷹觸發通脹憂慮，VIX急升拖累美股全線回吐",
-    "summary": "聯儲局最新12月FOMC會議紀要顯示官員憂慮通脹「停滯」並傾向2027年進一步加息，疊加地緣政治緊張局勢，引發市場避險情緒升溫。恐慌指數VIX單日急升8.17%至16.82，SPY與QQQ等大市ETF全面受壓下跌。資金由高風險資產及晶片板塊流出，防守型板塊與固定收益資產同步受壓，市場短線面臨較大震盪與回吐壓力。",
+    "headline": "FOMC會議紀要傳出加息憂慮，VIX急升拖累大市回吐",
+    "summary": "最新FOMC會議紀要顯示聯儲局官員對通脹死灰復燃感擔憂，甚至暗示2027年可能需要進一步加疊加息步伐，加上地緣政治緊張（如古巴軍事打擊及中美晶片政策）升溫，引發市場風險胃納收縮。大市ETF如SPY、QQQ及IWM全面受壓，恐慌指數VIX飆升逾8%逼近17水平，資金轉趨防守，短線氣氛轉趨審慎。",
     "keyDrivers": [
-      "FOMC會議紀要暗示2027年可能更進取地加息以對抗頑固通脹",
-      "VIX恐慌指數飆升超過8%，市場避險需求急增",
-      "地緣政治衝突與環球貿易失衡擔憂升溫"
+      "FOMC會議紀要釋出鷹派信號，市場對通脹及後續利率路徑憂慮升溫",
+      "VIX恐慌指數急升+8.17%至16.82，市場避險情緒急速增溫",
+      "地緣政治及貿易局勢不明朗（美軍打擊古巴、晶片政策）拖累風險資產表現"
     ],
     "sectorHighlights": [
-      "最強板塊：航太國防（如 LMT 逆市上升 +1.11%），受地緣政治緊張與國防需求支持",
-      "最弱板塊：加密貨幣相關及高啤打晶片股（如 MARA -5.70%、ASTS -4.84%），受風險胃納縮減打擊最重",
-      "其他值得留意輪動：資金暫由高估值科技股分散，醫療防守板塊跌幅相對溫和"
+      "最強板塊：航太與國防板塊（如LMT），受地緣政治緊張與國防需求支持表現相對硬淨。",
+      "最弱板塊：Crypto相關板塊與小型股（如MARA、IWM），在VIX急升及風險胃納收縮下跌幅顯著。",
+      "其他輪動：大型科企（Mag 7）如NVDA、META普遍回調，資金避險需求推動公用及防守型板塊尋求Support。"
     ],
     "shortTermSetups": [
+      {
+        "symbol": "^VIX",
+        "name": "恐慌指數",
+        "category": "大市 ETF",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$16.50 - $16.85",
+        "topProfit": "$19.50",
+        "stopLoss": "$15.50",
+        "riskReward": "1 : 2.3",
+        "timeframe": "1-3 個交易日",
+        "thesis": "FOMC會議紀要偏鷹及地緣政局不穩刺激VIX突破短線阻力，恐慌情緒短線有延續空間，適合作為短期對沖。",
+        "invalidation": "若VIX意外跌穿$15.50代表市場迅速消化利淡並回落"
+      },
       {
         "symbol": "LMT",
         "name": "洛歇馬丁",
@@ -1360,56 +1374,42 @@
         "confidence": "中高",
         "entryZone": "$625.00 - $634.31",
         "topProfit": "$660.00",
-        "stopLoss": "$615.00",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治升溫帶動軍工股資金流入，股價處於SMA20上方且5日表現強勢，具備防守兼備性質。",
-        "invalidation": "失守 $612.98 (SMA20)"
-      },
-      {
-        "symbol": "SPY",
-        "name": "標普500 ETF",
-        "category": "大市 ETF",
-        "direction": "HEDGE",
-        "confidence": "中",
-        "entryZone": "$728.00 - $730.00",
-        "topProfit": "$705.00",
-        "stopLoss": "$740.00",
+        "stopLoss": "$612.00",
         "riskReward": "1 : 2.1",
-        "timeframe": "1-3 個交易日",
-        "thesis": "VIX急升反映大市下行壓力加劇，聯儲局鷹派紀要打擊估值，短線大市ETF偏向調整。",
-        "invalidation": "突破 $741.00 並企穩"
+        "timeframe": "3-7 個交易日",
+        "thesis": "受地緣政治與軍事衝突新聞催化，國防股資金流入明顯，Trend處於SMA20之上，相對大市抗跌。",
+        "invalidation": "若跌破SMA20（約$612.98）則上升形態受破壞"
       },
       {
-        "symbol": "COIN",
-        "name": "Coinbase",
+        "symbol": "MARA",
+        "name": "Marathon Digital",
         "category": "Crypto 相關",
         "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$90.00 - $93.30",
-        "topProfit": "$102.00",
-        "stopLoss": "$85.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "3-5 個交易日",
-        "thesis": "RSI跌至34.1接近超賣水平，雖然短線受Sentiment Washout影響大跌，但可留意於強力Support區附近嘅技術性反彈機會。",
-        "invalidation": "跌穿 $84.00"
+        "confidence": "中",
+        "entryZone": "$4.20 - $4.47",
+        "topProfit": "$5.00",
+        "stopLoss": "$4.00",
+        "riskReward": "1 : 2.0",
+        "timeframe": "2-5 個交易日",
+        "thesis": "單日急挫5.70%，RSI跌至34.1偏低水平，面臨Sentiment Washout，留意是否能在前低附近築底反彈。",
+        "invalidation": "若放量跌穿$4.00關鍵心理關口則須止損"
       },
       {
-        "symbol": "NVO",
-        "name": "諾和諾德",
-        "category": "醫療 / 生科",
+        "symbol": "XLE",
+        "name": "能源 ETF",
+        "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$39.00 - $39.83",
-        "topProfit": "$42.50",
-        "stopLoss": "$38.00",
+        "entryZone": "$61.80 - $62.67",
+        "topProfit": "$65.00",
+        "stopLoss": "$60.50",
         "riskReward": "1 : 1.8",
-        "timeframe": "5-10 個交易日",
-        "thesis": "醫療生科板塊在市場避險時具備相對抗跌力，股價接近近期橫行區間底部，5日表現有回暖跡象。",
-        "invalidation": "跌穿 $37.50"
+        "timeframe": "3-5 個交易日",
+        "thesis": "在地緣政局緊張及通脹憂慮升溫背景下，傳統能源板塊通常獲得資金青睞，企穩SMA20上方。",
+        "invalidation": "若跌穿$60.50（接近SMA20）則顯示防守買盤失效"
       }
     ],
-    "riskWatch": "需密切留意VIX能否維持在17樓上，若恐慌情緒擴散隨時引發美股進一步向下突破Support；同時需關注後續通脹數據及聯儲局官員對2027年加息路徑嘅進一步表態。",
+    "riskWatch": "須高度警惕FOMC鷹派言論對美債息及股市估值的持續壓抑，以及地緣政治事件（如古巴及中東局勢）會否進一步擴大引發VIX失控急升。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
