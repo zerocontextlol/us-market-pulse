@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T00:51:07Z",
+    "updatedAtHkt": "2026-12-30 08:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "古巴空襲與中國限制政策拖累美股期貨，大市震盪回吐",
+    "summary": "今日美股受地緣政治（古巴軍事打擊）及中國出口限制等宏觀消息衝擊，大市期貨表現受壓，標普 500 (SPY) 與納指 (QQQ) 偏軟。AI 及晶片板塊如 SOXX、MU 出現明顯回吐，而資金則流向能源 (XLE) 等防守或資源板塊。VIX 微升至 15.55，市場觀望情緒濃厚，等待 FOMC 會議紀要與進一步外交動向。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-29T23:32:33Z",
     "updatedAtHkt": "2026-12-30 07:32 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T03:46:49Z",
-    "updatedAtHkt": "2026-12-27 11:46 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高位整固，通脹陰霾與AI板塊輪動成焦點",
-    "summary": "美股於週末休市期間維持高位整固，SPY與QQQ近期走勢保持強勁，但宏觀面上Sticky US inflation令市場憂慮Fed 2027年利率去向，聯儲局加息陰霾拖累GLD等避險資產。AI板塊方面，Anthropic新聞與Opus熱潮持續牽動資金神經，而Crypto相關如IBIT與MSTR單日異動顯著，顯示資金在不同板塊間快速輪動，VIX回落至14.82反映市場恐慌情緒暫緩，但短線仍需提防地緣政治與關稅政策變數。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "SPY",
     "engine": "gemini"
   }
 ]
