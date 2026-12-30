@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T08:53:26Z",
+    "updatedAtHkt": "2026-12-30 16:53 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治升溫夾擊科技晶片股回吐，大市假期前夕偏軟",
+    "summary": "美股在古巴軍事打擊及中國限制措施等政經陰霾下表現反覆，標普SPY及納指QQQ分別收跌0.31%與0.58%。AI晶片股如MU與SOXX顯著受壓，資金避險情緒升溫，VIX微升至15.8。宏觀上市場關注2027年通脹及聯儲局FOMC息率走勢，叠加加密貨幣ETF資金流出（IBIT等出現贖回潮），整體交投相對清淡，資金在能源及部分生科股中尋找庇護。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T08:02:13Z",
     "updatedAtHkt": "2026-12-30 16:02 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T11:36:38Z",
-    "updatedAtHkt": "2026-12-27 19:36 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎震盪",
-    "headline": "聯儲局加息陰霾與晶片貿易戰憂慮升溫，市場高位整固",
-    "summary": "美股於週末休市期間正消化通脹黏性導致 Fed 2027 年持續加息之預期，加上 Trump 警告晶片出口限制恐引發貿易戰，為科技股帶來壓力。不過，Crypto 板塊如 IBIT 及 MSTR 在 ETF 資金推動下逆市反彈 +5% 至 +7%，Anthropic 相關 AI 概念股亦成市場焦點。VIX 急跌至 14.82 反映恐慌情緒暫緩，但資金在宏觀變數下轉趨審慎，短線宜採取防守性策略並留意板塊輪動。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
