@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T22:37:38Z",
+    "updatedAtHkt": "2026-12-31 06:37 HKT",
+    "mode": "hourly",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.90% / QQQ -0.75% / VIX 16.82",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.90%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 16.82。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "MARA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-30T22:00:00Z",
     "updatedAtHkt": "2026-12-31 06:00 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T12:53:40Z",
-    "updatedAtHkt": "2026-12-28 20:53 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治升溫夾擊通脹頑固，VIX急彈累美股盤前承壓",
-    "summary": "今日盤前市場受多重宏觀風險夾擊：美國對古巴採取軍事行動刺激美元走強，加上通脹數據持續Sticky引發市場對2027年Fed繼續加息的憂慮，拖累股指期貨走弱。恐慌指數VIX單日飆升超過16%至17.24，顯示資金避險情緒急升。雖然大市ETF早前錄得5日漲幅，但在晶片法案陰霾及利率走高陰影下，短線震盪加劇，資金明顯流向Crypto（如IBIT、MSTR）及防守板塊尋求短線套利。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
