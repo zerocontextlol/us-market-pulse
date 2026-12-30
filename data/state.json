@@ -33,7 +33,6 @@
     "VRT": 183.45,
     "IBIT": 27.11,
     "COIN": 96.4,
-    "MSTR": 62.61,
     "MARA": 4.74,
     "XLV": 181.71,
     "XBI": 154.72,
@@ -59,6 +58,6 @@
     "XLC": 116.02,
     "XLP": 89.24
   },
-  "lastFullUpdateUtc": "2026-12-30T04:52:53Z",
+  "lastFullUpdateUtc": "2026-12-30T05:50:15Z",
   "lastAlertUtc": "2026-12-29T22:10:08Z"
 }

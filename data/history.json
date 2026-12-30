@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T05:50:15Z",
+    "updatedAtHkt": "2026-12-30 13:50 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治緊張升溫拖累大市，美股全線偏軟呈震盪觀望",
+    "summary": "截至2026年12月30日休市，美股受美國針對古巴之軍事打擊及中美地緣緊張局勢拖累，市場 Risk-off 情緒升溫，大市收低。SPY與QQQ分別跌0.31%及0.58%，資金避險令美元走強，黃金（GLD）重挫1.45%。晶片股（SOXX、MU）捱沽，AI與Crypto板塊資金流出明顯；惟能源板塊（XLE）逆市向好。短期市場焦點轉向Fed 2027年息率路徑及通脹憂慮，VIX微升但仍在低位，建議短線保持謹慎。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T04:52:53Z",
     "updatedAtHkt": "2026-12-30 12:52 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T08:40:49Z",
-    "updatedAtHkt": "2026-12-27 16:40 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY +0.79% / QQQ +0.53% / VIX 14.82",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 +0.79%，納指 ETF（QQQ）變動 +0.53%，恐慌指數 VIX 報 14.82。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
-    "engine": "rule-based"
   }
 ]
