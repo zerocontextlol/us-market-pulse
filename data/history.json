@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T10:43:55Z",
+    "updatedAtHkt": "2026-12-30 18:43 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治升溫夾擊中概限制，美股盤前承壓震盪",
+    "summary": "美股盤前受古巴軍事打擊、中國監管限制及地緣政治緊張局勢影響，市場風險偏好（Risk Appetite）顯著降溫。大市如 SPY、QQQ 輕微回吐，VIX 微微回升至 15.72。聯準會（Fed）貨幣政策走向及 2027 年通脹憂慮持續發酵，加上川普再度施壓要求降息，令債市與匯市波動加劇。資金由 AI 晶片及高估值科技股流出，呈現局部板塊輪動格局。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T09:46:55Z",
     "updatedAtHkt": "2026-12-30 17:46 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T22:33:51Z",
-    "updatedAtHkt": "2026-12-28 06:33 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "聯儲局加息陰霾與晶片出口法案夾擊，美股維持高位震盪",
-    "summary": "市場正消化聯儲局自2023年以來的首次加息及黏性CPI帶來的利率壓力，同時川普對晶片出口限制法案的表態增添地緣政治及貿易戰憂慮。VIX回落至14.82顯示恐慌情緒暫緩，大市ETF如SPY與QQQ企穩SMA20上方。資金在板塊間快速輪動，AI應用如Anthropic概念造好，Crypto相關標的受惠ETF優勢逆勢走強，而半導體及晶片股則相對受壓。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
     "engine": "gemini"
   }
 ]
