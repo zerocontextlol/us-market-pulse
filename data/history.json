@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T02:48:06Z",
+    "updatedAtHkt": "2026-12-30 10:48 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治緊張與晶片禁令夾擊，美股受壓震盪收低",
+    "summary": "今日美股休市前夕，市場受古巴空襲及美國對華晶片出口禁令等突發地緣政治風險拖累，大市普遍受壓。AI與晶片股（如SMH、SOXX、MU）捱沽，資金流向避險板塊。聯準會（Fed）加息陰霾與政治施壓交織，Treasury Yields高企，Crypto相關ETF亦見資金流出。整體市況轉趨審慎，短線操作宜嚴控風險。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "XLE",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T01:56:44Z",
     "updatedAtHkt": "2026-12-30 09:56 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "大市連升但通脹與加息陰霾未散，Crypto概念股逆市強勢反彈。",
     "summary": "美股大市維持溫和造好，SPY與QQQ企穩SMA20上方，VIX進一步回落至14.82，顯示市場恐慌情緒暫消。然而，宏觀面上美國痴纏通脹迫使Fed維持2027年加息步伐，債市TLT與黃金GLD受壓。AI板塊因Anthropic（ANT）等消息出現板塊內部輪動，而IBIT及MSTR等Crypto相關資產受惠資金集中錄得顯著單日反彈。整體資金在宏觀息率壓力與強韌的企業基本面之間拉鋸，短線需防範高位震盪。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-27T05:40:38Z",
-    "updatedAtHkt": "2026-12-27 13:40 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市節奏維持韌性，惟通脹與息口憂慮牽動宏觀神經",
-    "summary": "美股大市於週末前保持溫和升勢，SPY及QQQ企穩於SMA20上方，VIX顯著回落反映市場恐慌情緒降溫。然而，宏觀面上美國黏性通脹持續，引發市場對Fed 2027年繼續rate hikes的憂慮，金價受壓。板塊方面，AI及晶片股表現分化，Anthropic相關動向吸引市場目光；加密貨幣相關的IBIT與MSTR則因資金集中與盤後流動性強而錄得顯著漲幅。整體資金在板塊間輪動，短線操作需兼顧追高風險與政策變數。",
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "IBIT",
