@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T13:28:26Z",
+    "updatedAtHkt": "2026-12-30 21:28 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望",
+    "headline": "地緣政治緊張與通脹憂慮升溫，美股盤前偏軟觀望",
+    "summary": "美國對古巴進行軍事打擊引發地緣政治擔憂，疊加市場對2027年聯儲局（Fed）利率及通脹路徑的猜測，美股大市盤前偏軟。SPY及QQQ期貨受壓，科技股如NVDA、GOOGL回調，AI概念股分化，而防守性板塊與能源股（XLE）相對抗跌。資金在假期交投清淡下呈觀望態勢，VIX維持在15.56水平，整體短線策略宜嚴控倉位。",
+    "spyChangePct": -0.31,
+    "qqqChangePct": -0.58,
+    "topSetup": "MRNA",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T12:49:45Z",
     "updatedAtHkt": "2026-12-30 20:49 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.79,
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T02:02:13Z",
-    "updatedAtHkt": "2026-12-28 10:02 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "大市高位震盪，AI板塊分化與地緣貿易摩擦成焦點",
-    "summary": "周末休市期間，美股整體維持強勢，SPY與QQQ企穩於SMA20上方，但VIX跌至14.82顯示市場短線波動收窄。宏觀面上，Sticky US inflation令Fed維持2027年加息預期，加上Trump對AI晶片出口限制及貿易戰風險的言論，為市場增添變數。資金流向顯示Anthropic相關概念股（如ANT）大熱爆升，而Crypto相關的IBIT及MSTR因ETF優勢與散戶追捧錄得強勁反彈。整體策略宜審慎樂觀，留意板塊輪動與政策消息。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "ANT",
     "engine": "gemini"
   }
 ]
