@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T16:44:46Z",
+    "updatedAtHkt": "2026-12-31 00:44 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政治升溫及通脹憂慮夾擊，美股開市偏軟VIX回升",
+    "summary": "美股開市中，受美軍針對古巴軍事行動及中國限制措施引發的地緣政治緊張局勢影響，大市普遍承壓。SPY與QQQ分別跌0.61%與0.51%，小型股IWM跌幅擴至1.42%，恐慌指數VIX反彈近4.8%至16.29。聯儲局2027年息率預期升溫，加上Morgan Stanley預測明年將加息三次，債市與大宗商品（如GLD跌逾2%）受壓，資金轉趨防守，市場觀望情緒濃厚。",
+    "spyChangePct": -0.61,
+    "qqqChangePct": -0.51,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-30T15:47:13Z",
     "updatedAtHkt": "2026-12-30 23:47 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T05:59:29Z",
-    "updatedAtHkt": "2026-12-28 13:59 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美股休市交投平穩，VIX回落但通脹與中美晶片摩擦成隱憂",
-    "summary": "市場正值休市期間，大市ETF如SPY、QQQ近期延續反彈，帶動VIX大跌逾27%至14.82的低水平。然而，宏觀面受累於黏性通脹與聯儲局（Fed）預期2027年持續加息，加上川普與白宮對AI晶片出口管制的角力引發中美貿易戰憂慮，資金在科技股與防守板塊間輪動。加密貨幣相關股份如MSTR與IBIT因ETF成熟而抗跌力強，短線操作宜保持審慎，嚴控注碼。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
