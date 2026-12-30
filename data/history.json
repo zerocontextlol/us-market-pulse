@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-30T19:15:56Z",
+    "updatedAtHkt": "2026-12-31 03:15 HKT",
+    "mode": "check",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -1.07% / QQQ -1.06% / VIX 17.00",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -1.07%，納指 ETF（QQQ）變動 -1.06%，恐慌指數 VIX 報 17.00。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -1.07,
+    "qqqChangePct": -1.06,
+    "topSetup": "ASTS",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-30T18:14:11Z",
     "updatedAtHkt": "2026-12-31 02:14 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T08:58:04Z",
-    "updatedAtHkt": "2026-12-28 16:58 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "VIX急彈夾雜中美貿易與息口憂慮，大市高位震盪觀望",
-    "summary": "截至2026年12月28日休市，美股大市雖然企穩於SMA20上方（如SPY報740.23），但VIX單日急升近15%至17.01，顯示市場避險情緒升溫。宏觀面上，Sticky US inflation與Fed 2027年繼續加息預期困擾債市，加上美國對華晶片限制及貿易戰憂慮再起，引發中概及部分半導體板塊受壓。資金流向呈現輪動，Crypto相關（如IBIT、MSTR）與AI新貴（如ANT）展現強勢，短線操作宜控制倉位，留意VIX變化與Fed動向。",
-    "spyChangePct": 0.79,
-    "qqqChangePct": 0.53,
-    "topSetup": "IBIT",
-    "engine": "gemini"
   }
 ]
