@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T00:49:58Z",
+    "updatedAtHkt": "2026-12-31 08:49 HKT",
+    "mode": "hourly",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.90% / QQQ -0.75% / VIX 16.82",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.90%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 16.82。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "MARA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-30T23:33:57Z",
     "updatedAtHkt": "2026-12-31 07:33 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.89,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T15:04:05Z",
-    "updatedAtHkt": "2026-12-28 23:04 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "美軍空襲古巴引發地緣政治震盪，VIX急升拖累科技股及大市回吐",
-    "summary": "今日美股開市受突發嘅美國對古巴空襲地緣政治事件影響，市場避險情緒升溫，恐慌指數 VIX 急升超過13%至16.79。大市 ETF 如 SPY (-0.61%) 及 QQQ (-0.93%) 呈現回調，Mag 7 與 AI 晶片股普遍受壓，TSLA、MU 跌幅顯著。資金短暫從高位股份流出，防守性板塊表現相對平穩。整體短線維持震盪觀望，需密切留意事件後續發展及市場 Support 位表現。",
-    "spyChangePct": -0.61,
-    "qqqChangePct": -0.93,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
