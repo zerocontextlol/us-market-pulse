@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T08:08:07Z",
-  "updatedAtHkt": "2026-12-31 16:08 HKT",
+  "updatedAtUtc": "2026-12-31T09:48:58Z",
+  "updatedAtHkt": "2026-12-31 17:48 HKT",
   "mode": "hourly",
   "marketSession": {
-    "status": "closed",
-    "label": "休市",
-    "etTime": "2026-12-31 03:08 EST"
+    "status": "pre",
+    "label": "盤前交易",
+    "etTime": "2026-12-31 04:48 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,17 +142,17 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 16.82,
-      "prevClose": 15.55,
-      "changePct": 8.17,
-      "change5dPct": -3.05,
-      "dayHigh": 17.51,
-      "dayLow": 15.34,
-      "sma20": 19.9,
-      "rsi14": 41.8,
-      "atr14": 2.74,
+      "price": 17.72,
+      "prevClose": 16.82,
+      "changePct": 5.35,
+      "change5dPct": 13.01,
+      "dayHigh": 17.86,
+      "dayLow": 17.54,
+      "sma20": 19.87,
+      "rsi14": 28.0,
+      "atr14": 2.34,
       "volRatio": 1.0,
-      "trend": "偏弱整理"
+      "trend": "超賣反彈區"
     },
     {
       "symbol": "AAPL",
@@ -1067,6 +1067,15 @@
     },
     {
       "category": "Fed & 息率",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
       "source": "Reuters",
@@ -1080,15 +1089,6 @@
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
       "source": "MarketWatch",
       "published": "Wed, 30 Dec 2026 19:42:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
-      "source": "The Guardian",
-      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1157,6 +1157,15 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHVMczVNZXdjN0UyUnpydlJURm1nU1dnTzZUdmtJYVVuQ0NPZUtjTnlEWE5wME10bEhxczRvNWVsTS1YNXM0eEJZVWh4TDhLejJXNjRQNkM4b1pMY0FlU0NTVDZkRmI1M2FqRnZ5V3NSWTZHNjdVcDhjUjcyYjlLY1FHUEtTZ1FJZ095RmdlTEtmamR2VjRqWXBabkFEWlVueW1SaVZScGVyYXNxQ3BUMlV2N18yUU5vVGJRX0thdzV4SURWYWxjU1RRZTNWeEpQQUg5X3pWTEp0S1ROb0txeEZYUWdIN19WNmhiMVcxUGUxdmc?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 09:13:12 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
       "source": "The Motley Fool",
@@ -1174,29 +1183,11 @@
       "urgent": false
     },
     {
-      "category": "Crypto 相關",
-      "title": "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ29XZlMxOFpFa2ViTVMxYXR4MUFNSEp6cDQ0aE9yVDM4NWdrSXBOMm9NWUQtTDhkSGY1YXJZQVF4QXV0NnVjZUpsSXF0M1lQWnlYZHRqVUVaNzY0LS1Cckk4bVNnd1o3S2tncy1iRzZ1dXJVWDMwbGVZcHdLWXVGZUh6YTRaT1FBa1VrOC04X045d3VIOHlaZmZ1MWZnQlc2YXJ6OFdReWRlQWozaTJ5X1lzUk8zZkxSSmRzV3REaEp4VUdCZHY0SlM2ZW5yX0NWQ19Vbkh3d3RyWnM?oc=5",
-      "source": "Benzinga",
-      "published": "Tue, 29 Dec 2026 15:51:28 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "Fed & 息率",
       "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
       "source": "CBS News",
       "published": "Tue, 29 Dec 2026 19:29:14 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Thu, 31 Dec 2026 07:58:10 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1237,11 +1228,38 @@
       "urgent": false
     },
     {
+      "category": "政治 & 外交",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21OelZrVkJGOGRMRVRZMzVVSGFza0pGMGNIdDVSTnl4bDh6c3BEWUZqdDdneGlUd0t3TUU0cFpCczk3d1RlRGNlMzdyXzFmNWFQV1lGTHFOQXc5WS00R2hGbTZGZkM1LVpiWXYtSU1TS2FJV19YQTFhX0lfOEhGOWN3Qmd5MFdFVVNnMXRZYmdSWnNpb2t5eTE4SGVzSF9jNHVVVDhXd2wyamtFY3B0RdIBtgFBVV95cUxNLUtoSTBPMThRd2R3WTliaUlNZnQ5Tzh3dUdQdW5VNGpjN1FDUW1ta0FTNUJBcnBVUjB0c3dCbVhqdG9sVzd1azJEQlI4NlhrR0VrOVJfY1dmTHotbF9qVGUzVWpaeGpfQzBWZ0V0NjJmYm95V1M3SS03QzNMcnlORjhGYUV4c2kyd2pWNHVXVDVUUFRSem5ySDVkUTNXSUlmaXl1UUltZjlrUlpodEJ0dmxLamc0dw?oc=5",
+      "source": "Al Jazeera",
+      "published": "Mon, 28 Dec 2026 16:45:27 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Donald Trump Is About to Enter the Third Year of His Second Term. Here's What 76 Years of Stock Market History Suggests Will Happen Next.",
+      "link": "https://www.fool.com/investing/2026/12/31/donald-trump-is-about-to-enter-the-third-year-of-his-second-term-here-s-what-76-years-of-stock-market-history-suggests-will-happen-next/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 09:10:02 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
       "category": "美股大市",
       "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
       "link": "https://www.fool.com/investing/2026/12/31/history-suggests-the-sp-500-could-rise-17-in-2027-heres-what-investors-should-know/?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 07:20:02 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Stock Market News for Dec 31, 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 07:20:00 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1260,24 +1278,6 @@
       "link": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 03:24:17 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
-      "link": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 03:05:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027",
-      "link": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 01:21:28 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1301,20 +1301,15 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "6 Space Stocks, Ranked From Best to Worst for 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR3doNm1sTzhEWWN2dThndUlHN0F4amx2Qkg2ZXFiY0MxaW9PdlpqcHBBbHBLY0otbjAwNk5Wd0dCRDF5OW5TYllLLWdBeG84WTgydkI4X0J5VjNTeElxSFdrOGRLRHo1Q2lENUhKM2N3NkJLbWZPbHhxYUJKQzdXS08zd2dwTTA5M00zbXA2c0NSalZTR0E?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Tue, 29 Dec 2026 02:48:57 GMT",
+      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWhvUk8wX0YtMDNpcHRWRWN5bENFMVpiTHNJWm53b2QwbDhzc0lyd2lCOExNZlRaemhEaTFLSXMyem1sMmdiaXFkWjEzM0Y3dTBNR2hzUFZvY3I5UnFpX0tRLWhHSXBDNjFibUtVNjZuS3drT2dkYS1ybFRJNVVXVE4yYnZaNXB3WXNQZGVfTUtvLUdsTHBTYnVSRlFvd3B6ZlBFZmlaMkZaX0F0bEhmc0RkakVlazRYUVFVZlhjLU1zdGh5WEc2RWFsWjFrZFRMN2RTVQ?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Thu, 31 Dec 2026 01:21:25 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
   ],
   "alerts": [
-    {
-      "symbol": "^VIX",
-      "severity": "high",
-      "message": "恐慌指數 VIX 急升 +8.17%（現報 16.82）"
-    },
     {
       "symbol": "CRWV",
       "severity": "medium",
@@ -1337,80 +1332,93 @@
     }
   ],
   "analysis": {
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "FOMC會議紀要偏鷹派壓抑大市，VIX抽升顯示避險情緒升溫",
-    "summary": "聯儲局最新FOMC會議紀要顯示通脹抗戰停滯，官員傾向未來更具攻擊性嘅加息步伐，打擊市場對寬鬆政策嘅預期。美股三大指數全線受壓，恐慌指數VIX急升逾8%至16.82，反映資金湧向防守。中小型股IWM與高beta股份沽壓顯著，資金由高風險資產撤退，短線大市以震盪調整為主，需密切留意Support位防守情況。",
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.90% / QQQ -0.75% / VIX 17.72",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.90%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 17.72。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "FOMC會議紀要釋放鷹派訊號，官員憂慮通脹並暗示未來可能採取更大步伐加息",
-      "恐慌指數VIX急升 +8.17% 至 16.82，市場避險情緒急速升溫",
-      "地緣政治與中東、古巴等消息干擾，疊加債市波動，拖累大市主指回落"
+      "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+      "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters"
     ],
     "sectorHighlights": [
-      "防守與能源板塊相對硬淨，如XLE展現抗跌力，受惠地緣政局帶動",
-      "Crypto相關板塊跌幅顯著，MARA大跌 -5.70%，IBIT及COIN資金持續流出",
-      "AI與晶片股現獲利回吐，NVDA、CRWV及ASTS等錄得較大回調"
+      "最強板塊：醫療 / 生科（平均 -0.54%）",
+      "最弱板塊：Crypto 相關（平均 -2.13%）"
     ],
     "shortTermSetups": [
       {
-        "symbol": "SPY",
-        "name": "SPDR S&P 500 ETF Trust",
-        "category": "大市 ETF",
-        "direction": "WATCH",
-        "confidence": "中高",
-        "entryZone": "$718.00 - $722.00",
-        "topProfit": "$740.00",
-        "stopLoss": "$710.00",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-7 個交易日",
-        "thesis": "大市受FOMC鷹派紀要打壓回落，現價迫近SMA20 ($721.26)，若能於此Support水平築底，可伺機部署反彈。",
-        "invalidation": "若帶量跌穿 $710.00 或 SMA20 失守則放棄觀望"
-      },
-      {
-        "symbol": "TLT",
-        "name": "iShares 20+ Year Treasury Bond ETF",
-        "category": "大市 ETF",
-        "direction": "HEDGE",
-        "confidence": "中",
-        "entryZone": "$78.50 - $79.17",
-        "topProfit": "$81.50",
-        "stopLoss": "$78.00",
-        "riskReward": "1 : 2.5",
-        "timeframe": "1-5 個交易日",
-        "thesis": "聯儲局釋放鷹派加息取態引發債市震盪，長債ETF RSI跌至31.7超賣區附近，短線有望受惠於避險買盤或技術性反彈作對沖。",
-        "invalidation": "跌穿 $78.00 顯示債市拋售未完，對沖失效"
-      },
-      {
-        "symbol": "LMT",
-        "name": "Lockheed Martin",
-        "category": "航太 / 衛星",
+        "symbol": "MARA",
+        "name": "MARA Holdings",
+        "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$625.00 - $634.31",
-        "topProfit": "$655.00",
-        "stopLoss": "$615.00",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-10 個交易日",
-        "thesis": "地緣政治消息頻出（如中東及古巴事件），國防軍工股表現逆市走強，LMT 5日升幅達3.18%，在資金尋求防守及國防需求下具上升動力。",
-        "invalidation": "跌穿 SMA20 ($612.98) 顯示防守買盤消散"
+        "confidence": "中低",
+        "entryZone": "$4.43 - $4.49",
+        "topProfit": "$5.42",
+        "stopLoss": "$4.00",
+        "riskReward": "1 : 1.9",
+        "timeframe": "1-5 個交易日",
+        "thesis": "RSI 34.1 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
+        "invalidation": "有效跌穿 $4.00 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "AMZN",
-        "name": "Amazon.com",
-        "category": "Mag 7",
+        "symbol": "ASTS",
+        "name": "AST SpaceMobile",
+        "category": "航太 / 衛星",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$263.00 - $268.00",
-        "topProfit": "$282.00",
-        "stopLoss": "$255.00",
-        "riskReward": "1 : 2.3",
-        "timeframe": "3-7 個交易日",
-        "thesis": "大型科網股隨大市回吐，AMZN RSI處於67.7相對高位但短線受壓於SMA20 ($261.92)上方，可在回測Support時尋找低吸機會。",
-        "invalidation": "跌破 $255.00 或 SMA20 則短線轉弱"
+        "confidence": "中低",
+        "entryZone": "$23.08 - $24.40",
+        "topProfit": "$29.15",
+        "stopLoss": "$20.70",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$26.97），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $20.70 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$50.27 - $52.49",
+        "topProfit": "$60.48",
+        "stopLoss": "$46.27",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$49.97），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $46.27 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中低",
+        "entryZone": "$251.34 - $259.88",
+        "topProfit": "$297.84",
+        "stopLoss": "$233.31",
+        "riskReward": "1 : 1.4",
+        "timeframe": "1-5 個交易日",
+        "thesis": "股價站穩 20 日均線（$244.22）上方，量比 0.74x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $233.31 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase Global",
+        "category": "Crypto 相關",
+        "direction": "LONG",
+        "confidence": "中低",
+        "entryZone": "$92.37 - $93.77",
+        "topProfit": "$104.81",
+        "stopLoss": "$87.55",
+        "riskReward": "1 : 1.8",
+        "timeframe": "1-5 個交易日",
+        "thesis": "RSI 34.1 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
+        "invalidation": "有效跌穿 $87.55 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "聯儲局會議紀要顯示未來加息預期升溫，債息與VIX（現報16.82）波動將加劇大市震盪；同時需防範地緣政治新聞突發風險及高Beta板塊（如Crypto、AI晶片）的滾雪球式沽壓。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }

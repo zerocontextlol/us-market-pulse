@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T09:48:58Z",
+    "updatedAtHkt": "2026-12-31 17:48 HKT",
+    "mode": "hourly",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.90% / QQQ -0.75% / VIX 17.72",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.90%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 17.72。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "MARA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-31T08:08:07Z",
     "updatedAtHkt": "2026-12-31 16:08 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "地緣政治升溫·審慎防守",
     "headline": "美軍空襲古巴與晶片禁令夾擊，VIX彈升拖累大市高位回吐",
     "summary": "今日美股受地緣政治突發事件（美國對古巴發動空襲）及新一輪AI晶片出口管制雙重夾擊，市場Risk-off情緒升溫，VIX跳漲逾4%至15.43。大市ETF如SPY與QQQ普遍小幅回落，防守性板塊與資金流向高度分化。雖然長線Bull market結構未破，但短線短炒必須嚴控Risk，留意高位回調壓力及地緣局勢對能源與Crypto等板塊的進一步外溢效應。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T22:12:01Z",
-    "updatedAtHkt": "2026-12-29 06:12 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治衝突與通脹憂慮升溫，美股盤後偏軟觀望",
-    "summary": "受美國對古巴發動軍事打擊及晶片出口禁令等突發地緣政治風險影響，大市受壓，VIX 彈升 4.12% 至 15.43。同時，Sticky CPI 數據令市場對 Fed 在 2027 年的 rate hikes 預期升溫，加上總統特朗普公開批評 Fed 政策，宏觀不確定性增加。資金在板塊間加速輪動，防守性板塊相對企穩，而高估值科技股、Crypto 及生科板塊則錄得較明顯回調。",
     "spyChangePct": -0.22,
     "qqqChangePct": -0.32,
     "topSetup": "SPY",
