@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T10:47:13Z",
+    "updatedAtHkt": "2026-12-31 18:47 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要偏鷹壓抑大市，美股盤前震盪回軟",
+    "summary": "聯儲局最新FOMC會議紀要顯示官員對通脹憂慮加劇，甚至有聲音支持更激進加息，加上地緣政治風險升溫（如對古巴軍事打擊），拖累三大指數期貨與環球股市受壓。VIX急彈逾5%至17.7，反映市場避險情緒升溫。資金流向顯示防守板塊相對抗跌，而科技、加密貨幣及高估值AI股則面臨較大沽壓，短線操作宜保持審慎，嚴控倉位。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T09:48:58Z",
     "updatedAtHkt": "2026-12-31 17:48 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.22,
     "qqqChangePct": -0.32,
     "topSetup": "ITA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T22:41:04Z",
-    "updatedAtHkt": "2026-12-29 06:41 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "地緣政治升溫·審慎防守",
-    "headline": "美軍空襲古巴與晶片禁令夾擊，VIX彈升拖累大市高位回吐",
-    "summary": "今日美股受地緣政治突發事件（美國對古巴發動空襲）及新一輪AI晶片出口管制雙重夾擊，市場Risk-off情緒升溫，VIX跳漲逾4%至15.43。大市ETF如SPY與QQQ普遍小幅回落，防守性板塊與資金流向高度分化。雖然長線Bull market結構未破，但短線短炒必須嚴控Risk，留意高位回調壓力及地緣局勢對能源與Crypto等板塊的進一步外溢效應。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "SPY",
     "engine": "gemini"
   }
 ]
