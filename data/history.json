@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T13:27:48Z",
+    "updatedAtHkt": "2026-12-31 21:27 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局局息會議紀要釋鷹訊加埋地緣與銅價關稅憂慮，美股盤前全面受壓",
+    "summary": "今日盤前美股主要指數及 ETF 普遍向下，SPY跌0.9%、QQQ跌0.75%、IWM跌1.55%。聯儲局（Fed）最新議息會議紀要顯示官員憂慮通脹停滯，甚至開口討論進一步加息以至更大步伐行動，配合華盛頓政壇嘅銅關稅、地緣衝突及鷹派言論，殺死咗聖誕行情（Santa Rally）。VIX飆升逾7%至18.02，反映市場避險情緒升溫。資金流向顯示防守板塊相對抗跌，而高估值科技股同 Crypto 相關股份如 MARA、COIN 沽壓較重，短線操作宜採取防守策略。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T12:49:44Z",
     "updatedAtHkt": "2026-12-31 20:49 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T01:38:50Z",
-    "updatedAtHkt": "2026-12-29 09:38 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治衝突與通脹憂慮升溫，美股震盪偏軟兼見資金輪動",
-    "summary": "美國對古巴採取軍事行動及晶片法案去向引發環球市場避險情緒，VIX反彈逾4%至15.43，壓抑整體Risk-on胃納。不過，大型科技股（Mag 7）表現相對韌性，MSFT與GOOGL錄得逾1%升幅。宏觀方面，Sticky US inflation與聯儲局2027年加息預期續成焦點，美國總統特朗普施壓減息。資金在板塊間輪動，加密貨幣相關股份受惠Tokenization及穩定幣前景短線造好，而AI晶片股則出現分化，Anthropic（ANT）持續急升，但傳統半導體如MU、ARM受壓。",
-    "spyChangePct": 0.0,
-    "qqqChangePct": 0.53,
-    "topSetup": "MSTR",
-    "engine": "gemini"
   }
 ]
