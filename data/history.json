@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T05:51:06Z",
+    "updatedAtHkt": "2026-12-31 13:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局放鷹夾擊地緣張力，VIX急彈大市全面回吐",
+    "summary": "美股今日面臨多重利淡夾擊，聯儲局最新會議紀要顯示官員對通脹死灰復燃高度警惕，甚至不排除更大幅度加息，打擊市場對息口見頂嘅預期；加上美國對古巴進行軍事打擊及地緣政治緊張，拖累S&P 500同Nasdaq等大市ETF全面走弱。恐慌指數 VIX 急升超過8%迫近17水平，資金傾向避險，Crypto相關板塊及細價股沽壓顯著，短期操作宜保持克制。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T04:52:50Z",
     "updatedAtHkt": "2026-12-31 12:52 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.34,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T19:46:24Z",
-    "updatedAtHkt": "2026-12-29 03:46 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美軍空襲古巴與通脹陰霾夾擊，美股開市偏軟VIX反彈",
-    "summary": "今日美股受地緣政治突發事件（美軍對古巴採取軍事行動）及黏性通脹數據牽動，市場情緒轉趨審慎。大市三大指數及主要ETF如SPY、QQQ開市微跌，避險情緒令VIX急彈5.33%至15.61。宏觀面上，Sticky Inflation令聯儲局（Fed）維持2027年加息預期，加上特朗普批評Fed政策，增添市場不確定性。資金在板塊間快速輪動，防守性板塊表現較穩，而Crypto及部分高估值AI股份則受壓。",
-    "spyChangePct": -0.21,
-    "qqqChangePct": -0.42,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
