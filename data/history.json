@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T02:48:48Z",
+    "updatedAtHkt": "2026-12-31 10:48 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC 釋放鷹派信號兼地緣政治升溫，VIX 急升拖累美股回調",
+    "summary": "聯儲局最新會議紀要顯示通脹對抗受阻，不排除 2027 年有更進取甚至 jumbo 升息可能，打擊市場風險胃納。疊加古巴軍事衝突等外交張力，大市受壓，SPY 及 QQQ 分別跌 0.9% 與 0.75%。恐慌指數 VIX 急升逾 8% 至 16.82，資金避險情緒升溫，科技股及小型股 IWM 領跌，市場短期轉趨謹慎觀望。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T01:55:34Z",
     "updatedAtHkt": "2026-12-31 09:55 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.81,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T17:06:09Z",
-    "updatedAtHkt": "2026-12-29 01:06 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹頑固兼地緣政治升溫，VIX彈升美股受壓回吐",
-    "summary": "今日美股開市受多重宏觀壓力夾擊。美國通脹持續頑固，市場預期Fed在2027年將進一步加息，加上美國對古巴進行空襲等突發地緣政治消息，引發市場避險情緒升溫。恐慌指數VIX急升逾8%至16.03，大市ETF如SPY與QQQ普遍向下，資金暫時由高位科技股及Crypto相關板塊流出。整體操作策略宜保持防守，留意Support位表現。",
-    "spyChangePct": -0.4,
-    "qqqChangePct": -0.7,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
