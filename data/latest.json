@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T22:22:55Z",
-  "updatedAtHkt": "2027-01-01 06:22 HKT",
-  "mode": "check",
+  "updatedAtUtc": "2026-12-31T22:36:37Z",
+  "updatedAtHkt": "2027-01-01 06:36 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-31 17:22 EST"
+    "etTime": "2026-12-31 17:36 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -183,7 +183,7 @@
       "changePct": -1.05,
       "change5dPct": -0.63,
       "dayHigh": 462.6,
-      "dayLow": 452.99,
+      "dayLow": 452.97,
       "sma20": 452.28,
       "rsi14": 60.7,
       "atr14": 10.23,
@@ -237,7 +237,7 @@
       "changePct": -0.28,
       "change5dPct": -2.82,
       "dayHigh": 281.88,
-      "dayLow": 277.95,
+      "dayLow": 277.96,
       "sma20": 281.57,
       "rsi14": 58.8,
       "atr14": 7.37,
@@ -363,7 +363,7 @@
       "changePct": -1.74,
       "change5dPct": -3.2,
       "dayHigh": 391.85,
-      "dayLow": 385.26,
+      "dayLow": 385.25,
       "sma20": 363.7,
       "rsi14": 75.1,
       "atr14": 15.36,
@@ -669,7 +669,7 @@
       "changePct": -0.41,
       "change5dPct": -3.26,
       "dayHigh": 152.97,
-      "dayLow": 150.5,
+      "dayLow": 150.48,
       "sma20": 157.53,
       "rsi14": 38.1,
       "atr14": 3.08,
@@ -1093,15 +1093,6 @@
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Thu, 31 Dec 2026 20:56:11 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
       "category": "AI & 晶片",
       "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
@@ -1237,6 +1228,15 @@
       "urgent": false
     },
     {
+      "category": "政治 & 外交",
+      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 07:18:08 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
       "category": "美股大市",
       "title": "Update: Equities Fall on Last Day of 2026 as Oil Jumps",
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-last-day-2026-215643824.html?.tsrc=rss",
@@ -1265,6 +1265,15 @@
     },
     {
       "category": "美股大市",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spread-bets-investing-again-trails-214404534.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 21:44:04 +0000",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "The stock market was supposed to soar in 2026. What went wrong?",
       "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/?.tsrc=rss",
       "source": "美股大市",
@@ -1273,11 +1282,11 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212454435.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 21:24:54 +0000",
+      "category": "航太 & 衛星",
+      "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030 - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT1dfb0NGY1VIV2I2djF0V2J1U0pOcVRKZWFHc3R6Z1NvRnFqUXpVZnUtRi1iX1A4ZW9GRmFsdnc0dTZvUlVNbU5aendmdmktZTQ5VEhLd1BRX1pjOFp6dlZzSFQ0RnVWSFBlR1pmV3lCZlFlNC1VZ09wMFA3RW9wci02TndQMFJuZFRPX1RwQ216QjhnRWVaY19VbGdEN0h6OFpfS01KQ0lVRUJwUjh2cnQ1WHI1QVhMNnRIb0pqaEFPNUVpOVhmemF3bzNSUVY1VUVJTnB2MXFEY0czT3V5RllTQ1V4cGkwdzhqaVRaOEJmUzZwcXh4aGlkbEw?oc=5",
+      "source": "The Motley Fool",
+      "published": "Thu, 31 Dec 2026 19:00:02 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1297,15 +1306,6 @@
       "source": "Stocktwits",
       "published": "Thu, 31 Dec 2026 05:09:00 GMT",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVU1nZnd1dTR1UVhldFJsaTJDNTJIanJjazkwbXVzTHE3ZlFZVkNyTjR0b1FVRVhpeGdyS1ZGZFNnT09SSmtzZzlpeEx4ZVRvTXJJU3N0akVhazdVelkzQ2c4N3A3amJCNGU5QlVheHBzbnI5NzJsU0xINkttSWVCcEhIUEszN0RHSnAtREZ4ZzIyU0tRRVl1VFBnc1h3V19SSG1mRXItY21fdVVfMzNYZUdqeVZra0lWTDNJQjlPQXc3RVFRemUxc2RNa0Fxc0VRQVRfckEtNjFhV211OUUwME9UMHBGVm5ua0VxcWVnUmxKU1JfZjl2aTFSUQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Thu, 31 Dec 2026 16:02:00 GMT",
-      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1334,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "中東地緣政治與通脹憂慮升溫，FOMC 釋放鷹派信號壓抑大市",
-    "summary": "美股於年結日前夕受壓，SPY、QQQ 等主要大市 ETF 普遍回落，VIX 抽升逾 5%。宏觀面上，伊朗戰事引發能源震盪及銅價暴漲，重燃通脹憂慮，FOMC 議息會議紀要顯示官員憂慮通脹進展停滯，甚至對更大步伐的 rate hikes 開放態度。資金避險情緒升溫，債市 TLT 大跌，黃金 GLD 逆市造好，短線市場充滿不確定性。",
+    "headline": "中東地緣政治衝擊油價，疊加聯儲局鷹派紀要打壓市場氣氛",
+    "summary": "截至2026年12月31日盤後，美股大市普遍受壓，SPY及QQQ分別回落0.85%與1.06%，VIX恐慌指數飆升逾5%。宏觀面上，伊朗戰爭引發的能源震盪推高通脹，FOMC議息紀要顯示官員憂慮通脹進展停滯甚至考慮進一步加息，債市TLT急挫1.74%，避險情緒升溫。資金流向偏向防守，Crypto相關ETF（如IBIT）逆市反彈，而晶片及航太板塊則呈現調整。",
     "keyDrivers": [
-      "FOMC 紀要顯示官員對更多 rate hikes 及較大加息幅度持開放態度",
-      "伊朗戰事與中東局勢緊張推高能源與銅價，通脹升溫憂慮加劇",
-      "特朗普落實精煉金屬關稅，地緣政治及貿易摩擦令市場波動"
+      "伊朗戰爭引發能源危機，推高油價及通脹憂慮",
+      "FOMC會議紀要偏向鷹派，市場對未來加息路徑保持戒備",
+      "VIX顯著上升，市場避險情緒濃厚"
     ],
     "sectorHighlights": [
-      "最強板塊：其他板塊中的能源股（XLE 升 0.11%），受惠於中東局勢及油價上升帶動。",
-      "最弱板塊：航太與衛星板塊（ITA 跌 1.87%）及晶片股（ANT 跌 5.65%、MU 跌 2.61%），受個別股份消息及資金獲利回吐拖累。",
-      "其他值得留意輪動：Crypto 相關 ETF（IBIT、MSTR）逆市反彈，顯示投機資金在震盪中尋找高波動標的。"
+      "最強板塊與原因：Crypto相關（如IBIT +2.05%），受惠於資金底部換手與特定ETF資金流入支持。",
+      "最弱板塊與原因：AI / 晶片（如ANT -5.65%），在短期獲利回吐及大市回調下沽壓較大。",
+      "其他值得留意輪動：債市受壓拖累利率敏感資產，防守型板塊如醫療生科表現相對平穩。"
     ],
     "shortTermSetups": [
+      {
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
+        "category": "Crypto 相關",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$27.20 - $27.86",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.10",
+        "riskReward": "1 : 2.2",
+        "timeframe": "1-5 個交易日",
+        "thesis": "近期加密貨幣ETF資金流入且技術面企穩於SMA20上方，短線有反彈動能。",
+        "invalidation": "若跌穿 $26.00 或失守 SMA20 則走勢轉弱"
+      },
       {
         "symbol": "GLD",
         "name": "SPDR Gold Shares",
         "category": "大市 ETF",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$325.00 - $326.88",
-        "topProfit": "$337.00",
-        "stopLoss": "$321.50",
-        "riskReward": "1 : 2.2",
-        "timeframe": "1-5 個交易日",
-        "thesis": "地緣政治風險升溫及通脹憂慮加劇，資金湧入黃金避險，GLD 展現抗跌力並逆市上升。",
-        "invalidation": "若失守 $321.50 支援位則短線避險邏輯失效"
-      },
-      {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
-        "category": "Crypto 相關",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$27.20 - $27.86",
-        "topProfit": "$29.50",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.0",
-        "timeframe": "1-5 個交易日",
-        "thesis": "Crypto 板塊在市場震盪中呈現資金回流跡象，IBIT 單日反彈 2.05%，近 SMA20 附近具觀望價值。",
-        "invalidation": "若跌穿 SMA20 及 $26.20 則放棄觀察"
-      },
-      {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$62.00 - $62.74",
-        "topProfit": "$65.00",
-        "stopLoss": "$60.80",
-        "riskReward": "1 : 1.9",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受伊朗戰事及油價上升刺激，能源板塊抗跌力強，短線順勢部署動能。",
-        "invalidation": "若跌回 SMA20 ($60.86) 以下則平倉止損"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA Corporation",
-        "category": "Mag 7",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$132.00 - $134.85",
-        "topProfit": "$141.00",
-        "stopLoss": "$128.50",
+        "entryZone": "$324.00 - $326.88",
+        "topProfit": "$336.00",
+        "stopLoss": "$318.50",
         "riskReward": "1 : 1.9",
         "timeframe": "3-7 個交易日",
-        "thesis": "AI 晶片龍頭近期隨大市回吐，現價貼近 SMA20 ($134.68)，可留意在重要 Support 區間的低吸機會。",
-        "invalidation": "若跌穿 $128.50 顯示跌勢持續，須嚴格止損"
+        "thesis": "地緣政治風險升溫及通脹憂慮加劇，黃金作為傳統避險資產買盤湧現。",
+        "invalidation": "若失守 $318.00 支援位則代表避險情緒消退"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$138.00 - $144.70",
+        "topProfit": "$156.00",
+        "stopLoss": "$132.00",
+        "riskReward": "1 : 1.8",
+        "timeframe": "2-5 個交易日",
+        "thesis": "單日急跌逾5%後接近近期重要 Support 區域，觀望能否在 SMA20 附近築底完成回調。",
+        "invalidation": "若放量跌穿 $132.00 則代表調整未完"
+      },
+      {
+        "symbol": "ITA",
+        "name": "iShares U.S. Aerospace & Defense ETF",
+        "category": "航太 / 衛星",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$72.50 - $73.43",
+        "topProfit": "$76.50",
+        "stopLoss": "$71.20",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-8 個交易日",
+        "thesis": "地緣政治緊張刺激國防需求，股價回測 SMA20 附近獲 Support，具備反彈條件。",
+        "invalidation": "若跌破 $70.80 則趨勢轉淡"
       }
     ],
-    "riskWatch": "須高度警惕中東地緣政治局勢惡化、能源價格進一步飆升所引發的通脹壓力，以及聯儲局（FOMC）未來貨幣政策走向對高估值科技股帶來的估值收縮風險。",
+    "riskWatch": "需密切留意中東地緣政治局勢會否進一步惡化推高油價，以及聯儲局官員言論對息率預期的持續影響，同時防範 VIX 波動擴大導致美股大市進一步回調。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

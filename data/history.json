@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T22:36:37Z",
+    "updatedAtHkt": "2027-01-01 06:36 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "中東地緣政治衝擊油價，疊加聯儲局鷹派紀要打壓市場氣氛",
+    "summary": "截至2026年12月31日盤後，美股大市普遍受壓，SPY及QQQ分別回落0.85%與1.06%，VIX恐慌指數飆升逾5%。宏觀面上，伊朗戰爭引發的能源震盪推高通脹，FOMC議息紀要顯示官員憂慮通脹進展停滯甚至考慮進一步加息，債市TLT急挫1.74%，避險情緒升溫。資金流向偏向防守，Crypto相關ETF（如IBIT）逆市反彈，而晶片及航太板塊則呈現調整。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T21:35:20Z",
     "updatedAtHkt": "2027-01-01 05:35 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T12:51:24Z",
-    "updatedAtHkt": "2026-12-29 20:51 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政局緊張與通脹隱憂升溫，盤前大市受壓震盪",
-    "summary": "美國對古巴採取軍事行動及地緣政治緊張引發市場避險情緒，加上市場對1月Fed加息預期急升（高達89%），令大市受壓。標普500與納指期貨在盤前偏軟，VIX微升至15.9。AI與晶片股受Anthropic相關熱話及Michael Burry言論影響波動，而Crypto板塊則受Mt. Gox轉移比特幣及ETF資金流影響回落。短線資金傾向保守，需密切留意息口走向與地緣局勢發展。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
