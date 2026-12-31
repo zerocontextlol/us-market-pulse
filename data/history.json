@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T11:42:47Z",
+    "updatedAtHkt": "2026-12-31 19:42 HKT",
+    "mode": "hourly",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.90% / QQQ -0.75% / VIX 17.74",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.90%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 17.74。 目前偵測到 3 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "MARA",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-31T10:47:13Z",
     "updatedAtHkt": "2026-12-31 18:47 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.22,
     "qqqChangePct": -0.32,
     "topSetup": "LMT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T22:46:56Z",
-    "updatedAtHkt": "2026-12-29 06:46 HKT",
-    "mode": "daily",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "美軍空襲古巴與晶片出口禁令升溫，地緣政治風險拖累大市震盪向下",
-    "summary": "今日盤後市場受突發地緣政治事件衝擊，美國對古巴採取軍事行動及晶片出口禁令擴大，打擊市場Risk-on情緒。美元走強，VIX反彈至15.43，避險與防守型資產受到關注。宏觀面上，Sticky CPI數據令市場對2027年Fed維持高利率或繼續Rate Hikes的擔憂升溫，加上政治角力（特朗普施壓Fed），令指數短線受壓。科技股如Mag 7與AI晶片板塊個別發展，Crypto相關ETF如IBIT、COIN受壓回落，整體大市進入震盪觀望期。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "ITA",
     "engine": "gemini"
   }
 ]
