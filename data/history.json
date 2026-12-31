@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T14:52:30Z",
+    "updatedAtHkt": "2026-12-31 22:52 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "波動審慎",
+    "headline": "大市 波動審慎：SPY -0.57% / QQQ -0.66% / VIX 18.11",
+    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.57%，納指 ETF（QQQ）變動 -0.66%，恐慌指數 VIX 報 18.11。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.57,
+    "qqqChangePct": -0.66,
+    "topSetup": "MSTR",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2026-12-31T13:27:48Z",
     "updatedAtHkt": "2026-12-31 21:27 HKT",
     "mode": "daily",
@@ -761,19 +774,6 @@
     "sentimentLabel": "波動審慎",
     "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.43",
     "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.43。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "MRNA",
-    "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T04:00:28Z",
-    "updatedAtHkt": "2026-12-29 12:00 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.43",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.43。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
     "spyChangePct": -0.22,
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
