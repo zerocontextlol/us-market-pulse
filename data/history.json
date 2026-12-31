@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T08:08:07Z",
+    "updatedAtHkt": "2026-12-31 16:08 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要偏鷹派壓抑大市，VIX抽升顯示避險情緒升溫",
+    "summary": "聯儲局最新FOMC會議紀要顯示通脹抗戰停滯，官員傾向未來更具攻擊性嘅加息步伐，打擊市場對寬鬆政策嘅預期。美股三大指數全線受壓，恐慌指數VIX急升逾8%至16.82，反映資金湧向防守。中小型股IWM與高beta股份沽壓顯著，資金由高風險資產撤退，短線大市以震盪調整為主，需密切留意Support位防守情況。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "SPY",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T07:00:31Z",
     "updatedAtHkt": "2026-12-31 15:00 HKT",
     "mode": "hourly",
@@ -762,19 +775,6 @@
     "headline": "地緣政治衝突與通脹憂慮升溫，美股盤後偏軟觀望",
     "summary": "受美國對古巴發動軍事打擊及晶片出口禁令等突發地緣政治風險影響，大市受壓，VIX 彈升 4.12% 至 15.43。同時，Sticky CPI 數據令市場對 Fed 在 2027 年的 rate hikes 預期升溫，加上總統特朗普公開批評 Fed 政策，宏觀不確定性增加。資金在板塊間加速輪動，防守性板塊相對企穩，而高估值科技股、Crypto 及生科板塊則錄得較明顯回調。",
     "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T21:23:21Z",
-    "updatedAtHkt": "2026-12-29 05:23 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治衝突與通脹憂慮升溫，美股承壓震盪",
-    "summary": "美股周一收市偏軟，主要受美國對古巴採取軍事行動及晶片出口禁令等突發地緣政治事件打擊，加上市場對2027年聯儲局（Fed）維持高利率及Sticky Inflation嘅憂慮升溫，VIX向上彈升4.52%至15.49。大市ETF普遍錄得輕微跌幅，SPY與QQQ分別跌0.21%與0.32%。資金在板塊間加速輪動，避險情緒令黃金（GLD）受壓，Crypto相關資產（IBIT、COIN）同步回調，而AI及晶片股表現分化，市場短期觀望氣氛濃厚。",
-    "spyChangePct": -0.21,
     "qqqChangePct": -0.32,
     "topSetup": "SPY",
     "engine": "gemini"
