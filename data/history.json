@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T23:32:05Z",
+    "updatedAtHkt": "2027-01-01 07:32 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局暗示加息及地緣能源衝擊，美股承壓VIX顯著彈升",
+    "summary": "今日美股盤後受多重利淡夾擊，FOMC會議紀要顯示官員憂慮通脹停滯並對進一步加息持開放態度；疊加中東局勢引發能源與銅價飆升，重新燃點通脹憂慮。大市全面回落，SPY跌0.85%，QQQ跌1.06%，VIX扯高逾5%至17.69。資金避險情緒升溫，債市受壓，而Crypto與部分商品相關板塊表現分化，整體短線操作難度增加，需嚴控風險。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T22:42:51Z",
     "updatedAtHkt": "2027-01-01 06:42 HKT",
     "mode": "daily",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.08,
     "qqqChangePct": -0.1,
     "topSetup": "ANT",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T13:57:21Z",
-    "updatedAtHkt": "2026-12-29 21:57 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治緊張與Fed利率擔憂夾擊，美股盤前偏弱震盪",
-    "summary": "美國對古巴軍事行動及地緣政治緊張升溫，加上Fed利率政策與通脹隱憂，拖累環球股市表現。大市 ETF 如 SPY、QQQ 盤前輕微回落，VIX 微升至 15.8 反映市場避險情緒升溫。AI 晶片股維持局部輪動（如 AVGO、ARM 靠穩），而 Crypto 相關及航太衛星板塊受壓。資金流向偏向防守，短線操作宜控制倉位，留意 Support 位表現。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "AVGO",
     "engine": "gemini"
   }
 ]
