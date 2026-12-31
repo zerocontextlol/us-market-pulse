@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T12:49:44Z",
+    "updatedAtHkt": "2026-12-31 20:49 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局紀錄轉趨鷹派及地緣風險打擊大市，VIX顯著抽升",
+    "summary": "聯儲局12月會議紀錄顯示官員憂慮通脹並暗示未來可能加息甚至擴大步伐，加上華盛頓銅關稅與地緣政治緊張（如中東及古巴局勢），令聖誕升勢（Santa Rally）幻滅。大市盤前普遍受壓，SPY及QQQ錄得跌幅，VIX急升逾6%逼近17.85水平。資金避險情緒升溫，國債與黃金走弱，短線操作宜轉趨防守，密切留意Support位守勢。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T11:42:47Z",
     "updatedAtHkt": "2026-12-31 19:42 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": 0.0,
     "qqqChangePct": 0.53,
     "topSetup": "MSTR",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T23:37:30Z",
-    "updatedAtHkt": "2026-12-29 07:37 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "美軍空襲古巴與晶片禁令升溫，地緣政治風險令大市受壓震盪",
-    "summary": "美國突發空襲古巴及收緊晶片出口限制，配合黏性通脹與Fed 2027年加息預期升溫，打擊市場風險胃納（Risk Appetite）。VIX回升至15.43，大市ETF如SPY、QQQ輕微回落。資金在避險情緒下轉趨保守，Crypto相關資產（如IBIT、MSTR）受壓，AI板塊則因Anthropic熱話及出口禁令交織而呈現分化。短線投資者宜嚴控倉位，聚焦防守性板塊或受惠特朗普及國防需求的股份。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "LMT",
     "engine": "gemini"
   }
 ]
