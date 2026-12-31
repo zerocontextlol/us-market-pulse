@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T17:43:58Z",
+    "updatedAtHkt": "2027-01-01 01:43 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC紀要憂慮通脹停滯叠加地緣風險，美股全面回吐VIX急升",
+    "summary": "今日美股開市受壓，大市 ETF（如 QQQ、SPY）錄得近 2% 的顯著回落。聯儲局（Fed）最新議息會議紀要顯示官員憂慮通脹進展停滯，甚至對 2027 年加息持更進取態度，加上特朗普關稅政策及中東伊朗地緣局勢緊張，推動恐慌指數 VIX 急升逾 11% 至 18.68。資金避險情緒升溫，晶片股（SMH、SOXX）與 AI 概念股（如 ANT、CRWV）跌幅顯著，市場短線正進行估值修正與風險胃納（Risk-off）調整。",
+    "spyChangePct": -1.46,
+    "qqqChangePct": -1.87,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T16:46:01Z",
     "updatedAtHkt": "2027-01-01 00:46 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T08:53:02Z",
-    "updatedAtHkt": "2026-12-29 16:53 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治與通脹憂慮升溫，美股承壓震盪整理",
-    "summary": "市場受古巴軍事衝突、美國晶片出口禁令等外地緣政治因素打擊，配合聯儲局加息及通脹憂慮（1月加息預期急升），大市ETF如 SPY、QQQ 錄得輕微回吐。資金在不同板塊間輪動，防守性資產與部分強勢AI概念股表現分化，VIX 波動率指數溫和回升，短線市況維持高波動格局，投資者宜控制注碼並關注 Support 位表現。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
