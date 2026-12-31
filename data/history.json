@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T20:10:31Z",
+    "updatedAtHkt": "2027-01-01 04:10 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局鷹派紀要與地緣政治夾擊，美股散檔回吐 VIX 急升",
+    "summary": "美股開市中受多重利空夾擊，VIX 恐慌指數急升逾 8% 迫近 18.18。FOMC 議息會議紀要顯示官員擔憂通脹停滯並開口預告未來可能加息，疊加中東局勢（伊朗戰事能源衝擊）推高油價，以及華府對精煉金屬徵收關稅，徹底殺死 Santa Rally。大市 ETF 如 QQQ 與 SPY 錄得逾 1% 跌幅，資金湧入避險，Crypto 與黃金表現分化，市場短期氣氛轉趨審慎。",
+    "spyChangePct": -1.01,
+    "qqqChangePct": -1.22,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T19:20:11Z",
     "updatedAtHkt": "2027-01-01 03:20 HKT",
     "mode": "check",
@@ -761,19 +774,6 @@
     "sentimentLabel": "波動審慎",
     "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 16.04",
     "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 16.04。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.32,
-    "topSetup": "MRNA",
-    "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T10:48:40Z",
-    "updatedAtHkt": "2026-12-29 18:48 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.22% / QQQ -0.32% / VIX 15.92",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.22%，納指 ETF（QQQ）變動 -0.32%，恐慌指數 VIX 報 15.92。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
     "spyChangePct": -0.22,
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
