@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2026-12-31T04:52:50Z",
+    "updatedAtHkt": "2026-12-31 12:52 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要暗示加息陰霾籠罩，VIX急彈夾擊美股回調",
+    "summary": "聯儲局最新FOMC會議紀要顯示通脹抗戰陷入膠著，官員開腔支持未來進一步加息甚至不排除更激進舉措，打擊市場對寬鬆政策的預期。受此宏觀利空與地緣政治緊張局勢影響，美股三大指數全面受壓，標普SPY及納指QQQ分別下挫0.9%與0.75%，恐慌指數VIX單日急升逾8%至16.82。資金轉趨保守，防守性板塊與債市受壓，而加密貨幣概念股及高估值AI晶片股錄得顯著回吐。短線大市面臨下行壓力，投資者宜控制倉位，留意Support水平的防守力度。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T03:49:27Z",
     "updatedAtHkt": "2026-12-31 11:49 HKT",
     "mode": "hourly",
@@ -763,19 +776,6 @@
     "summary": "今日美股受地緣政治突發事件（美軍對古巴採取軍事行動）及黏性通脹數據牽動，市場情緒轉趨審慎。大市三大指數及主要ETF如SPY、QQQ開市微跌，避險情緒令VIX急彈5.33%至15.61。宏觀面上，Sticky Inflation令聯儲局（Fed）維持2027年加息預期，加上特朗普批評Fed政策，增添市場不確定性。資金在板塊間快速輪動，防守性板塊表現較穩，而Crypto及部分高估值AI股份則受壓。",
     "spyChangePct": -0.21,
     "qqqChangePct": -0.42,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-28T18:49:42Z",
-    "updatedAtHkt": "2026-12-29 02:49 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹黏性與地緣衝突夾擊，美股開市受壓震盪偏軟",
-    "summary": "今日美股開市中，大市受通脹黏性（Sticky Inflation）推升 2027 年加息預期，加上古巴衝突及晶片出口禁令等政治外交壓力，令大市情緒轉趋謹慎。VIX 上升 5.87% 至 15.69，反映市場避險情緒升溫。大型科技股（Mag 7）普遍向下，加密貨幣相關 ETF 如 IBIT 及 MSTR 亦受地緣消息拖累顯著回吐。資金在不同板塊間快速輪動，防守性板塊相對抗跌。",
-    "spyChangePct": -0.24,
-    "qqqChangePct": -0.45,
     "topSetup": "SPY",
     "engine": "gemini"
   }
