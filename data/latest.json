@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T21:35:20Z",
-  "updatedAtHkt": "2027-01-01 05:35 HKT",
+  "updatedAtUtc": "2026-12-31T22:22:55Z",
+  "updatedAtHkt": "2027-01-01 06:22 HKT",
   "mode": "check",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-31 16:35 EST"
+    "etTime": "2026-12-31 17:22 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -25,7 +25,7 @@
       "sma20": 720.61,
       "rsi14": 61.7,
       "atr14": 10.16,
-      "volRatio": 1.15,
+      "volRatio": 1.27,
       "trend": "上升趨勢"
     },
     {
@@ -79,7 +79,7 @@
       "sma20": 496.8,
       "rsi14": 53.6,
       "atr14": 5.66,
-      "volRatio": 0.79,
+      "volRatio": 0.81,
       "trend": "偏弱整理"
     },
     {
@@ -97,7 +97,7 @@
       "sma20": 265.88,
       "rsi14": 44.8,
       "atr14": 3.75,
-      "volRatio": 1.22,
+      "volRatio": 1.25,
       "trend": "偏弱整理"
     },
     {
@@ -115,7 +115,7 @@
       "sma20": 80.25,
       "rsi14": 17.0,
       "atr14": 0.57,
-      "volRatio": 1.77,
+      "volRatio": 1.78,
       "trend": "超賣反彈區"
     },
     {
@@ -133,7 +133,7 @@
       "sma20": 336.11,
       "rsi14": 38.1,
       "atr14": 5.13,
-      "volRatio": 0.74,
+      "volRatio": 0.75,
       "trend": "偏弱整理"
     },
     {
@@ -187,7 +187,7 @@
       "sma20": 452.28,
       "rsi14": 60.7,
       "atr14": 10.23,
-      "volRatio": 0.58,
+      "volRatio": 0.59,
       "trend": "上升趨勢"
     },
     {
@@ -223,7 +223,7 @@
       "sma20": 262.29,
       "rsi14": 79.2,
       "atr14": 5.36,
-      "volRatio": 0.66,
+      "volRatio": 0.67,
       "trend": "偏強超買"
     },
     {
@@ -241,7 +241,7 @@
       "sma20": 281.57,
       "rsi14": 58.8,
       "atr14": 7.37,
-      "volRatio": 0.67,
+      "volRatio": 0.68,
       "trend": "偏弱整理"
     },
     {
@@ -259,7 +259,7 @@
       "sma20": 687.05,
       "rsi14": 64.8,
       "atr14": 20.78,
-      "volRatio": 1.01,
+      "volRatio": 1.06,
       "trend": "上升趨勢"
     },
     {
@@ -295,7 +295,7 @@
       "sma20": 439.28,
       "rsi14": 56.2,
       "atr14": 17.39,
-      "volRatio": 0.71,
+      "volRatio": 0.74,
       "trend": "偏弱整理"
     },
     {
@@ -313,7 +313,7 @@
       "sma20": 138.27,
       "rsi14": 57.1,
       "atr14": 5.99,
-      "volRatio": 0.55,
+      "volRatio": 0.56,
       "trend": "偏弱整理"
     },
     {
@@ -421,7 +421,7 @@
       "sma20": 89.71,
       "rsi14": 47.6,
       "atr14": 6.25,
-      "volRatio": 0.67,
+      "volRatio": 0.68,
       "trend": "偏弱整理"
     },
     {
@@ -439,7 +439,7 @@
       "sma20": 336.42,
       "rsi14": 66.4,
       "atr14": 18.56,
-      "volRatio": 0.8,
+      "volRatio": 0.81,
       "trend": "上升趨勢"
     },
     {
@@ -547,7 +547,7 @@
       "sma20": 49.95,
       "rsi14": 60.8,
       "atr14": 4.41,
-      "volRatio": 0.53,
+      "volRatio": 0.54,
       "trend": "上升趨勢"
     },
     {
@@ -565,7 +565,7 @@
       "sma20": 182.88,
       "rsi14": 54.3,
       "atr14": 8.14,
-      "volRatio": 0.66,
+      "volRatio": 0.67,
       "trend": "偏弱整理"
     },
     {
@@ -601,7 +601,7 @@
       "sma20": 96.28,
       "rsi14": 42.1,
       "atr14": 5.01,
-      "volRatio": 0.75,
+      "volRatio": 0.76,
       "trend": "偏弱整理"
     },
     {
@@ -619,7 +619,7 @@
       "sma20": 62.32,
       "rsi14": 49.6,
       "atr14": 4.13,
-      "volRatio": 1.08,
+      "volRatio": 1.1,
       "trend": "上升趨勢"
     },
     {
@@ -673,7 +673,7 @@
       "sma20": 157.53,
       "rsi14": 38.1,
       "atr14": 3.08,
-      "volRatio": 0.79,
+      "volRatio": 0.81,
       "trend": "偏弱整理"
     },
     {
@@ -691,7 +691,7 @@
       "sma20": 1359.0,
       "rsi14": 33.6,
       "atr14": 23.8,
-      "volRatio": 0.66,
+      "volRatio": 0.7,
       "trend": "偏弱整理"
     },
     {
@@ -763,7 +763,7 @@
       "sma20": 27.14,
       "rsi14": 32.9,
       "atr14": 0.52,
-      "volRatio": 0.57,
+      "volRatio": 0.59,
       "trend": "偏弱整理"
     },
     {
@@ -925,7 +925,7 @@
       "sma20": 614.09,
       "rsi14": 55.1,
       "atr14": 12.43,
-      "volRatio": 0.84,
+      "volRatio": 0.85,
       "trend": "上升趨勢"
     },
     {
@@ -961,7 +961,7 @@
       "sma20": 55.06,
       "rsi14": 53.4,
       "atr14": 0.63,
-      "volRatio": 0.71,
+      "volRatio": 0.72,
       "trend": "偏弱整理"
     },
     {
@@ -1085,15 +1085,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Thu, 31 Dec 2026 20:56:11 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
       "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
       "source": "Mining.com",
@@ -1102,13 +1093,13 @@
       "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 15:51:17 GMT",
-      "sentiment": "neutral",
-      "urgent": false
+      "category": "政治 & 外交",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Thu, 31 Dec 2026 20:56:11 GMT",
+      "sentiment": "bearish",
+      "urgent": true
     },
     {
       "category": "AI & 晶片",
@@ -1117,6 +1108,15 @@
       "source": "24/7 Wall St.",
       "published": "Thu, 31 Dec 2026 17:54:00 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 02:11:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1157,6 +1157,15 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "IBIT ETF Price Forecast — IBIT ($28.81) $31.12 Upside Target on $188M Weekly Bitcoin ETF Inflow and Record Shorts - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFVHYkFvZHBHdFlVSUJkWWJJek5JU0FqbmhsRS1KcFMwYV9sRFZFR3E4VGhkRlFtTmV2SkN0U3UtSHRqcVA4ajFraGpkcmc2M2M0WmRWcUdJQmhJRmZhSHp2cFgwSWNIVU5MU09FTzlaZzVpbUtVSW1JUXBnM1RnaVZQc2U3d3VYb0FuSXBIYWRwN3dibFBxbVk2N0dfWDNHajAwbTJSaGVFMzdCbmxpLQ?oc=5",
+      "source": "TradingNEWS",
+      "published": "Thu, 31 Dec 2026 21:58:57 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
       "source": "The Motley Fool",
@@ -1179,15 +1188,6 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GY2RfY2NHWGozMUFVV1dDQWcyN2VCSlVzeFpBRWJ4VHo0R1pkdjVVQXllUU9RaklwTnVuQ0xhNGN3Mno2ekFOSU4xWHdaTFNUeWlUeU00T05qeUN6dnBsRWxjRFY5UWw1ZjJHVmEyOEowbFdfM1lHQlVn?oc=5",
       "source": "Seeking Alpha",
       "published": "Wed, 30 Dec 2026 17:40:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHVMczVNZXdjN0UyUnpydlJURm1nU1dnTzZUdmtJYVVuQ0NPZUtjTnlEWE5wME10bEhxczRvNWVsTS1YNXM0eEJZVWh4TDhLejJXNjRQNkM4b1pMY0FlU0NTVDZkRmI1M2FqRnZ5V3NSWTZHNjdVcDhjUjcyYjlLY1FHUEtTZ1FJZ095RmdlTEtmamR2VjRqWXBabkFEWlVueW1SaVZScGVyYXNxQ3BUMlV2N18yUU5vVGJRX0thdzV4SURWYWxjU1RRZTNWeEpQQUg5X3pWTEp0S1ROb0txeEZYUWdIN19WNmhiMVcxUGUxdmc?oc=5",
-      "source": "TradingView",
-      "published": "Thu, 31 Dec 2026 09:13:12 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1220,29 +1220,56 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 31 Dec 2026 20:07:32 GMT",
-      "sentiment": "bearish",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 07:18:08 GMT",
+      "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "source": "Bloomberg",
+      "published": "Wed, 30 Dec 2026 22:16:28 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Update: Equities Fall on Last Day of 2026 as Oil Jumps",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-last-day-2026-215643824.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 21:56:43 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "In 2026, geopolitics took a front seat for investors",
-      "link": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html?.tsrc=rss",
+      "title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
+      "link": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/?.tsrc=rss",
       "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 19:31:55 +0000",
+      "published": "Thu, 31 Dec 2026 21:54:06 +0000",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-ends-2026-weekly-214503595.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 21:45:03 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "The stock market was supposed to soar in 2026. What went wrong?",
+      "link": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 21:29:49 +0000",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1251,33 +1278,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212454435.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 21:24:54 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "He Moves His $1.1 Million 401(k) to Cash at 62 After the S&P 500 Flashes a “Death Cross.” That Same Move Last Time Meant Walking Away From $333,000 in a Single Year",
-      "link": "https://247wallst.com/personal-finance/2026/12/31/he-moves-his-1-1-million-401k-to-cash-at-62-after-the-sp-500-flashes-a-death-cross-that-same-move-last-time-meant-walking-away-from-333000-in-a-single-year/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 21:02:07 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "How the Mag 7 became the Lag 7 in 2026",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 20:00:52 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
-      "link": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 19:42:31 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1292,20 +1292,20 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW5BdmhGUWRvd3U0X0cyNDhOZ0xud21rSlByT19zUi14VkZZSVcxOTlYMGlmeHFOWWNEVGRaLUp4MU9rcEF3UnhRZDJwOERmZDFkTW45YnFFUm14YnJMbU9vUFdlV3RTalM2UHBYUWJ6aGZWZVVYWEp0T18wZVpGM0diTTNEeDlTRnMtLUMxSDlhU0tEVjlNRQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 01:31:48 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
       "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb0otQWhmNVRWSHNZc1NBTzIzSXVoWkZaMlh1bnRMSnBzZGRiZm1ja19RZWRhZ2pSd001UGdvek1NNTJpVDR5aW9pM2Ziei1HVmtXcmJUMFEtcDlZNzVHMmo0Z2FSNUNoR2xhZUp1bldFbTkyTFNkM0c2enlFdDNmd3FKcm5YSGxUbUlraVVLeW9jTU84dFRSZjZUVmM0SVFTQklpLXFVVWtWdFJyX3NWd1d5N1RkQXhCOTNOQVRBUHp3X2R6MWF1MlJmdkFpVXFobXBWT2xQU0l2alkwU3NhWXdaTWFkZVhZT280QjlKRDVTQQ?oc=5",
       "source": "Stocktwits",
       "published": "Thu, 31 Dec 2026 05:09:00 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVU1nZnd1dTR1UVhldFJsaTJDNTJIanJjazkwbXVzTHE3ZlFZVkNyTjR0b1FVRVhpeGdyS1ZGZFNnT09SSmtzZzlpeEx4ZVRvTXJJU3N0akVhazdVelkzQ2c4N3A3amJCNGU5QlVheHBzbnI5NzJsU0xINkttSWVCcEhIUEszN0RHSnAtREZ4ZzIyU0tRRVl1VFBnc1h3V19SSG1mRXItY21fdVVfMzNYZUdqeVZra0lWTDNJQjlPQXc3RVFRemUxc2RNa0Fxc0VRQVRfckEtNjFhV211OUUwME9UMHBGVm5ua0VxcWVnUmxKU1JfZjl2aTFSUQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Thu, 31 Dec 2026 16:02:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     }
   ],
