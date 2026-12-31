@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T05:51:06Z",
-  "updatedAtHkt": "2026-12-31 13:51 HKT",
+  "updatedAtUtc": "2026-12-31T07:00:31Z",
+  "updatedAtHkt": "2026-12-31 15:00 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-31 00:51 EST"
+    "etTime": "2026-12-31 02:00 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -146,11 +146,11 @@
       "prevClose": 15.55,
       "changePct": 8.17,
       "change5dPct": -3.05,
-      "dayHigh": 0.0,
-      "dayLow": 0.0,
+      "dayHigh": 17.51,
+      "dayLow": 15.34,
       "sma20": 19.9,
       "rsi14": 41.8,
-      "atr14": 3.69,
+      "atr14": 2.74,
       "volRatio": 1.0,
       "trend": "偏弱整理"
     },
@@ -1093,6 +1093,15 @@
       "urgent": true
     },
     {
+      "category": "政治 & 外交",
+      "title": "Cuba strikes and a China chip export ban are threatening to crush the year-end rally - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbjdEd2Q2WnZWUEJEYTZfOGp4RUFHX242Y25pNmo4TDI3NVdCeW55bDJmMHYwV2VhbnRFdHc5Zzl1V1lOeEVnSjRuV2hKZ0hmazI0MWhrWVZoLWNvWHZTTktNaE1oQ0F0dmtSOGZkWnYzcnVsR0tpZlB6QnRXa1RXbFVXOGd2OW1CT2JocUgyTmRRWFhITWRSQnBBVGxjcVByenQxdUFKRlNvUGlKX1AyYkhjbFltMGUxc0dudFhUWlVmVG9fdF9ocDZSeUlnS29OdUVTSkdBTXk?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 13:59:37 GMT",
+      "sentiment": "bullish",
+      "urgent": true
+    },
+    {
       "category": "AI & 晶片",
       "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSE9uMk5sV1pFZE5TXzV3RTJadm5BYXVjZ2ZXT3ZHbEphblBFZ1NHeEFrdTNCYTN4aVk3TjYyUEJVeFVEOFZEOWw0RmVFYTRjOVpEblpLNFhscktLWVV6aVJVVy01YkR4WlVvY0lNemhJQkJuVHNqcU14X1ExdjBFNXdPSEpIR1k3UmF0RzlHd2VSaHhob1lNVnROUF8zZlYwY3BsMnhlU0tHUFQtOTlrMGxTamxFZw?oc=5",
@@ -1121,20 +1130,20 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdl9leF9aSlpxcTE5MXRQOEFWX3RXZGktUnplVFN6MThHbW1BM3hINzJHVU1wc0FuMURrT0UtMVFkWndGVzNHTjB4X193QUp5dVVodDRRS3ZHRTFVMWNtN092QmhYMnJvZUxxNHZqTFhIaVFXTEVIX1NnaldfOE42R253SFBmdHI4TmhjdXBJRm1VNUV5SVBQdC1MUmRDOTNnT0Y2WTVNM29RVE5KclZrZXU3X0Y0NXZmcVdqYzlSbE44SHFrZjNKOThRT3RDb3pZX25oWU1Za2JyeWdWaktPTXF4c00zYU1IcjZrd1J0RXhIdUk0VEFYRTR0QURfcmpZNjdJZ1ZvS1c3N3FybFhmSA?oc=5",
-      "source": "TradingView",
-      "published": "Thu, 31 Dec 2026 04:17:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
       "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
       "source": "Investor's Business Daily",
       "published": "Wed, 30 Dec 2026 20:34:00 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdl9leF9aSlpxcTE5MXRQOEFWX3RXZGktUnplVFN6MThHbW1BM3hINzJHVU1wc0FuMURrT0UtMVFkWndGVzNHTjB4X193QUp5dVVodDRRS3ZHRTFVMWNtN092QmhYMnJvZUxxNHZqTFhIaVFXTEVIX1NnaldfOE42R253SFBmdHI4TmhjdXBJRm1VNUV5SVBQdC1MUmRDOTNnT0Y2WTVNM29RVE5KclZrZXU3X0Y0NXZmcVdqYzlSbE44SHFrZjNKOThRT3RDb3pZX25oWU1Za2JyeWdWaktPTXF4c00zYU1IcjZrd1J0RXhIdUk0VEFYRTR0QURfcmpZNjdJZ1ZvS1c3N3FybFhmSA?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 04:17:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1202,19 +1211,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Asian stocks sink as Trump to allow US chip bill to become law - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Mon, 28 Dec 2026 02:45:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stock market sinks after U.S. airstrikes against Cuba - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-      "source": "CBS News",
-      "published": "Mon, 28 Dec 2026 13:50:00 GMT",
+      "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’ - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmF3NUFkMmFmUFcyQkFXQlFJYWZRcWp4TURISUM4U25VMlAyQTEwYU9EODNjT29BVzRMRlFjOUw3OW45UkFrSjdhM1dIYUc4MlAxZGd0OXJnRTA2RmpaYjdWWnFOTEN4MFBTNUxveHlPajZQS3FQamhIY0RiRDVyMHJvOFdJVUxIeTg1LWJlQWdaR2pEdkZsSXpaSjBJVE9uWjlzeWt0VVdCWlJM?oc=5",
+      "source": "The Independent",
+      "published": "Tue, 29 Dec 2026 22:16:00 GMT",
       "sentiment": "bullish",
       "urgent": false
     },
@@ -1274,7 +1274,7 @@
     },
     {
       "category": "美股大市",
-      "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+      "title": "U.S. stock futures tick down after Wall Street’s third straight decline",
       "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 01:02:19 +0000",
@@ -1339,77 +1339,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局放鷹夾擊地緣張力，VIX急彈大市全面回吐",
-    "summary": "美股今日面臨多重利淡夾擊，聯儲局最新會議紀要顯示官員對通脹死灰復燃高度警惕，甚至不排除更大幅度加息，打擊市場對息口見頂嘅預期；加上美國對古巴進行軍事打擊及地緣政治緊張，拖累S&P 500同Nasdaq等大市ETF全面走弱。恐慌指數 VIX 急升超過8%迫近17水平，資金傾向避險，Crypto相關板塊及細價股沽壓顯著，短期操作宜保持克制。",
+    "headline": "聯儲局釋放鷹派信號疊加地緣政治緊張，VIX急升拖累美股回吐",
+    "summary": "聯儲局最新會議紀要顯示官員憂慮通脹並暗示未來可能加息甚至採取更激進步伐，加上古巴軍事打擊及中國晶片出口管制等外部地緣壓力，打擊年結前投資情緒。恐慌指數VIX急升逾8%至16.82，大市ETF如SPY、QQQ普遍收跌，小型股IWM跌幅擴大。資金避險情緒升溫，科技股與加密貨幣相關股份受壓，短線操作宜保持防守並關注VIX變化與Support水平。",
     "keyDrivers": [
-      "聯儲局最新會議紀要顯示通脹憂慮升溫，市場憂慮未來進一步甚至更大幅度加息",
-      "美國對古巴發動空襲及地緣政治摩擦升溫，引發避險情緒急升",
-      "VIX恐慌指數急彈 +8.17% 至 16.82，市場短線沽壓與波動性明顯擴大"
+      "聯儲局12月會議紀要暗示通脹頑強，官員傾向未來繼續加息甚至考慮更激進步伐",
+      "地緣政治風險升溫，古巴軍事打擊與中國晶片出口管制引發市場對供應鏈與環球貿易憂慮",
+      "恐慌指數 VIX 急升 +8.17% 至 16.82，市場風險偏好轉弱，資金暫時撤出高估值資產"
     ],
     "sectorHighlights": [
-      "最強板塊：航太與國防板塊（如LMT升1.11%），受地緣政治緊張與國防需求支撐",
-      "最弱板塊：Crypto相關板塊（如MARA跌5.70%、COIN跌3.22%）及細價高風險股份，受整體風險偏好降溫拖累",
-      "其他值得留意輪動：大型科網股（Mag 7）普遍回調，資金由高估值AI晶片股向防守性板塊或能源板塊分散"
+      "航太與國防板塊相對抗跌（如 LMT 升 1.11%），受地緣政治緊張刺激避險需求",
+      "小型股及 Crypto 相關板塊領跌（如 IWM 跌 1.55%、MARA 跌 5.70%），風險胃納收縮",
+      "AI / 晶片板塊個別發展，部分前期強勢股份（如 CRWV、ARM）出現回吐修正"
     ],
     "shortTermSetups": [
       {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "category": "大市 ETF",
+        "direction": "HEDGE",
+        "confidence": "中高",
+        "entryZone": "$725.00 - $729.61",
+        "topProfit": "$745.00",
+        "stopLoss": "$718.00",
+        "riskReward": "1 : 2.2",
+        "timeframe": "1-5 個交易日",
+        "thesis": "大市受VIX急升及聯儲局鷹派紀要打壓，短線面臨回測SMA20（721.26）壓力，適合利用SPY作短期對沖或回調部署。",
+        "invalidation": "若重新強勢收復 $735 阻力並VIX回落，此對沖邏輯失效"
+      },
+      {
         "symbol": "LMT",
-        "name": "洛歇馬丁",
+        "name": "Lockheed Martin",
         "category": "航太 / 衛星",
         "direction": "LONG",
-        "confidence": "中高",
+        "confidence": "中",
         "entryZone": "$625.00 - $634.31",
-        "topProfit": "$658.00",
-        "stopLoss": "$618.00",
-        "riskReward": "1 : 2.1",
+        "topProfit": "$660.00",
+        "stopLoss": "$610.00",
+        "riskReward": "1 : 1.9",
         "timeframe": "1-5 個交易日",
-        "thesis": "地緣政治事件刺激國防需求，LMT逆市造好，站穩SMA20之上，RSI處於56.1健康區域，具備短線避險資金流入優勢。",
-        "invalidation": "若跌破SMA20約$612.98則轉弱"
+        "thesis": "受地緣政治緊張與古巴軍事事件影響，傳統國防軍工股資金流入，LMT逆市造好，RSI處於56.1健康水平。",
+        "invalidation": "若失守SMA20（612.98）支撐則主動止損"
       },
       {
-        "symbol": "TLT",
-        "name": "20年期以上美國國債 ETF",
-        "category": "大市 ETF",
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "category": "AI / 晶片",
         "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$78.50 - $79.17",
-        "topProfit": "$81.20",
-        "stopLoss": "$78.00",
-        "riskReward": "1 : 2.3",
+        "entryZone": "$51.00 - $53.82",
+        "topProfit": "$60.00",
+        "stopLoss": "$47.50",
+        "riskReward": "1 : 1.9",
         "timeframe": "3-7 個交易日",
-        "thesis": "聯儲局鷹派紀要令債市受壓，但VIX抽升或觸發部分避險長債買盤，RSI處於31.7超賣邊緣，可留意超跌反彈機會。",
-        "invalidation": "若通脹預期升溫導致債息持續飆升、TLT跌穿$78"
+        "thesis": "單日隨大市回調4.68%，但處於5日及20日均線（49.97）上方，屬於高增長AI概念股的技術性回測，可觀察在Support區的承接力。",
+        "invalidation": "若跌穿 $47.50 或量比持續低迷，顯示買盤不足"
       },
       {
-        "symbol": "XLE",
-        "name": "能源板塊 ETF",
-        "category": "其他板塊",
+        "symbol": "XLV",
+        "name": "Health Care Select Sector SPDR Fund",
+        "category": "醫療 / 生科",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$61.80 - $62.67",
-        "topProfit": "$64.50",
-        "stopLoss": "$60.50",
-        "riskReward": "1 : 1.9",
-        "timeframe": "2-5 個交易日",
-        "thesis": "地緣政治危機（古巴衝突）推升市場對資源與能源供應風險嘅關注，能源板塊抗跌力強並守住SMA20之上。",
-        "invalidation": "若失守SMA20 $60.88則破位"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "輝達",
-        "category": "Mag 7",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$133.00 - $136.67",
-        "topProfit": "$145.00",
-        "stopLoss": "$128.00",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-5 個交易日",
-        "thesis": "隨大市回吐，NVDA短線跌近SMA20（$135.53），但5日表現相對硬淨，可觀望於Support區附近有冇吸納盤承接。",
-        "invalidation": "若帶量跌穿$128關鍵支持位"
+        "entryZone": "$179.50 - $180.70",
+        "topProfit": "$185.00",
+        "stopLoss": "$177.00",
+        "riskReward": "1 : 1.8",
+        "timeframe": "3-10 個交易日",
+        "thesis": "大市回調之際，資金轉入防守性板塊。醫療ETF XLV緊守SMA20（180.19）附近，具備防禦配置價值。",
+        "invalidation": "若跌破ATR14界定之止損價 $177.00"
       }
     ],
-    "riskWatch": "須高度警惕聯儲局持續放鷹對流動性嘅收緊壓力，以及地緣政治衝突（如古巴事件及中美科技限制）進一步發酵導致VIX突破20引發程式化拋售。",
+    "riskWatch": "需高度警惕聯儲局持續釋放的鷹派加息預期，以及地緣政治（如古巴及中國出口管制）會否進一步擴大，導致VIX維持高位並引發程式盤拋售。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
