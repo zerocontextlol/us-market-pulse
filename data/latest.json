@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T13:27:48Z",
-  "updatedAtHkt": "2026-12-31 21:27 HKT",
+  "updatedAtUtc": "2026-12-31T13:57:28Z",
+  "updatedAtHkt": "2026-12-31 21:57 HKT",
   "mode": "daily",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2026-12-31 08:27 EST"
+    "etTime": "2026-12-31 08:57 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -142,14 +142,14 @@
       "type": "Index",
       "categoryId": "macro",
       "categoryName": "大市 ETF",
-      "price": 18.02,
+      "price": 17.88,
       "prevClose": 16.82,
-      "changePct": 7.13,
-      "change5dPct": 14.92,
+      "changePct": 6.3,
+      "change5dPct": 14.03,
       "dayHigh": 18.09,
       "dayLow": 17.54,
       "sma20": 19.88,
-      "rsi14": 29.1,
+      "rsi14": 28.6,
       "atr14": 2.36,
       "volRatio": 1.0,
       "trend": "超賣反彈區"
@@ -1067,15 +1067,6 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
-      "source": "The Guardian",
-      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
       "source": "Reuters",
@@ -1093,11 +1084,38 @@
       "urgent": true
     },
     {
+      "category": "Fed & 息率",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 10:34:08 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
       "category": "政治 & 外交",
       "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
       "source": "Fortune",
       "published": "Thu, 31 Dec 2026 10:57:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHplTGZFdnJkcW1sWXo3cVRUV2p4ejRVeERCcEZmQnkyRDMzMXlaWEJzTEE2NXBtakYyakEyQmNZa004bEhuazJJb3FOVnhleWpCX0hrSDRhQnJkNmRudEFkTWd0SzMxTTQzcUtibG52RTJ3dVhoMDBLWkFRNzVlc1BmVmQ2czQ1eENSUjZESUxOUGZ1Ums0OHQwZFRNT1NCblN1RkJSYXJCZ0hsZ1J6cXo0YjJqMlQySkFUN2xXRQ?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 31 Dec 2026 09:03:30 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1202,37 +1220,28 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-      "source": "Bloomberg",
-      "published": "Thu, 31 Dec 2026 12:44:18 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 11:01:14 GMT",
+      "title": "Asian stocks sink as Trump to allow US chip bill to become law - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 02:45:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’ - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmF3NUFkMmFmUFcyQkFXQlFJYWZRcWp4TURISUM4U25VMlAyQTEwYU9EODNjT29BVzRMRlFjOUw3OW45UkFrSjdhM1dIYUc4MlAxZGd0OXJnRTA2RmpaYjdWWnFOTEN4MFBTNUxveHlPajZQS3FQamhIY0RiRDVyMHJvOFdJVUxIeTg1LWJlQWdaR2pEdkZsSXpaSjBJVE9uWjlzeWt0VVdCWlJM?oc=5",
-      "source": "The Independent",
-      "published": "Tue, 29 Dec 2026 22:16:00 GMT",
-      "sentiment": "bullish",
+      "title": "Markets shrug off U.S. strike on Cuba - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRzQ1dTN2eDJmamhWSndLY0ZPWi1nOTZQaXdCMnk4S3BUZWJibUE1QngxS0dtai10Tk1QZFQ4TkRhUTB5SEo3R1pzUHlCU3BIa2xEeUxfR25iem1VMkxxTlY4b1pDQ2pUcWJsODAzeFJ0ejlhOFdr0gF8QVVfeXFMTTFOOWtZZVlmVWdHS19CdFlDMWpFNUVRdVlXVktqYWlCZF96aHpXWUYxaWxkdzhkVnQ3cTg5d1ZqNXFPdENXS3pBc0FPMGxtVzhwQ0p6VnBlTnl2SWxlNThFTVFDeUh6dXJ6c1FWLUtmTTJIZjFzNmJZRVpQYg?oc=5",
+      "source": "CNBC",
+      "published": "Tue, 29 Dec 2026 11:05:10 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "Asian stocks sink as Trump to allow US chip bill to become law - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Mon, 28 Dec 2026 02:45:00 GMT",
+      "category": "美股大市",
+      "title": "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+      "link": "https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 13:56:17 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1247,46 +1256,28 @@
     },
     {
       "category": "美股大市",
+      "title": "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers",
+      "link": "https://finance.yahoo.com/economy/policy/articles/investors-urged-beyond-ai-trade-134523551.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 13:45:23 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "BTIG Strategist Jonathan Krinsky Expects S&P 500 to Decline Towards 6,600 Before Establishing a Market Bottom",
+      "link": "https://investorshub.advfn.com/market-news/article/42284/btig-strategist-jonathan-krinsky-expects-sp-500-to-decline-towards-6600-before-establishing-a-market-bottom?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Thu, 31 Dec 2026 13:26:58 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130752277.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 13:07:52 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Breakfast News: What to Expect in 2027",
-      "link": "https://www.fool.com/investing/breakfast-news/2026/12/31/breakfast-news/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 12:50:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Why Has Target Stock Gone Up So Much?",
-      "link": "https://www.trefis.com/stock/tgt/articles/640670/why-has-target-stock-gone-up-so-much/2026-12-31?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 12:20:22 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "6 Top-Performing ETFs of December",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/6-top-performing-etfs-december-120000216.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 12:00:00 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "航太 & 衛星",
-      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW5BdmhGUWRvd3U0X0cyNDhOZ0xud21rSlByT19zUi14VkZZSVcxOTlYMGlmeHFOWWNEVGRaLUp4MU9rcEF3UnhRZDJwOERmZDFkTW45YnFFUm14YnJMbU9vUFdlV3RTalM2UHBYUWJ6aGZWZVVYWEp0T18wZVpGM0diTTNEeDlTRnMtLUMxSDlhU0tEVjlNRQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 01:21:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1301,11 +1292,20 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVGNOMkhneFZZRXM4dUtwc2ZuZHBVdlFtVFpmSDhoX2cyeFVmZ1JhV1p3TmE2SjFaR2E5b2sxWDFoa2tRRTdLODdTQVppQ0hxS185cHAtbXR1R1Z5ZjlyMkltMUxsNGRzZWhKLXNNMklxa0NSQW1WWWJMNzNVMkw3LVVOcUpEU19DekNpV1lwdFdnZjZnWXRjXzB1RFgteVphamJfcjd1Z0JzQ29zUUFrbl8zdlZ4QkF3bFJSa3FhN0dLTlVxOW9TRy1YWXZsSkM0RmswaWJ3aXdraFpfRDJSVVc0U2hsbFVkbnJET0E1TEpRRVRjTk9DLXZXRmxReEVZ?oc=5",
-      "source": "The Globe and Mail",
-      "published": "Thu, 31 Dec 2026 12:21:34 GMT",
-      "sentiment": "neutral",
+      "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb0otQWhmNVRWSHNZc1NBTzIzSXVoWkZaMlh1bnRMSnBzZGRiZm1ja19RZWRhZ2pSd001UGdvek1NNTJpVDR5aW9pM2Ziei1HVmtXcmJUMFEtcDlZNzVHMmo0Z2FSNUNoR2xhZUp1bldFbTkyTFNkM0c2enlFdDNmd3FKcm5YSGxUbUlraVVLeW9jTU84dFRSZjZUVmM0SVFTQklpLXFVVWtWdFJyX3NWd1d5N1RkQXhCOTNOQVRBUHp3X2R6MWF1MlJmdkFpVXFobXBWT2xQU0l2alkwU3NhWXdaTWFkZVhZT280QjlKRDVTQQ?oc=5",
+      "source": "Stocktwits",
+      "published": "Thu, 31 Dec 2026 05:09:00 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVWhVTWxLV011RDBYOGQtWlVvUXcwd3BmSzJGc3JGTWZMWGNreGxnZmtaRERVdURrMW5yVC14czFOQ19hRHYwYTY4WDVqMEhydTRXQ2NQOERTZF81OVFBREs0MkN1S0VJSEtSbGItV0VDSHdxUlFfMTJzQktyd1NDek1ERFVUdDZ6R3NhUVJETEtFMmJBM0NNNEI5cjFXMG1uU0ZLRzctMlZjVjNpRzNYeXl6VmdQeGEwc3RaN0hCLUJDajBSVjZDZWtHV1llY19RVm1KaE9oZ1dKV3ZtazRZQ3hQcERUZnN5TExETUVwR0hlaDNwS1loaHhaU3NkY2NWYVNv?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 05:09:22 GMT",
+      "sentiment": "bullish",
       "urgent": false
     }
   ],
