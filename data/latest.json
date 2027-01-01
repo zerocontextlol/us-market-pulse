@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-31T23:32:05Z",
-  "updatedAtHkt": "2027-01-01 07:32 HKT",
+  "updatedAtUtc": "2027-01-01T00:54:54Z",
+  "updatedAtHkt": "2027-01-01 08:54 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2026-12-31 18:32 EST"
+    "etTime": "2026-12-31 19:54 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -183,7 +183,7 @@
       "changePct": -1.05,
       "change5dPct": -0.63,
       "dayHigh": 462.6,
-      "dayLow": 452.99,
+      "dayLow": 452.97,
       "sma20": 452.28,
       "rsi14": 60.7,
       "atr14": 10.23,
@@ -237,7 +237,7 @@
       "changePct": -0.28,
       "change5dPct": -2.82,
       "dayHigh": 281.88,
-      "dayLow": 277.95,
+      "dayLow": 277.96,
       "sma20": 281.57,
       "rsi14": 58.8,
       "atr14": 7.37,
@@ -363,7 +363,7 @@
       "changePct": -1.74,
       "change5dPct": -3.2,
       "dayHigh": 391.85,
-      "dayLow": 385.26,
+      "dayLow": 385.25,
       "sma20": 363.7,
       "rsi14": 75.1,
       "atr14": 15.36,
@@ -669,7 +669,7 @@
       "changePct": -0.41,
       "change5dPct": -3.26,
       "dayHigh": 152.97,
-      "dayLow": 150.5,
+      "dayLow": 150.48,
       "sma20": 157.53,
       "rsi14": 38.1,
       "atr14": 3.08,
@@ -1059,7 +1059,7 @@
     {
       "category": "Fed & 息率",
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wTw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
       "source": "CNBC",
       "published": "Wed, 30 Dec 2026 19:12:29 GMT",
       "sentiment": "bearish",
@@ -1085,12 +1085,21 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-      "source": "Mining.com",
-      "published": "Thu, 31 Dec 2026 15:42:29 GMT",
-      "sentiment": "neutral",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Thu, 31 Dec 2026 23:56:11 GMT",
+      "sentiment": "bearish",
       "urgent": true
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2w2NVBtd0JlQ1BLMGl6czZhLTBsZW5CR2xxeExjNWMwcmMzbFZ2VFRFZkh2ZHlWanlYTlZ0RUZydUxZajF6c0pqQkdiM0NORWh3cExjNjFwM1NmcW55a1dBbGFVQVdWcHZTU3hCZ0RYeGQ4YjZGcC0xRm1vcXRRUnBCSFJDd2RqR0pVZU1zTHVRYXhM?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 18:28:33 GMT",
+      "sentiment": "neutral",
+      "urgent": false
     },
     {
       "category": "AI & 晶片",
@@ -1099,15 +1108,6 @@
       "source": "24/7 Wall St.",
       "published": "Thu, 31 Dec 2026 17:54:00 GMT",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 02:11:00 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1130,10 +1130,10 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3ZhcXBFX083S2lQQmg2YnVZRXJ0NVZ0VmdOZWdqZEpSMktpbmhPenQ4aWNrM3JNT0pzaTlHTnJrU1dwQUxHMXZRM1ZEYUhkV1IyRkZJU3Z4T1RoekRrX18wOVY5UHg2aEFONFdSelMzU0xJaW9jUFVVZ1NYOWlweXV0czBiM1ItZFhVS0xlYmtYS1dubE13OW5XejRFaEY4OVN4cHhfNmt6X043Q3A5bjI1RWJ3R3dvMU5rLTdiSmFoVUlWTEJUWm1yUkc3Vzg?oc=5",
-      "source": "Barchart.com",
-      "published": "Thu, 31 Dec 2026 18:28:33 GMT",
+      "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHRTQk5CWWJDZ3ZtQWFVM09hWEFNVDVpY1ZtVENSa2NQSkVkWXpFSjh1cnZmNVB4YnV4SmVzdHkyNjd5TURqcHFzRDVrVUdPS2JTdGFLZ05YODhOaHBNZEE5amNuNTdOSGxnUXc3clUyYUpqVTZWOEpnQlVKc1lXaV92b3R3RnhQQnl2eVlLNS0yY0JZckxILTdlN1BaMFlXQjE4YmdKeUtsX29Ta2RNMk1kZl9ETHFCaGFtbnRCQXFmSG1GQ0xkQk41a3lVWXMxamtpRGs3emJDb0U?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 30 Dec 2026 14:31:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1184,6 +1184,15 @@
     },
     {
       "category": "Fed & 息率",
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 30 Dec 2026 19:54:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
       "source": "CBS News",
@@ -1192,11 +1201,11 @@
       "urgent": false
     },
     {
-      "category": "Fed & 息率",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 30 Dec 2026 19:54:00 GMT",
+      "category": "政治 & 外交",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1207,15 +1216,6 @@
       "source": "Bloomberg",
       "published": "Thu, 31 Dec 2026 21:31:26 GMT",
       "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1256,8 +1256,8 @@
     },
     {
       "category": "美股大市",
-      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
+      "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 22:15:04 +0000",
       "sentiment": "neutral",
@@ -1265,8 +1265,8 @@
     },
     {
       "category": "美股大市",
-      "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 22:15:04 +0000",
       "sentiment": "neutral",
@@ -1301,11 +1301,11 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW5BdmhGUWRvd3U0X0cyNDhOZ0xud21rSlByT19zUi14VkZZSVcxOTlYMGlmeHFOWWNEVGRaLUp4MU9rcEF3UnhRZDJwOERmZDFkTW45YnFFUm14YnJMbU9vUFdlV3RTalM2UHBYUWJ6aGZWZVVYWEp0T18wZVpGM0diTTNEeDlTRnMtLUMxSDlhU0tEVjlNRQ?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 01:31:48 GMT",
-      "sentiment": "neutral",
+      "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPb0otQWhmNVRWSHNZc1NBTzIzSXVoWkZaMlh1bnRMSnBzZGRiZm1ja19RZWRhZ2pSd001UGdvek1NNTJpVDR5aW9pM2Ziei1HVmtXcmJUMFEtcDlZNzVHMmo0Z2FSNUNoR2xhZUp1bldFbTkyTFNkM0c2enlFdDNmd3FKcm5YSGxUbUlraVVLeW9jTU84dFRSZjZUVmM0SVFTQklpLXFVVWtWdFJyX3NWd1d5N1RkQXhCOTNOQVRBUHp3X2R6MWF1MlJmdkFpVXFobXBWT2xQU0l2alkwU3NhWXdaTWFkZVhZT280QjlKRDVTQQ?oc=5",
+      "source": "Stocktwits",
+      "published": "Thu, 31 Dec 2026 05:09:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     }
   ],
@@ -1334,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局暗示加息及地緣能源衝擊，美股承壓VIX顯著彈升",
-    "summary": "今日美股盤後受多重利淡夾擊，FOMC會議紀要顯示官員憂慮通脹停滯並對進一步加息持開放態度；疊加中東局勢引發能源與銅價飆升，重新燃點通脹憂慮。大市全面回落，SPY跌0.85%，QQQ跌1.06%，VIX扯高逾5%至17.69。資金避險情緒升溫，債市受壓，而Crypto與部分商品相關板塊表現分化，整體短線操作難度增加，需嚴控風險。",
+    "headline": "中東地緣政治緊張與Fed鷹派會議紀錄夾擊，美股盤後承壓震盪。",
+    "summary": "今日美股大市普遍回調，SPY跌0.85%、QQQ跌1.06%，主要受FOMC會議紀錄顯示Fed官員擔憂通脹停滯並開口預期加息打擊。疊加伊朗戰爭引發能源衝擊與新關稅憂慮，VIX急彈逾5%至17.69，TLT重挫1.74%，資金湧入避險。板塊方面，避險情緒令防守板塊相對抗跌，而地緣政治及通脹憂慮加劇市場波動，短線操作須嚴控倉位。",
     "keyDrivers": [
-      "聯儲局12月會議紀要顯示通脹擔憂加劇，市場憂慮未來有更多rate hikes",
-      "中東局勢與伊朗戰爭引發能源價格震盪，推高CPI及通脹預期",
-      "川普對精煉金屬徵收關稅致紐約銅價急升，加深成本壓力"
+      "FOMC會議紀錄顯示Fed官員對未來加息持開放態度，市場對利率路徑轉趨鷹派",
+      "伊朗戰爭引發能源及油價震撼，重燃通脹憂慮並推升債息",
+      "年底地緣政治與新關稅風險升溫，市場VIX波動率指數跳升，風險胃納收縮"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：Crypto相關（如 IBIT +2.05%, MSTR +2.69%）在市場動盪中展現抗跌及獨立反彈走勢，資金短線流入追逐升幅。",
-      "最弱板塊與原因：AI / 晶片股整體受壓（如 ANT -5.65%, MU -2.61%），高估值科技股回吐壓力顯著。",
-      "其他值得留意輪動：防守型與能源板塊受地緣政治及通脹避險情緒支持，表現相對大市硬淨。"
+      "最強板塊與原因：能源類（XLE）逆勢微升，受伊朗戰爭油價飆升及通脹避險需求支撐",
+      "最弱板塊與原因：AI/晶片板塊（如SMH、SOXX）及航太衛星（ITA）受回吐與地緣情緒拖累走弱",
+      "其他值得留意輪動：Crypto相關（IBIT、MSTR）逆市造好，抗跌力強但波動依然顯著"
     ],
     "shortTermSetups": [
       {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
-        "category": "Crypto 相關",
+        "symbol": "GLD",
+        "name": "黃金ETF",
+        "category": "大市 ETF",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.50",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.1",
+        "entryZone": "$325.00 - $327.00",
+        "topProfit": "$338.00",
+        "stopLoss": "$321.00",
+        "riskReward": "1 : 2.75",
         "timeframe": "1-5 個交易日",
-        "thesis": "企穩於SMA20之上，近期錄得資金流入並於大市回調時展現逆市抗跌力，短線有望挑戰上方阻力。",
-        "invalidation": "若跌穿 $26.20 或失守近期支持位則勢頭失效。"
+        "thesis": "地緣政治局勢緊張（伊朗衝擊）加劇通脹及避險需求，黃金ETF（GLD）逆市走強，技術面具進一步上攻動能。",
+        "invalidation": "若失守 $321.00 支撐則避險邏輯暫時失效"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "category": "AI / 晶片",
+        "symbol": "IBIT",
+        "name": "比特幣ETF",
+        "category": "Crypto 相關",
         "direction": "WATCH",
         "confidence": "中",
-        "entryZone": "$138.00 - $144.70",
-        "topProfit": "$158.00",
-        "stopLoss": "$132.00",
-        "riskReward": "1 : 2.2",
+        "entryZone": "$27.20 - $27.80",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.10",
+        "riskReward": "1 : 2.29",
         "timeframe": "3-7 個交易日",
-        "thesis": "單日急跌逾5%後靠近SMA20（$135.56）附近尋求Support，基本面獲得企業AI增長支持，適合觀察超賣反彈機會。",
-        "invalidation": "若帶量失守SMA20或跌穿 $132.00 需暫停部署。"
+        "thesis": "盡管大市受壓，IBIT單日逆市波動 +2.05%，站穩 SMA20 ($26.87) 之上，顯示資金在強勢洗盤後伺機流入。",
+        "invalidation": "跌穿 SMA20 ($26.87) 或跌破 $26.10 止損價"
       },
       {
         "symbol": "LMT",
-        "name": "Lockheed Martin",
+        "name": "洛歇馬丁",
         "category": "航太 / 衛星",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$620.00 - $628.87",
-        "topProfit": "$655.00",
-        "stopLoss": "$605.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "3-10 個交易日",
-        "thesis": "地緣政治緊張（伊朗戰事及中東局勢）推動資金流入國防軍工板塊，股價守穩SMA20上方，具備良好防守屬性。",
-        "invalidation": "若跌穿 $605.00 或 SMA20 走勢轉弱則策略失效。"
+        "entryZone": "$624.00 - $629.00",
+        "topProfit": "$650.00",
+        "stopLoss": "$612.00",
+        "riskReward": "1 : 1.75",
+        "timeframe": "1-5 個交易日",
+        "thesis": "受中東地緣政治與潛在衝突新聞推動，傳統國防軍工龍頭LMT抗跌力強，企穩於SMA20 ($614.09) 上方，短線有望受惠防守資金流入。",
+        "invalidation": "若跌穿 $612.00 則轉弱"
       },
       {
-        "symbol": "GLD",
-        "name": "SPDR Gold Shares",
-        "category": "大市 ETF",
+        "symbol": "XLE",
+        "name": "能源ETF",
+        "category": "其他板塊",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$324.00 - $326.88",
-        "topProfit": "$338.00",
-        "stopLoss": "$319.00",
-        "riskReward": "1 : 2.2",
+        "confidence": "中高",
+        "entryZone": "$62.00 - $62.70",
+        "topProfit": "$65.50",
+        "stopLoss": "$60.80",
+        "riskReward": "1 : 2.33",
         "timeframe": "2-5 個交易日",
-        "thesis": "通脹預期升溫及地緣政治風險令資金湧入黃金避險，RSI回暖，短線有望受惠宏觀避險需求。",
-        "invalidation": "若跌穿 $319.00 或通脹憂慮暫時降溫則止損。"
+        "thesis": "伊朗戰爭引發能源危機令油價與相關股份走高，XLE企穩SMA20 ($60.86) 並錄得5日正回報，成通脹環境下的資金避風港。",
+        "invalidation": "若失守 SMA20 支撐（$60.86）"
       }
     ],
-    "riskWatch": "需高度警惕聯儲局潛在加息路徑對債市及股市估值的壓抑，同時密切留意中東地緣局勢對油價及能源成本的進一步衝擊，VIX波動擴大時應嚴格執行止損。",
+    "riskWatch": "須高度警惕中東地緣衝突升級、原油價格進一步飆升引發的二次通脹風險，以及Fed官員鷹派言論對債息與高估值科技股帶來的持續拋壓。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

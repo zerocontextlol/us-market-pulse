@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T00:54:54Z",
+    "updatedAtHkt": "2027-01-01 08:54 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "中東地緣政治緊張與Fed鷹派會議紀錄夾擊，美股盤後承壓震盪。",
+    "summary": "今日美股大市普遍回調，SPY跌0.85%、QQQ跌1.06%，主要受FOMC會議紀錄顯示Fed官員擔憂通脹停滯並開口預期加息打擊。疊加伊朗戰爭引發能源衝擊與新關稅憂慮，VIX急彈逾5%至17.69，TLT重挫1.74%，資金湧入避險。板塊方面，避險情緒令防守板塊相對抗跌，而地緣政治及通脹憂慮加劇市場波動，短線操作須嚴控倉位。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "GLD",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2026-12-31T23:32:05Z",
     "updatedAtHkt": "2027-01-01 07:32 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.22,
     "qqqChangePct": -0.04,
     "topSetup": "SPCX",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T14:49:56Z",
-    "updatedAtHkt": "2026-12-29 22:49 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治升溫疊加聯儲局政策壓力，美股開市偏軟震盪",
-    "summary": "今日美股開市中，受美軍空襲古巴等地緣政治緊張局勢及中國監管憂慮影響，市場Risk-off情緒升溫，大市ETF如SPY、QQQ窄幅偏軟。宏觀面上，特朗普再度批評聯儲局並施壓減息，配合通脹與利率憂慮，令債市與金價受壓，TLT與GLD均錄得跌幅。雖然VIX恐慌指數仍處於15.57的相對溫和水平，但在板塊輪動下，資金在AI晶片與防守性板塊之間來回切換，短線操作宜保持警惕，嚴守Support與Resistance。",
-    "spyChangePct": -0.08,
-    "qqqChangePct": -0.1,
-    "topSetup": "ANT",
     "engine": "gemini"
   }
 ]
