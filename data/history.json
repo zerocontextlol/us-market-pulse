@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T15:46:18Z",
+    "updatedAtHkt": "2027-01-01 23:46 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局暗示或加息疊加伊朗戰局地緣風險，美股開市全線受壓",
+    "summary": "今日美股市況受多重宏觀壓力夾擊。FOMC會議紀要顯示官員擔憂通脹停滯，甚至對更大步伐嘅加息持開放態度，刺激TLT債市急挫、VIX飆升。同時，伊朗戰爭能源衝擊推高燃氣及油價，加上特朗普新關稅政策引發市場對地緣政治及貿易戰嘅憂慮。大市主要ETF如SPY、QQQ跌幅均超1%，資金避險情緒升溫，晶片及航太板塊普遍回調，投資者宜保持高度警惕並控制倉位。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T14:48:02Z",
     "updatedAtHkt": "2027-01-01 22:48 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T03:50:39Z",
-    "updatedAtHkt": "2026-12-30 11:50 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治升溫夾擊議息憂慮，美股窄幅偏軟多板塊調整",
-    "summary": "截至2026年12月29日休市，美股三大指數與科技股受地緣政治緊張（如美軍對古巴打擊及中美摩擦）及聯儲局可能加息的宏觀陰霾影響全面回軟。SPY收報736.27（跌0.31%），QQQ跌0.58%。VIX微升至15.55，避險情緒升溫。資金自高位AI晶片（如SOXX跌1.85%、MU跌4.54%）與Crypto相關標的（如MARA跌4.24%）流出，黃金GLD亦顯著回落。惟醫療生科板塊（如MRNA飆6.89%）逆市展現防守與短線動力。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
     "engine": "gemini"
   }
 ]
