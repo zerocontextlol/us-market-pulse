@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T18:06:03Z",
-  "updatedAtHkt": "2027-01-02 02:06 HKT",
+  "updatedAtUtc": "2027-01-01T19:03:25Z",
+  "updatedAtHkt": "2027-01-02 03:03 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2027-01-01 13:06 EST"
+    "etTime": "2027-01-01 14:03 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1067,15 +1067,6 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-      "source": "CNBC",
-      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
       "source": "The Guardian",
@@ -1084,12 +1075,21 @@
       "urgent": true
     },
     {
+      "category": "Fed & 息率",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
       "category": "政治 & 外交",
-      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-      "source": "Mining.com",
-      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
-      "sentiment": "neutral",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
+      "sentiment": "bearish",
       "urgent": true
     },
     {
@@ -1121,6 +1121,15 @@
     },
     {
       "category": "AI & 晶片",
+      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
+      "source": "BeInCrypto",
+      "published": "Fri, 01 Jan 2027 16:03:26 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "AI & 晶片",
       "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
       "source": "Nasdaq",
@@ -1135,15 +1144,6 @@
       "source": "The Motley Fool",
       "published": "Wed, 30 Dec 2026 14:31:01 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Wed, 30 Dec 2026 20:34:00 GMT",
-      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1238,6 +1238,24 @@
     },
     {
       "category": "美股大市",
+      "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+      "link": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 18:05:02 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+      "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 18:02:45 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
       "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
       "source": "美股大市",
@@ -1261,24 +1279,6 @@
       "source": "美股大市",
       "published": "Fri, 01 Jan 2027 15:50:02 +0000",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Why SentinelOne Stock Jumped This Week",
-      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 15:30:24 +0000",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-      "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 15:12:44 +0000",
-      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1334,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "通脹憂慮升溫疊加華府關稅干擾，美股開市全線受壓",
-    "summary": "今日美股開市中，大市普遍向下，SPY跌0.85%、QQQ跌1.06%，VIX扯高至17.69（+5.17%），反映市場避險情緒升溫。宏觀面上，交易員預期聯儲局（Fed）因通脹風險及進展停滯，可能於6月前加息三次，會議紀要亦顯示鷹派立場，打擊Santa Rally幻想。同時，華府對精煉金屬實施關稅及地緣政治緊張，進一步衝擊債市與風險資產。資金流向方面，防守及避險資產如GLD逆市上升，晶片及航太板塊則表現疲弱。",
+    "headline": "通脹憂慮升溫聯儲局轉鷹，地緣政治與關稅拖累美股全線回吐",
+    "summary": "美股盤中受壓，主要指數如 SPY、QQQ 錄得超過 1% 跌幅。聯儲局議息會議記錄顯示通脹進展停滯，市場憂慮 6 月前或加息三次，疊加中東局勢緊張（對伊朗動武憂慮）及新關稅陰霾，VIX 抽升逾 5% 至 17.69。長債 TLT 大跌 1.74%，資金湧向避險資產，防守及能源板塊相對抗跌，科技與晶片板塊則沽壓顯著。",
     "keyDrivers": [
-      "聯儲局議息會議紀要顯示通脹進展停滯，市場定價預期6月前有三次加息壓力",
-      "華府實施精煉金屬關稅及地緣政治風險升溫，打擊市場情緒並推高VIX",
-      "債息向上、TLT顯著回落（-1.74%），對高估值股份構成壓力"
+      "聯儲局官員暗示通脹升溫並對進一步加息持開放態度，市場定價 6 月前可能加息",
+      "地緣政治風險升溫（美對伊朗潛在打擊憂慮）及新銅關稅打擊市場情緒",
+      "VIX 波動率指數顯著上揚，債市遭拋售，TLT 跌至近期的 Support 邊緣"
     ],
     "sectorHighlights": [
-      "最強板塊：黃金/貴金屬（GLD +1.44%）受避險資金追捧逆市走強",
-      "最弱板塊：AI / 晶片板塊（如 MU -2.61%、ANT -5.65%）沽壓顯著，受科技股回調拖累",
-      "其他輪動：Crypto相關ETF（IBIT）及能源板塊表現相對具防守及波動性"
+      "XLE（能源板塊）逆市靠穩，受惠於油價因地緣政治風險跳升",
+      "AI / 晶片板塊領跌，SMH、SOXX 及 ANT（受私隱醜聞及回吐影響大跌 5.65%）成重災區",
+      "Crypto 相關 ETF 如 IBIT 及 MSTR 逆市錄得反彈，顯示加密貨幣情緒獨立於傳統美股"
     ],
     "shortTermSetups": [
       {
         "symbol": "IBIT",
-        "name": "IBIT",
+        "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$27.20 - $27.80",
         "topProfit": "$30.50",
         "stopLoss": "$26.20",
-        "riskReward": "1 : 2.1",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短期逆市抗跌並錄得資金流入，突破SMA20（$26.87）後買盤動力仍在，技術上有望挑戰上方阻力。",
-        "invalidation": "若跌穿 $26.20 支撐則候低觀望"
+        "riskReward": "1 : 2.5",
+        "timeframe": "3-7 個交易日",
+        "thesis": "逆市錄得資金流入，突破短期 SMA20（$26.87），RSI 處於中性健康水平，短線資金有炒作 Crypto 意欲。",
+        "invalidation": "若失守 SMA20 支撐位 $26.80 且跌穿 $26.20 則走勢轉弱。"
       },
       {
-        "symbol": "GLD",
-        "name": "GLD",
-        "category": "大市 ETF",
+        "symbol": "XLE",
+        "name": "Energy Select Sector SPDR",
+        "category": "其他板塊",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$324.00 - $326.50",
-        "topProfit": "$336.00",
-        "stopLoss": "$319.50",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治風險及通脹隱憂升溫，避險資金流入金市，GLD逆市造好，順勢逢低吸納博避險情緒持續。",
-        "invalidation": "若失守 $319.50 則代表避險情緒消退"
+        "confidence": "中",
+        "entryZone": "$62.00 - $62.70",
+        "topProfit": "$65.50",
+        "stopLoss": "$60.50",
+        "riskReward": "1 : 1.8",
+        "timeframe": "5-10 個交易日",
+        "thesis": "地緣政治緊張刺激油價造好，XLE 企穩於 SMA20（$60.86）上方，避險資金輪動至能源股。",
+        "invalidation": "若地緣政治降溫或失守 $60.50 止損位。"
       },
       {
         "symbol": "ANT",
-        "name": "ANT",
+        "name": "Anthropic",
         "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$140.00 - $144.50",
+        "confidence": "中低",
+        "entryZone": "$138.00 - $142.00",
         "topProfit": "$156.00",
-        "stopLoss": "$132.50",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-5 個交易日",
-        "thesis": "單日急跌逾5%至接近SMA20（$135.56）附近，雖然基本面有機構支持，但短線超賣後需觀察是否能在Support位築底。",
-        "invalidation": "若放量跌穿 SMA20（$135.56）則暫停撈底"
+        "stopLoss": "$132.00",
+        "riskReward": "1 : 2.3",
+        "timeframe": "5-10 個交易日",
+        "thesis": "單日急挫 5.65% 至 $144.7，但基本面長遠受分析師支持，接近 SMA20（$135.56）附近有望出現超賣反彈。",
+        "invalidation": "若跌穿 $132 關鍵 Support 顯示沽壓未完。"
       },
       {
-        "symbol": "LMT",
-        "name": "LMT",
-        "category": "航太 / 衛星",
-        "direction": "LONG",
+        "symbol": "TLT",
+        "name": "iShares 20+ Year Treasury Bond ETF",
+        "category": "大市 ETF",
+        "direction": "HEDGE",
         "confidence": "中",
-        "entryZone": "$622.00 - $628.00",
-        "topProfit": "$650.00",
-        "stopLoss": "$610.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "2-5 個交易日",
-        "thesis": "地緣政治緊張刺激國防需求，LMT守穩SMA20（$614.09）上方，走勢相對大市硬淨，具防守性抗跌力。",
-        "invalidation": "若跌穿 $610.00 或 SMA20 則走勢轉弱"
+        "entryZone": "$77.00 - $77.70",
+        "topProfit": "$80.00",
+        "stopLoss": "$76.20",
+        "riskReward": "1 : 2.2",
+        "timeframe": "3-5 個交易日",
+        "thesis": "債市受通脹憂慮打擊跌至 RSI 17 的極度超賣區，ATR14 僅 0.57，短線有望迎來技術性反彈修復。",
+        "invalidation": "若通脹預期再度惡化推動債息狂飆，跌破 $76.20 須離場。"
       }
     ],
-    "riskWatch": "需高度警惕利率期貨對聯儲局加息預期的進一步定價、VIX波動率指數持續攀升帶來的系統性沽壓，以及中東地緣局勢對油價及環球市場的即時衝擊。",
+    "riskWatch": "需高度防範通脹數據超預期、聯儲局官員持續放鷹，以及中東地緣政治局勢惡化引發原油與美債進一步劇烈波動的風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
