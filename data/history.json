@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T08:13:45Z",
+    "updatedAtHkt": "2027-01-01 16:13 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "中東地緣政治緊張與聯儲局鷹派紀要夾擊，美股震盪回軟",
+    "summary": "今日美股休市前夕，市場受多重宏觀逆風夾擊。聯儲局FOMC會議紀要顯示通脹進展停滯，官員甚至對未來進一步加息持開放態度，加上伊朗戰事引發能源衝擊與新關稅憂慮，推動Treasury Yields向上，TLT重挫1.74%，VIX急升逾5%至17.69。大市全面走弱，SPY與QQQ分別跌0.85%及1.06%，資金避險情緒升溫，AI晶片股（如ANT、MU）及地緣敏感資產回調較顯著，整體資金流向防守及避險板塊。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "GLD",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T07:03:40Z",
     "updatedAtHkt": "2027-01-01 15:03 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "謹慎偏淡",
     "headline": "古巴衝突與晶片禁令夾擊大市，美股盤後承壓震盪",
     "summary": "受美國對古巴空襲以及新晶片出口限制等政治地緣政治風險升溫影響，美股三大指數及主要科技板塊（如 SOXX、MU）盤後出現回檔。標普 SPY 與納指 QQQ 分別跌 0.31% 及 0.58%。市場同時消化 2027 年通脹與 FOMC 息率預期升溫，資金流向防守板塊如能源 (XLE) 與醫療 (XLV)，VIX 微升至 15.55，短線操作宜保持審慎，嚴守 Support 位。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T22:10:08Z",
-    "updatedAtHkt": "2026-12-30 06:10 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治緊張升溫疊加晶片股回吐，大市受壓震盪偏軟",
-    "summary": "截至2026年12月29日盤後，美股受美國針對古巴軍事行動引發的地緣政治緊張局勢影響，市場避險情緒升溫，道指、標普500及納指全線走軟。聯儲局政策動向與通脹憂慮持續擾動 Treasury Yields，加上美國對華晶片出口管制等貿易摩擦，拖累 SOXX 與 MU 等 AI 及晶片板塊顯著回調。資金流向顯示防守性板塊如能源（XLE）相對抗跌，而大市 VIX 輕微回升但整體波動率維持理性，短線操作宜保持防守。",
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
