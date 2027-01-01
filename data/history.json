@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T02:00:37Z",
+    "updatedAtHkt": "2027-01-01 10:00 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政局與通脹陰霾升溫，美股承壓震盪",
+    "summary": "正值2026年年結交投，美股受中東局勢、能源震盪及新關稅引發的通脹憂慮拖累，大市主要指數如 SPY、QQQ 均錄得跌幅，VIX 抽升逾 5%。FOMC 會議紀要顯示官員擔憂通脹停滯甚至考慮進一步加息，債市（TLT）與金價（GLD）波動加劇。資金在宏觀不確定性下轉趨防守，短線交投宜採取審慎策略。",
+    "spyChangePct": -0.9,
+    "qqqChangePct": -0.75,
+    "topSetup": "LMT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T00:54:54Z",
     "updatedAtHkt": "2027-01-01 08:54 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.13,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T15:46:26Z",
-    "updatedAtHkt": "2026-12-29 23:46 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "美股開市窄幅偏軟，聯儲局政策憂慮與板塊輪動交織",
-    "summary": "今日美股開市中，大市 ETF 如 SPY (-0.22%) 及 QQQ (-0.04%) 窄幅偏軟，VIX 微升至 15.58。宏觀面上，市場受壓於聯儲局獨立性憂慮及 2027 年通脹與利率預期升溫，政治壓力與經濟數據成焦點。板塊表現分化，AI 概念股 ANT 表現強勢，反觀 Crypto 相關股份與晶片股受壓回吐。資金在不同板塊間快速輪動，短線投資者宜嚴控風險，聚焦個別有技術支撐或資金追捧的主題 ETF 與強勢股。",
-    "spyChangePct": -0.22,
-    "qqqChangePct": -0.04,
-    "topSetup": "SPCX",
-    "engine": "gemini"
   }
 ]
