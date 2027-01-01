@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T16:43:51Z",
+    "updatedAtHkt": "2027-01-02 00:43 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局議息紀要釋放鷹派信號，美股受壓震盪偏軟",
+    "summary": "美股開市中，大市受壓回落，SPY跌0.85%、QQQ跌1.06%，VIX扯高逾5%至17.69，反映市場避險情緒升溫。宏觀面上，聯儲局會議紀要顯示官員憂慮通脹進展停滯，甚至對更大加息幅度持開放態度；疊加中東局勢緊張（伊朗戰爭能源衝擊令油價及通脹預期升溫）及新關稅政策，債市受壓（TLT挫1.74%）。資金流向避險板塊，晶片股（如ANT急挫5.65%）及高估值科技股領跌，短線策略宜嚴控注碼，聚焦防守。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "GLD",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T15:46:18Z",
     "updatedAtHkt": "2027-01-01 23:46 HKT",
     "mode": "check",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T04:52:53Z",
-    "updatedAtHkt": "2026-12-30 12:52 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治緊張與通脹憂慮升溫，美股承壓震盪回軟",
-    "summary": "市場受古巴軍事打擊及中國限制措施影響，加上2027年通脹與息率預期升溫，大市錄得輕微回吐。SPY與QQQ分別跌0.31%及0.58%，VIX微升至15.55，反映市場避險情緒升溫。資金流向方面，能源板塊（XLE）逆市走強（+1.30%），而AI晶片與Crypto相關資產則見回調壓力，短線投資者宜保持謹慎，關注Support位表現。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "SPY",
     "engine": "gemini"
   }
 ]
