@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T21:20:42Z",
-  "updatedAtHkt": "2027-01-02 05:20 HKT",
+  "updatedAtUtc": "2027-01-01T22:06:24Z",
+  "updatedAtHkt": "2027-01-02 06:06 HKT",
   "mode": "check",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2027-01-01 16:20 EST"
+    "etTime": "2027-01-01 17:06 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -261,24 +261,6 @@
       "atr14": 20.78,
       "volRatio": 1.06,
       "trend": "上升趨勢"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "type": "Stock",
-      "categoryId": "mag7",
-      "categoryName": "Mag 7",
-      "price": 389.99,
-      "prevClose": 387.54,
-      "changePct": 0.63,
-      "change5dPct": -1.02,
-      "dayHigh": 393.19,
-      "dayLow": 383.6,
-      "sma20": 379.74,
-      "rsi14": 79.9,
-      "atr14": 12.62,
-      "volRatio": 0.77,
-      "trend": "偏強超買"
     },
     {
       "symbol": "SMH",
@@ -1085,10 +1067,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
-      "source": "Fortune",
-      "published": "Thu, 31 Dec 2026 10:57:00 GMT",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1099,6 +1081,15 @@
       "source": "Mining.com",
       "published": "Fri, 01 Jan 2027 00:52:33 GMT",
       "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
+      "source": "Fortune",
+      "published": "Thu, 31 Dec 2026 10:57:00 GMT",
+      "sentiment": "bearish",
       "urgent": true
     },
     {
@@ -1157,6 +1148,15 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "IBIT ETF Price Forecast — IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDNlc2VjNm9nMDVQelpDUS1WdHFfR3NUVkxMSWxlMmVJczZ4RG1STEljZ0w2NTBSSV9iN1k2M0hwNHZuSFN3SXhNTFVEc09oeXBnMzI1SnBobG5LSUVMVjVwQjJOYmFLcWZsMlg0ckUwazZwNHJlcjBZWl84S192NXhhekZud2RTVXFVMTlvMUIxNThYcG9ldW02WDFDcjUxZTJzb0tvRXNSMGxYcHZ3ak42RmhJNmI3WWpN?oc=5",
+      "source": "TradingNEWS",
+      "published": "Fri, 01 Jan 2027 21:23:59 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
       "source": "The Motley Fool",
@@ -1180,15 +1180,6 @@
       "source": "Seeking Alpha",
       "published": "Wed, 30 Dec 2026 17:40:00 GMT",
       "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "IBIT ETF Price Forecast — IBIT ($28.81) $31.12 Upside Target on $188M Weekly Bitcoin ETF Inflow and Record Shorts - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFVHYkFvZHBHdFlVSUJkWWJJek5JU0FqbmhsRS1KcFMwYV9sRFZFR3E4VGhkRlFtTmV2SkN0U3UtSHRqcVA4ajFraGpkcmc2M2M0WmRWcUdJQmhJRmZhSHp2cFgwSWNIVU5MU09FTzlaZzVpbUtVSW1JUXBnM1RnaVZQc2U3d3VYb0FuSXBIYWRwN3dibFBxbVk2N0dfWDNHajAwbTJSaGVFMzdCbmxpLQ?oc=5",
-      "source": "TradingNEWS",
-      "published": "Thu, 31 Dec 2026 21:58:57 GMT",
-      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1228,11 +1219,20 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "Trade and Geopolitical Developments Will Remain a Factor as We Begin 2027 - RealMoney Pro",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0ZidnRwT09ucFhHNXhfUGZPVnYxT0xlWWZQRF83enBiSmZmNlFIX3R1ekJkZzBEUzFpTjVTMmdwRkdNZ2QxbXdDRXlpdS1QZW45Y2p6TF9jaFZRbXVHbi1TeVRDaktfV2lHYkRqSTJVODNwWEp3d29ybHRVQ1VNRFFOMmZ1bHJPUjhGdnRDeGIwUGxLOUtOWTU5cVhZa0FnaERqSGNZZXdPNmgxVGc?oc=5",
-      "source": "RealMoney Pro",
-      "published": "Wed, 30 Dec 2026 18:10:00 GMT",
+      "category": "美股大市",
+      "title": "Every major Wall Street S&P 500 price target for 2027",
+      "link": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 21:50:35 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 21:20:02 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1264,29 +1264,11 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "How Much Risk is AI Market Concentration Posing?",
-      "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 18:00:00 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 17:06:14 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
-      "title": "Space Stocks Slide: SpaceX’s Starlink Push Adds To Pressure, RKLB Leads Losses, RDW Holds Up Best - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVVqbWJXZElkbVB3OEpZN1RYeVV6dTNTRWFHbExfNUtOTWg1bXpBZUpObE1VRXhKZ0llWEN0X3pUQ09pYmJPMmFOcW1Ddk5TQ0tSYVhhQk9rTXEwZ0I4OEQ3aG1HQjhYZnhXZ1FqdDRhWTFheTI4amYxeVBpd0VlX2VjbGExbFB4LU1xTE5FV0RYM3BWVS1SU2hPbEZpWFNZN1VlNzhrNFQ0NXR6cE96V2RERjVucklMUDBRNS10cW45QlExU1BjOG5NSVVKUnhwZGFOZFA2X1JJU24y?oc=5",
+      "title": "Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya’s Research Shows - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM0FtVzhNbjJKTmtHc3dQcFExWWFrbkFZR3U2aHZZVWZ6MnhXdG4yeWNnTVlxU1gzM3RkYVp1ZFpPNWE0cnpYV195YjVLNnF2WUN3V1BGWmJpZkNQbFBQblU4TkV3V0NYMnhhSVJYVWk0b2pwNUJfbHpOcnRmcDJDSGFIYkpuRk9NVmNXdm9nS1Y0clBLSjhtQTRzbW0wUGNpNVlPcVRvT20tb2JfR0ZjaHhZRGxZajg3anpLS0lwQ3N4VXZ0MjVHSjhPalNXRGtPbEk1VjJXMENXdlZrU3FZaGp3OTlLUQ?oc=5",
       "source": "Stocktwits",
-      "published": "Fri, 01 Jan 2027 01:53:55 GMT",
+      "published": "Fri, 01 Jan 2027 10:51:50 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
