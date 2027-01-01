@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T08:13:45Z",
-  "updatedAtHkt": "2027-01-01 16:13 HKT",
+  "updatedAtUtc": "2027-01-01T09:47:42Z",
+  "updatedAtHkt": "2027-01-01 17:47 HKT",
   "mode": "hourly",
   "marketSession": {
-    "status": "closed",
-    "label": "休市",
-    "etTime": "2027-01-01 03:13 EST"
+    "status": "pre",
+    "label": "盤前交易",
+    "etTime": "2027-01-01 04:47 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1076,10 +1076,37 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
-      "source": "The Guardian",
-      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 03:10:00 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday - RealMoney Pro",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTlsWlZCM3RxaWQtVkJWQWNlUW1EaFlYLS1tSEtrd2dydUJQU3QwMGdIUjZsVGNuZmJhQ25WdFpJT1doNmJxZ2J5bExndkhBZGFXS25FdC1naWhENkFCdmJDbVVkamVyMFdhTldpbzRMUEp6YXlMSkMwN0FMa1ZkZDk2TWQzOUFKSVh4aENhMzloV1Bxd1pPSDRheDNTX2hDX2V1MTlGa0lsNTBpM05rZA?oc=5",
+      "source": "RealMoney Pro",
+      "published": "Thu, 31 Dec 2026 13:16:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHplTGZFdnJkcW1sWXo3cVRUV2p4ejRVeERCcEZmQnkyRDMzMXlaWEJzTEE2NXBtakYyakEyQmNZa004bEhuazJJb3FOVnhleWpCX0hrSDRhQnJkNmRudEFkTWd0SzMxTTQzcUtibG52RTJ3dVhoMDBLWkFRNzVlc1BmVmQ2czQ1eENSUjZESUxOUGZ1Ums0OHQwZFRNT1NCblN1RkJSYXJCZ0hsZ1J6cXo0YjJqMlQySkFUN2xXRQ?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 31 Dec 2026 09:03:30 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1090,15 +1117,6 @@
       "source": "The Washington Post",
       "published": "Fri, 01 Jan 2027 03:24:49 GMT",
       "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-      "source": "Mining.com",
-      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
-      "sentiment": "neutral",
       "urgent": true
     },
     {
@@ -1139,10 +1157,10 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
-      "source": "BeInCrypto",
-      "published": "Thu, 31 Dec 2026 21:00:40 GMT",
+      "title": "Anthropic Is Crushing OpenAI (NASDAQ:ANT) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaODVDQXAwZnNld3JwX0hlX0JneXgySG9sWlNtdWgzcjFxWVIyZ1VWRnZCZl9FbzNjMkFOVDFBMDJ5UHZ4MEpwcUxaRldWa0ViS1BxemxSdWk5anc2Q3lTT0hzcVVGcml4aEZObWRRYlhGNzZVcFJHdA?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Thu, 31 Dec 2026 17:22:32 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1211,15 +1229,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
-      "source": "Reuters",
-      "published": "Thu, 31 Dec 2026 17:40:49 GMT",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
       "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
       "source": "Yahoo Finance",
@@ -1228,11 +1237,11 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-      "source": "WSJ",
-      "published": "Thu, 31 Dec 2026 18:45:41 GMT",
+      "category": "美股大市",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 08:35:01 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1269,15 +1278,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 22:15:05 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Thu, 31 Dec 2026 22:15:04 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1334,17 +1334,17 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "中東地緣政治緊張與聯儲局鷹派紀要夾擊，美股震盪回軟",
-    "summary": "今日美股休市前夕，市場受多重宏觀逆風夾擊。聯儲局FOMC會議紀要顯示通脹進展停滯，官員甚至對未來進一步加息持開放態度，加上伊朗戰事引發能源衝擊與新關稅憂慮，推動Treasury Yields向上，TLT重挫1.74%，VIX急升逾5%至17.69。大市全面走弱，SPY與QQQ分別跌0.85%及1.06%，資金避險情緒升溫，AI晶片股（如ANT、MU）及地緣敏感資產回調較顯著，整體資金流向防守及避險板塊。",
+    "headline": "聯儲局釋放鷹派信號疊加關稅與地緣政治緊張，美股盤前承壓回調",
+    "summary": "今日盤前美股整體走勢偏弱，主要受三大宏觀壓力夾擊：首先，FOMC會議紀要顯示官員憂慮通脹進展停滯，甚至對進一步加息持開放態度；其次，中東局勢引發能源震盪及川普關稅（包括突發銅關稅）刺激油價與金屬價格上升，加劇市場通脹憂慮；再者，VIX上升超過5%至17.69，避險情緒升溫。大市ETF如SPY、QQQ全面回調，資金避險流向黃金（GLD +1.44%）及加密相關ETF（IBIT +2.05%），短線市場料維持震盪整固。",
     "keyDrivers": [
-      "FOMC會議紀要偏鷹，官員擔憂通脹停滯並憂慮未來可能加息",
-      "伊朗戰事引發能源衝擊及新關稅壓力，推升通脹預期與債息",
-      "VIX恐慌指數顯著彈升，市場避險情緒升溫，拖累成長股及AI晶片板塊"
+      "FOMC會議紀要偏向鷹派，市場對未來加息及通脹頑固的擔憂升溫",
+      "川普推出突發關稅（如銅關稅）及中東地緣政治緊張推高商品價格",
+      "VIX恐慌指數顯著上升，美股大盤與科技股普遍面臨回吐壓力"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：Crypto相關板塊（如IBIT、MSTR）逆市走強，受惠短期資金流入與比特幣相關ETF話題支持。",
-      "最弱板塊與原因：AI晶片與部分科技股受壓（如ANT急挫5.65%、MU跌2.61%），受巨頭隱私醜聞及高位回吐拖累。",
-      "其他值得留意輪動：國防與航太板塊（如ITA、LMT）因地緣政治風險備受關注，能源板塊（XLE）相對抗跌。"
+      "最強板塊：Crypto相關（受惠資金短線避險與情緒洗盤後反彈，IBIT與MSTR表現相對硬淨）",
+      "最弱板塊：AI / 晶片板塊（受高位回吐及Anthropic行政總裁強調安全及Grok 5競爭影響，ANT大跌5.65%，整體半導體板塊如SOXX、SMH沽壓重）",
+      "其他值得留意輪動：黃金（GLD）及能源板塊（XLE）在通脹與地緣政治危機下展現防守韌性"
     ],
     "shortTermSetups": [
       {
@@ -1355,11 +1355,11 @@
         "confidence": "中高",
         "entryZone": "$325.00 - $327.00",
         "topProfit": "$336.00",
-        "stopLoss": "$321.50",
-        "riskReward": "1 : 2.5",
+        "stopLoss": "$321.00",
+        "riskReward": "1 : 2.2",
         "timeframe": "1-5 個交易日",
-        "thesis": "中東地緣政治危機升溫及通脹憂慮下，資金轉入黃金避險，GLD展現相對抗跌力並具備上行空間。",
-        "invalidation": "若失守 $321.50 支撐則避險邏輯暫時失效"
+        "thesis": "地緣政治風險升溫加上通脹與加息預期困擾，資金湧入避險資產，黃金ETF（GLD）逆市走強，短線有望挑戰SMA20阻力。",
+        "invalidation": "若失守 $321.00 支撐則避險邏輯暫時失效"
       },
       {
         "symbol": "IBIT",
@@ -1367,44 +1367,44 @@
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$27.30 - $27.90",
-        "topProfit": "$30.50",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.3",
+        "entryZone": "$27.50 - $27.90",
+        "topProfit": "$30.00",
+        "stopLoss": "$26.30",
+        "riskReward": "1 : 1.9",
         "timeframe": "1-5 個交易日",
-        "thesis": "加密貨幣相關資產近期展現獨立抗跌力，IBIT短線企穩於SMA20（$26.87）上方，量比健康並有資金流入支持。",
-        "invalidation": "若跌穿 $26.20（SMA20下方）則需止損"
-      },
-      {
-        "symbol": "ITA",
-        "name": "航太國防ETF",
-        "category": "航太 / 衛星",
-        "direction": "WATCH",
-        "confidence": "中高",
-        "entryZone": "$72.50 - $73.40",
-        "topProfit": "$76.00",
-        "stopLoss": "$71.50",
-        "riskReward": "1 : 1.7",
-        "timeframe": "3-7 個交易日",
-        "thesis": "受中東局勢與國防需求刺激，航太板塊長線有地緣政治支撐，現價貼近SMA20，適合候低吸納。",
-        "invalidation": "若跌穿 $71.50 則觀望情緒加重"
+        "thesis": "經歷近期情緒洗盤後，IBIT單日逆市反彈 +2.05%，站穩 SMA20（$26.87）上方，技術面展現資金流入跡象。",
+        "invalidation": "若跌穿 SMA20 即 $26.80 則需止賺或止損"
       },
       {
         "symbol": "XLE",
-        "name": "能源ETF",
+        "name": "能源板塊ETF",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$62.00 - $62.70",
-        "topProfit": "$65.00",
-        "stopLoss": "$60.80",
-        "riskReward": "1 : 1.9",
+        "entryZone": "$62.00 - $62.80",
+        "topProfit": "$65.50",
+        "stopLoss": "$60.50",
+        "riskReward": "1 : 1.8",
         "timeframe": "1-5 個交易日",
-        "thesis": "受伊朗戰事及能源供應憂慮推動，油價及能源股抗跌力強，XLE技術面企穩SMA20上方，短線可順勢部署。",
-        "invalidation": "若跌穿 $60.80（SMA20水平）則走勢轉弱"
+        "thesis": "受中東局勢及伊朗戰事引發的能源震盪影響，油價上升推動能源股逆市抗跌，XLE盤前企穩，有望延續近期的上升趨勢。",
+        "invalidation": "若跌破 SMA20（$60.86）則升勢告一段落"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$140.00 - $144.70",
+        "topProfit": "$156.00",
+        "stopLoss": "$133.00",
+        "riskReward": "1 : 1.8",
+        "timeframe": "3-7 個交易日",
+        "thesis": "ANT單日重挫 -5.65% 跌幅顯著，雖短線超賣但受CEO重申安全優先及競爭對手推出新產品夾擊，建議列入觀察名單等待回測 Support 後尋求超跌反彈。",
+        "invalidation": "若帶量跌破 SMA20（$135.56）則下行風險加劇"
       }
     ],
-    "riskWatch": "需密切留意中東地緣政治局勢會否進一步惡化、聯儲局官員言論對息口預期的影響，以及 VIX 會否持續攀升突破 20 關口引發系統性沽壓。",
+    "riskWatch": "短期最大風險來自聯儲局緊縮預期升溫、川普關稅對供應鏈與通脹的後續影響，以及中東地緣政治的突發升級，需密切監控 VIX 是否進一步攀升突破 20 關口。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

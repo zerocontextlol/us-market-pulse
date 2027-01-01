@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T09:47:42Z",
+    "updatedAtHkt": "2027-01-01 17:47 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局釋放鷹派信號疊加關稅與地緣政治緊張，美股盤前承壓回調",
+    "summary": "今日盤前美股整體走勢偏弱，主要受三大宏觀壓力夾擊：首先，FOMC會議紀要顯示官員憂慮通脹進展停滯，甚至對進一步加息持開放態度；其次，中東局勢引發能源震盪及川普關稅（包括突發銅關稅）刺激油價與金屬價格上升，加劇市場通脹憂慮；再者，VIX上升超過5%至17.69，避險情緒升溫。大市ETF如SPY、QQQ全面回調，資金避險流向黃金（GLD +1.44%）及加密相關ETF（IBIT +2.05%），短線市場料維持震盪整固。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "GLD",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T08:13:45Z",
     "updatedAtHkt": "2027-01-01 16:13 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T22:32:59Z",
-    "updatedAtHkt": "2026-12-30 06:32 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "古巴衝突與晶片禁令夾擊大市，美股盤後承壓震盪",
-    "summary": "受美國對古巴空襲以及新晶片出口限制等政治地緣政治風險升溫影響，美股三大指數及主要科技板塊（如 SOXX、MU）盤後出現回檔。標普 SPY 與納指 QQQ 分別跌 0.31% 及 0.58%。市場同時消化 2027 年通脹與 FOMC 息率預期升溫，資金流向防守板塊如能源 (XLE) 與醫療 (XLV)，VIX 微升至 15.55，短線操作宜保持審慎，嚴守 Support 位。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "gemini"
   }
 ]
