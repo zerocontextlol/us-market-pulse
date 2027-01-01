@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T14:48:02Z",
+    "updatedAtHkt": "2027-01-01 22:48 HKT",
+    "mode": "check",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.85% / QQQ -1.06% / VIX 17.69",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.85%，納指 ETF（QQQ）變動 -1.06%，恐慌指數 VIX 報 17.69。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "ANT",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2027-01-01T13:25:58Z",
     "updatedAtHkt": "2027-01-01 21:25 HKT",
     "mode": "daily",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T02:48:06Z",
-    "updatedAtHkt": "2026-12-30 10:48 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治緊張與晶片禁令夾擊，美股受壓震盪收低",
-    "summary": "今日美股休市前夕，市場受古巴空襲及美國對華晶片出口禁令等突發地緣政治風險拖累，大市普遍受壓。AI與晶片股（如SMH、SOXX、MU）捱沽，資金流向避險板塊。聯準會（Fed）加息陰霾與政治施壓交織，Treasury Yields高企，Crypto相關ETF亦見資金流出。整體市況轉趨審慎，短線操作宜嚴控風險。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "XLE",
     "engine": "gemini"
   }
 ]
