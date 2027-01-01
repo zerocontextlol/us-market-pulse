@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T03:52:48Z",
-  "updatedAtHkt": "2027-01-01 11:52 HKT",
+  "updatedAtUtc": "2027-01-01T04:56:27Z",
+  "updatedAtHkt": "2027-01-01 12:56 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市",
-    "etTime": "2026-12-31 22:52 EST"
+    "etTime": "2026-12-31 23:56 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1058,15 +1058,6 @@
   "news": [
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-      "source": "CNBC",
-      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
       "source": "Fox Business",
@@ -1075,29 +1066,29 @@
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "category": "Fed & 息率",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
       "source": "Reuters",
-      "published": "Thu, 31 Dec 2026 17:38:19 GMT",
+      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
       "sentiment": "neutral",
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday - RealMoney Pro",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTlsWlZCM3RxaWQtVkJWQWNlUW1EaFlYLS1tSEtrd2dydUJQU3QwMGdIUjZsVGNuZmJhQ25WdFpJT1doNmJxZ2J5bExndkhBZGFXS25FdC1naWhENkFCdmJDbVVkamVyMFdhTldpbzRMUEp6YXlMSkMwN0FMa1ZkZDk2TWQzOUFKSVh4aENhMzloV1Bxd1pPSDRheDNTX2hDX2V1MTlGa0lsNTBpM05rZA?oc=5",
-      "source": "RealMoney Pro",
-      "published": "Thu, 31 Dec 2026 13:16:00 GMT",
+      "category": "Fed & 息率",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
       "category": "政治 & 外交",
-      "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHplTGZFdnJkcW1sWXo3cVRUV2p4ejRVeERCcEZmQnkyRDMzMXlaWEJzTEE2NXBtakYyakEyQmNZa004bEhuazJJb3FOVnhleWpCX0hrSDRhQnJkNmRudEFkTWd0SzMxTTQzcUtibG52RTJ3dVhoMDBLWkFRNzVlc1BmVmQ2czQ1eENSUjZESUxOUGZ1Ums0OHQwZFRNT1NCblN1RkJSYXJCZ0hsZ1J6cXo0YjJqMlQySkFUN2xXRQ?oc=5",
-      "source": "Investing.com",
-      "published": "Thu, 31 Dec 2026 09:03:30 GMT",
+      "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakhZbUhOZ3NTTG1rbTJNUXY2OVQ4MHhWTnRBU2hHYVdvQ3dkY3pWbDk4aTlGZy1hcWM4eUt3X200bFJRaDJqVk9GMkNIZEpaSXFsbkYzZmZfUHhKazA3RVpkTDdWMjZjYnVZeWVFV1l6VlNwbndPUzVjMHNpelMya2J5VHB2ejlINUdmSUNWVGlhQnNyT3hETkxna1hwNUU?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 21:47:44 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1106,9 +1097,27 @@
       "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
       "source": "The Washington Post",
-      "published": "Fri, 01 Jan 2027 02:56:11 GMT",
+      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
       "sentiment": "bearish",
       "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 15:51:17 GMT",
+      "sentiment": "neutral",
+      "urgent": false
     },
     {
       "category": "AI & 晶片",
@@ -1117,15 +1126,6 @@
       "source": "24/7 Wall St.",
       "published": "Thu, 31 Dec 2026 17:54:00 GMT",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2w2NVBtd0JlQ1BLMGl6czZhLTBsZW5CR2xxeExjNWMwcmMzbFZ2VFRFZkh2ZHlWanlYTlZ0RUZydUxZajF6c0pqQkdiM0NORWh3cExjNjFwM1NmcW55a1dBbGFVQVdWcHZTU3hCZ0RYeGQ4YjZGcC0xRm1vcXRRUnBCSFJDd2RqR0pVZU1zTHVRYXhM?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 18:28:33 GMT",
-      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1139,19 +1139,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
-      "source": "BeInCrypto",
-      "published": "Thu, 31 Dec 2026 21:00:40 GMT",
+      "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHRTQk5CWWJDZ3ZtQWFVM09hWEFNVDVpY1ZtVENSa2NQSkVkWXpFSjh1cnZmNVB4YnV4SmVzdHkyNjd5TURqcHFzRDVrVUdPS2JTdGFLZ05YODhOaHBNZEE5amNuNTdOSGxnUXc3clUyYUpqVTZWOEpnQlVKc1lXaV92b3R3RnhQQnl2eVlLNS0yY0JZckxILTdlN1BaMFlXQjE4YmdKeUtsX29Ta2RNMk1kZl9ETHFCaGFtbnRCQXFmSG1GQ0xkQk41a3lVWXMxamtpRGs3emJDb0U?oc=5",
+      "source": "The Motley Fool",
+      "published": "Wed, 30 Dec 2026 14:31:01 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHRTQk5CWWJDZ3ZtQWFVM09hWEFNVDVpY1ZtVENSa2NQSkVkWXpFSjh1cnZmNVB4YnV4SmVzdHkyNjd5TURqcHFzRDVrVUdPS2JTdGFLZ05YODhOaHBNZEE5amNuNTdOSGxnUXc3clUyYUpqVTZWOEpnQlVKc1lXaV92b3R3RnhQQnl2eVlLNS0yY0JZckxILTdlN1BaMFlXQjE4YmdKeUtsX29Ta2RNMk1kZl9ETHFCaGFtbnRCQXFmSG1GQ0xkQk41a3lVWXMxamtpRGs3emJDb0U?oc=5",
-      "source": "The Motley Fool",
-      "published": "Wed, 30 Dec 2026 14:31:01 GMT",
+      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
+      "source": "BeInCrypto",
+      "published": "Thu, 31 Dec 2026 21:00:40 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1202,15 +1202,6 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
-      "source": "The New York Times",
-      "published": "Wed, 30 Dec 2026 19:49:34 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
       "source": "WSJ",
@@ -1220,19 +1211,28 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-      "source": "CBS News",
-      "published": "Tue, 29 Dec 2026 19:29:14 GMT",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
+      "source": "The New York Times",
+      "published": "Wed, 30 Dec 2026 19:49:34 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 17:40:49 GMT",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 31 Dec 2026 20:09:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1265,8 +1265,8 @@
     },
     {
       "category": "美股大市",
-      "title": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+      "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Thu, 31 Dec 2026 22:15:04 +0000",
       "sentiment": "neutral",
@@ -1328,83 +1328,83 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（Fed & 息率）：Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CN"
+      "message": "重要宏觀/突發消息（Fed & 息率）：Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business"
     }
   ],
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局偏鷹言論夾擊地緣關稅風險，美股年結前震盪回吐",
-    "summary": "截至2026年12月31日休市，美股在年底交投中承壓回落。聯儲局FOMC會議紀要顯示官員擔憂通脹停滯並開口討論進一步加息，加上中東伊朗局勢緊張及特朗普突發關稅（油銅大升）引發滯脹憂慮，VIX急彈逾5%至17.69。大市ETF如SPY與QQQ普遍跌逾1%，資金流向防守及避險資產，債市TLT跌勢顯著，高位AI晶片與防禦股同步震盪調整。",
+    "headline": "伊朗戰事油價震盪激發通脹憂慮，美股年末低收收場",
+    "summary": "2026年最後交易日美股受壓，主要受中東地緣政治（伊朗戰事危機推高能源及天然氣價格）與最新FOMC會議紀錄顯示聯儲局擔憂通脹停滯、甚至暗示可能進一步Rate Hikes拖累。VIX抽升近5%至17.69，SPY與QQQ分別跌0.85%及1.06%，資金湧入GLD等避險資產。政治面亦有新關稅政策落地加劇市場波動，短線大市以震盪防守為主。",
     "keyDrivers": [
-      "FOMC會議紀要釋放鷹派信號，市場對通脹進展停滯及未來加息步伐保持警惕",
-      "地緣政治風險升溫（伊朗局勢與中東能源震盪）推高油價與能源成本",
-      "特朗普突發關稅政策落地，引發市場對銅及商品價格波動及供應鏈的憂慮"
+      "伊朗戰事引發能源衝擊，推高油價與汽油價格，刺激CPI及通脹憂慮復燃",
+      "FOMC 12月會議紀錄顯示官員高度關注通脹進展停滯，強烈傾向更多 Rate Hikes",
+      "川普政府對精煉金屬實施新關稅，加上地緣政治風險，導致市場於年底交投清淡中錄得沽壓"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：能源相關與Crypto板塊（如IBIT +2.05%、MSTR +2.69%）逆市展現韌性，受惠商品價格與避險/投機資金輪動。",
-      "最弱板塊與原因：航太衛星（ITA -1.87%、ASTS -14% 5日）及AI半導體晶片（ANT -5.65%、MU -2.61%）受壓較大，面臨獲利回吐及個股醜聞拖累。",
-      "其他值得留意輪動：黃金（GLD +1.44%）展現避險需求，防守性板塊如醫療生科維持相對平穩。"
+      "最強板塊與原因：XLE（能源板塊）逆市靠穩升0.11%，受惠中東戰事帶動油價與能源需求預期",
+      "最弱板塊與原因：AI / 晶片板塊全面回調（如 ANT 急挫 5.65% 兼受隱私醜聞及競品影響，MU跌2.61%），整體科技股受壓",
+      "其他值得留意輪動：航太防衛（ITA 跌 1.87%）與 Crypto 相關 ETF（IBIT 逆市彈 2.05%）呈現短線高波動特徵"
     ],
     "shortTermSetups": [
       {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
-        "category": "Crypto 相關",
-        "direction": "LONG",
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "category": "大市 ETF",
+        "direction": "HEDGE",
         "confidence": "中高",
-        "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.50",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-7 個交易日",
-        "thesis": "Crypto板塊近期逆市抗跌，IBIT站穩SMA20（$26.87）上方，配合資金流入及短線向上突破動能，有利順勢追長。",
-        "invalidation": "若跌穿SMA20（$26.87）並失守$26.20支撐則長倉失效"
+        "entryZone": "$720.00 - $723.50",
+        "topProfit": "$740.00",
+        "stopLoss": "$710.00",
+        "riskReward": "1 : 1.6",
+        "timeframe": "1-5 個交易日",
+        "thesis": "大市受通脹與地緣政治夾擊試圖下探，配合VIX上升，短線作對沖或逢高開淡倉（Watch for Support at SMA20 720.61）",
+        "invalidation": "若強勢重返 SMA20 上方並企穩則撤回淡倉"
       },
       {
         "symbol": "GLD",
         "name": "SPDR Gold Shares",
         "category": "大市 ETF",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$323.00 - $326.88",
+        "confidence": "中高",
+        "entryZone": "$325.00 - $327.00",
         "topProfit": "$336.00",
-        "stopLoss": "$318.00",
+        "stopLoss": "$321.00",
+        "riskReward": "1 : 2.2",
+        "timeframe": "2-5 個交易日",
+        "thesis": "地緣政治風險升溫、中東局勢緊張及通脹憂慮推動資金流向傳統避險黃金，GLD展現相對抗跌力",
+        "invalidation": "若失守 $320 則避險邏輯暫時失效"
+      },
+      {
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
+        "category": "Crypto 相關",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$27.30 - $27.90",
+        "topProfit": "$30.00",
+        "stopLoss": "$26.20",
         "riskReward": "1 : 1.9",
-        "timeframe": "5-10 個交易日",
-        "thesis": "地緣政治局勢緊張、關稅與通脹預期升溫，避險資金持續流入黃金，GLD在宏觀不明朗下具備良好對沖與反彈空間。",
-        "invalidation": "若失守$318.00關鍵支撐區則多頭邏輯暫告一段落"
+        "timeframe": "1-3 個交易日",
+        "thesis": "在市場情緒洗盤（Sentiment Washout）後仍錄得資金流入，短線企穩於 SMA20 ($26.87) 之上展現反彈契機",
+        "invalidation": "跌穿 SMA20 支撐位（約 $26.80）"
       },
       {
         "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
+        "name": "Energy Select Sector SPDR",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$62.00 - $62.74",
-        "topProfit": "$65.50",
+        "entryZone": "$62.00 - $62.75",
+        "topProfit": "$65.00",
         "stopLoss": "$60.50",
-        "riskReward": "1 : 1.8",
-        "timeframe": "3-5 個交易日",
-        "thesis": "伊朗局勢與能源衝擊推動油價走高，能源板塊5日表現靠穩（+1.95%），守住SMA20（$60.86），短線受惠通脹與商品行情。",
-        "invalidation": "如跌穿SMA20（$60.86）或油價急回則需止損"
-      },
-      {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$135.00 - $140.00",
-        "topProfit": "$155.00",
-        "stopLoss": "$128.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "5-10 個交易日",
-        "thesis": "ANT單日急跌-5.65%至$144.7，因私隱醜聞及短線回吐承壓，但其SMA20處於$135.56，可在超賣後留意止跌回穩的技術性反彈機會。",
-        "invalidation": "若跌穿$135.56（SMA20）代表沽壓持續，不宜盲目撈底"
+        "riskReward": "1 : 1.5",
+        "timeframe": "3-7 個交易日",
+        "thesis": "伊朗戰爭引發能源衝擊推高油價，直接利好板塊基本面，技術面企穩 SMA20 ($60.86) 上方偏強",
+        "invalidation": "若油價因突發外交突破回落並跌破 $60"
       }
     ],
-    "riskWatch": "須密切留意VIX波動率指數是否進一步向上擴散、聯儲局鷹派立場對債市（TLT持續走弱）帶來的流動性壓抑，以及地緣政治突發消息。",
+    "riskWatch": "需高度警惕中東伊朗戰事進一步升級對能源供應的實質破壞、聯儲局鷹派言論對美債息（Treasury Yields）推升的壓力，以及 VIX 波動率指數會否突破 20 關鍵心理關口。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
