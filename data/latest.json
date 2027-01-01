@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T13:25:58Z",
-  "updatedAtHkt": "2027-01-01 21:25 HKT",
+  "updatedAtUtc": "2027-01-01T13:54:26Z",
+  "updatedAtHkt": "2027-01-01 21:54 HKT",
   "mode": "daily",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2027-01-01 08:25 EST"
+    "etTime": "2027-01-01 08:54 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1084,49 +1084,31 @@
       "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 15:51:17 GMT",
-      "sentiment": "neutral",
-      "urgent": false
+      "category": "政治 & 外交",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
+      "sentiment": "bearish",
+      "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Thu, 31 Dec 2026 17:54:00 GMT",
-      "sentiment": "bullish",
-      "urgent": false
+      "category": "政治 & 外交",
+      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
+      "sentiment": "neutral",
+      "urgent": true
     },
     {
-      "category": "AI & 晶片",
-      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
-      "source": "Nasdaq",
-      "published": "Tue, 29 Dec 2026 18:23:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlY1UzdXRWhDbjJFSkJnZDlDUFBLQUZXNlA3b2tjNVFSN2lGVkZsRnB4bTVKRVcwREw0dDRQdlhqYUp6ajR3ZngzY01TaVdtQ0tyaHEzX2lhajNIRlJSOXNqd0dxVjVKREJjNmtZd2hjMldnT3loRDYtUzhpTlVSR1hKWQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "Fri, 01 Jan 2027 09:06:02 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
-      "source": "BeInCrypto",
-      "published": "Thu, 31 Dec 2026 21:00:40 GMT",
-      "sentiment": "neutral",
-      "urgent": false
+      "category": "政治 & 外交",
+      "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
+      "source": "Fortune",
+      "published": "Thu, 31 Dec 2026 10:57:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
     },
     {
       "category": "Crypto 相關",
@@ -1139,20 +1121,20 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 20:00:02 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "Why Coinbase Through ETFs Looks Different After The Court Block - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm5sd0YtNzNla1RfNnIwWW9FanNqWU0xdmRUNzRCVmJ5RjYxQjZtNUtOdGtBTDBMWi0yOWw4Rkp2dlhNNlc1S184Y2ROUk5hRHg3dUpWdVd3SlZjLXRPdXp3V2lYNnZUQ2ZHdUVFUmJjdkppYjZrZUliWXQ5NVVBNmZuamtnSHZ0SnY5a0hiNlZHVkJJcXpZRS11T0VXU0E?oc=5",
       "source": "Yahoo Finance",
       "published": "Wed, 30 Dec 2026 13:08:41 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 29 Dec 2026 20:00:02 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1192,47 +1174,65 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-      "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 12:51:01 +0000",
+      "category": "政治 & 外交",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 31 Dec 2026 20:09:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "Breakfast News: The 2026 Stock Market in 9 Charts",
-      "link": "https://www.fool.com/investing/breakfast-news/2027/01/01/breakfast-news/?.tsrc=rss",
+      "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+      "link": "https://www.fool.com/investing/2027/01/01/the-stock-market-is-flashing-a-rare-warning-heading-into-2027-here-s-what-history-says-could-happen-next/?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 12:50:02 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "How Much Further Could Take-Two Stock Fall?",
-      "link": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 12:32:43 +0000",
+      "published": "Fri, 01 Jan 2027 13:40:02 +0000",
       "sentiment": "bearish",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
-      "link": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
+      "title": "Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple",
+      "link": "https://247wallst.com/investing/2027/01/01/warren-buffett-had-access-to-the-best-money-managers-on-earth-his-investing-instructions-for-his-wife-were-almost-ridiculously-simple/?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 12:32:43 +0000",
+      "published": "Fri, 01 Jan 2027 13:33:51 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Are Long-Term Bonds Really Safe Money?",
+      "link": "https://www.trefis.com/stock/tlt/articles/640928/are-long-term-bonds-really-safe-money/2027-01-01?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 13:30:48 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "美股大市",
-      "title": "10 Potential Short-Selling Opportunities for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/10-potential-short-selling-opportunities-101844929.html?.tsrc=rss",
+      "title": "Should You Put 10% In Property Fund VNQ?",
+      "link": "https://www.trefis.com/stock/vnq/articles/637809/put-10-of-1-million-in-property-fund-vnq-in-2004-you-d-be-492-000-behind-the-s-p-500/2027-01-01?.tsrc=rss",
       "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 10:18:44 +0000",
+      "published": "Fri, 01 Jan 2027 13:10:55 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+      "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 12:51:01 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
