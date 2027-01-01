@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T05:54:07Z",
+    "updatedAtHkt": "2027-01-01 13:54 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "地緣政局引發能源衝擊與關稅壓力，美股全線回吐VIX抽升",
+    "summary": "踏入2027年開局，市場受多重宏觀壓力夾擊。伊朗戰爭引發之能源衝擊推高汽油價格，聯儲局（Fed）最新FOMC會議紀錄顯示通脹憂慮升溫、甚至不排除進一步加息，加上特朗普新關稅政策（如銅關稅）及中東地緣風險，拖累SPY與QQQ齊創短線回調。避險情緒升溫令VIX急彈逾5%，TLT債市受壓，資金尋求防守。短線操作需高度防範高息環境及地緣政治帶來的市況波動。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T04:56:27Z",
     "updatedAtHkt": "2027-01-01 12:56 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T20:19:08Z",
-    "updatedAtHkt": "2026-12-30 04:19 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治升溫疊加美聯儲壓力，大市偏軟晶片股受壓",
-    "summary": "美股開市中，受古巴軍事衝突等地緣政治緊張局勢升溫，加上中美晶片出口限制與聯儲局政策憂慮，大市三大指數偏軟。標普500與納指分別跌0.32%與0.62%，VIX微升至15.62。AI與半導體板块（如SMH、SOXX、MU）顯著回調，資金避險情緒升溫，能源股（XLE）逆市走強，市場正審慎評估宏觀風險與假期前後的流動性。",
-    "spyChangePct": -0.32,
-    "qqqChangePct": -0.62,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
