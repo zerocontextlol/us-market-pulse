@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T19:55:43Z",
-  "updatedAtHkt": "2027-01-02 03:55 HKT",
+  "updatedAtUtc": "2027-01-01T20:37:04Z",
+  "updatedAtHkt": "2027-01-02 04:37 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2027-01-01 14:55 EST"
+    "etTime": "2027-01-01 15:37 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1075,24 +1075,6 @@
       "urgent": true
     },
     {
-      "category": "Fed & 息率",
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
       "category": "政治 & 外交",
       "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
@@ -1102,20 +1084,29 @@
       "urgent": true
     },
     {
+      "category": "政治 & 外交",
+      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
       "category": "AI & 晶片",
-      "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWJhYUlTTk5UeGhaYmtCX2xqS0RmMldFczI2dGc4VGFLMUFES3c1VmUtRFVDdXZ6RFczMWp3U0RmMWlzeldqTnFOUmQxdlJmNC1CSk9hRTV3ZWNaZjI4dEwtcml4X2ZWbV9tX2w2LTBFZHlBcWVRMENrWVM2WnJfRk5QYzBhMjB5eHdlMEJQdGgyYXpqTDhkQW5rdnNsM1ZKVk1qVkw4Tm9IaG9lSDcwbFFMc0xyMlp6MjB4bmFYcmhBem5kTnVDMENOek5aaGpLdENsRHh2aHduRVhJQWF3Vm9peHIwSjF6ZmtpUUxpOW85ZDQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Fri, 01 Jan 2027 17:07:00 GMT",
+      "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURWRXpoZ2NYamZ4eVhycXdEYXRyaVdIRndzS2hBYW9IaWlOM3VnX3R6SVdrNGdWNUhKQlRkZGVjUXhPcDVPakVrVW0wQ09HOVdrbWhubXVUNWNyWDVwYWl3VjVSQUNTWDFQbTlFWXQzMlFHZW9PRDZRdjdHVGRQRTMtNk9yclY2NGZjWnhMLTZoRXBlMWRlcUZR?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 01 Jan 2027 20:07:29 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 02:26:53 GMT",
+      "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWJhYUlTTk5UeGhaYmtCX2xqS0RmMldFczI2dGc4VGFLMUFES3c1VmUtRFVDdXZ6RFczMWp3U0RmMWlzeldqTnFOUmQxdlJmNC1CSk9hRTV3ZWNaZjI4dEwtcml4X2ZWbV9tX2w2LTBFZHlBcWVRMENrWVM2WnJfRk5QYzBhMjB5eHdlMEJQdGgyYXpqTDhkQW5rdnNsM1ZKVk1qVkw4Tm9IaG9lSDcwbFFMc0xyMlp6MjB4bmFYcmhBem5kTnVDMENOek5aaGpLdENsRHh2aHduRVhJQWF3Vm9peHIwSjF6ZmtpUUxpOW85ZDQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Fri, 01 Jan 2027 17:07:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1210,11 +1201,11 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "category": "Fed & 息率",
+      "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
+      "source": "Newsweek",
+      "published": "Thu, 31 Dec 2026 14:36:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1229,10 +1220,28 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 11:01:14 GMT",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Trade and Geopolitical Developments Will Remain a Factor as We Begin 2027 - RealMoney Pro",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0ZidnRwT09ucFhHNXhfUGZPVnYxT0xlWWZQRF83enBiSmZmNlFIX3R1ekJkZzBEUzFpTjVTMmdwRkdNZ2QxbXdDRXlpdS1QZW45Y2p6TF9jaFZRbXVHbi1TeVRDaktfV2lHYkRqSTJVODNwWEp3d29ybHRVQ1VNRFFOMmZ1bHJPUjhGdnRDeGIwUGxLOUtOWTU5cVhZa0FnaERqSGNZZXdPNmgxVGc?oc=5",
+      "source": "RealMoney Pro",
+      "published": "Wed, 30 Dec 2026 18:10:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+      "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 20:12:24 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1256,28 +1265,19 @@
     },
     {
       "category": "美股大市",
+      "title": "How Much Risk is AI Market Concentration Posing?",
+      "link": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
       "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
       "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
       "source": "美股大市",
       "published": "Fri, 01 Jan 2027 17:06:14 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
-      "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 17:05:01 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
-      "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 15:50:02 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
