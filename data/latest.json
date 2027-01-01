@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T16:43:51Z",
-  "updatedAtHkt": "2027-01-02 00:43 HKT",
+  "updatedAtUtc": "2027-01-01T17:26:49Z",
+  "updatedAtHkt": "2027-01-02 01:26 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2027-01-01 11:43 EST"
+    "etTime": "2027-01-01 12:26 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1058,6 +1058,15 @@
   "news": [
     {
       "category": "Fed & 息率",
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 19:20:48 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "Fed & 息率",
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
       "source": "CNBC",
@@ -1067,20 +1076,20 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
-      "source": "Fox Business",
-      "published": "Thu, 31 Dec 2026 13:00:00 GMT",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
       "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
-      "sentiment": "bearish",
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 17:38:19 GMT",
+      "sentiment": "neutral",
       "urgent": true
     },
     {
@@ -1093,11 +1102,29 @@
       "urgent": true
     },
     {
+      "category": "政治 & 外交",
+      "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
+      "source": "Fortune",
+      "published": "Thu, 31 Dec 2026 10:57:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "AI & 晶片",
+      "title": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWJhYUlTTk5UeGhaYmtCX2xqS0RmMldFczI2dGc4VGFLMUFES3c1VmUtRFVDdXZ6RFczMWp3U0RmMWlzeldqTnFOUmQxdlJmNC1CSk9hRTV3ZWNaZjI4dEwtcml4X2ZWbV9tX2w2LTBFZHlBcWVRMENrWVM2WnJfRk5QYzBhMjB5eHdlMEJQdGgyYXpqTDhkQW5rdnNsM1ZKVk1qVkw4Tm9IaG9lSDcwbFFMc0xyMlp6MjB4bmFYcmhBem5kTnVDMENOek5aaGpLdENsRHh2aHduRVhJQWF3Vm9peHIwSjF6ZmtpUUxpOW85ZDQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Fri, 01 Jan 2027 17:07:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
       "category": "AI & 晶片",
       "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
       "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 02:11:00 GMT",
+      "published": "Wed, 30 Dec 2026 02:26:53 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1121,20 +1148,11 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published": "Thu, 31 Dec 2026 17:54:00 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "AI & 晶片",
-      "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Wed, 30 Dec 2026 20:34:00 GMT",
-      "sentiment": "bullish",
+      "title": "Anthropic, Micron, Palo Alto Networks and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdHlGT3B5WmY3SU52eUFPMlp2NWlpbDV2WmpHVGJuVnU1S1M1dENvbGg0Y0JhRmNwVHV3UmlNWlp5eTQyb25FQ2FlTjJYUGpTRW5XMkJDQk1zMFF2S2JTLWhab2NFVTBXMm1oajlmTWNZQmkxRTJjMF9OQnBYTlk3YWw3ZGF4c044blhmbUk5OGp3Zm1DX283UmxqeFo2QW4wVkVRZnlCYkxaRHNXX3dMbW5nMURIVkt1ZHVQaHJnbEFLbWlCMGJjMGd6bm9zR0o3a19YWUVuQVFVbTZOeXgwRVlkTHZ0SHVqdkI1ZjhR?oc=5",
+      "source": "Benzinga",
+      "published": "Fri, 01 Jan 2027 13:43:33 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1148,20 +1166,20 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Why Coinbase Through ETFs Looks Different After The Court Block - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm5sd0YtNzNla1RfNnIwWW9FanNqWU0xdmRUNzRCVmJ5RjYxQjZtNUtOdGtBTDBMWi0yOWw4Rkp2dlhNNlc1S184Y2ROUk5hRHg3dUpWdVd3SlZjLXRPdXp3V2lYNnZUQ2ZHdUVFUmJjdkppYjZrZUliWXQ5NVVBNmZuamtnSHZ0SnY5a0hiNlZHVkJJcXpZRS11T0VXU0E?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 30 Dec 2026 13:08:41 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
       "source": "The Motley Fool",
       "published": "Tue, 29 Dec 2026 20:00:02 GMT",
       "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "Why Coinbase Through ETFs Looks Different After The Court Block - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm5sd0YtNzNla1RfNnIwWW9FanNqWU0xdmRUNzRCVmJ5RjYxQjZtNUtOdGtBTDBMWi0yOWw4Rkp2dlhNNlc1S184Y2ROUk5hRHg3dUpWdVd3SlZjLXRPdXp3V2lYNnZUQ2ZHdUVFUmJjdkppYjZrZUliWXQ5NVVBNmZuamtnSHZ0SnY5a0hiNlZHVkJJcXpZRS11T0VXU0E?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 30 Dec 2026 13:08:41 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1184,15 +1202,6 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 30 Dec 2026 19:54:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
       "source": "The New York Times",
@@ -1202,10 +1211,10 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
-      "source": "Newsweek",
-      "published": "Thu, 31 Dec 2026 14:36:00 GMT",
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 30 Dec 2026 19:54:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1228,11 +1237,20 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 11:01:14 GMT",
+      "category": "美股大市",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 17:06:14 +0000",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
+      "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 17:05:01 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1261,24 +1279,6 @@
       "source": "美股大市",
       "published": "Fri, 01 Jan 2027 15:12:44 +0000",
       "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
-      "link": "https://www.fool.com/investing/2027/01/01/the-stock-market-is-flashing-a-rare-warning-heading-into-2027-here-s-what-history-says-could-happen-next/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 13:40:02 +0000",
-      "sentiment": "bearish",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple",
-      "link": "https://247wallst.com/investing/2027/01/01/warren-buffett-had-access-to-the-best-money-managers-on-earth-his-investing-instructions-for-his-wife-were-almost-ridiculously-simple/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 13:33:51 +0000",
-      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1328,7 +1328,7 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（Fed & 息率）：Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CN"
+      "message": "重要宏觀/突發消息（Fed & 息率）：Traders expect three Fed rate hikes by June as inflation risks rise - Reuters"
     }
   ],
   "analysis": {
