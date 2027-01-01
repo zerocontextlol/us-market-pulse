@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T22:41:08Z",
+    "updatedAtHkt": "2027-01-02 06:41 HKT",
+    "mode": "daily",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局鷹派紀要與地緣政治風險夾擊，美股震盪走低",
+    "summary": "最新FOMC會議紀要顯示通脹進展停滯，官員甚至討論進一步加息，疊加特朗普新關稅及中東地緣局勢緊張，令「聖誕升浪」幻滅。VIX飆升逾5%至17.69，國債孳息率跳升，TLT受壓大跌1.74%。大市ETF如SPY、QQQ全面回落，資金轉入防守或避險資產，短線大市面臨較大沽壓，操作上宜保持謹慎，嚴控注碼。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T22:33:39Z",
     "updatedAtHkt": "2027-01-02 06:33 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T10:43:55Z",
-    "updatedAtHkt": "2026-12-30 18:43 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治升溫夾擊中概限制，美股盤前承壓震盪",
-    "summary": "美股盤前受古巴軍事打擊、中國監管限制及地緣政治緊張局勢影響，市場風險偏好（Risk Appetite）顯著降溫。大市如 SPY、QQQ 輕微回吐，VIX 微微回升至 15.72。聯準會（Fed）貨幣政策走向及 2027 年通脹憂慮持續發酵，加上川普再度施壓要求降息，令債市與匯市波動加劇。資金由 AI 晶片及高估值科技股流出，呈現局部板塊輪動格局。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "gemini"
   }
 ]
