@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T22:41:08Z",
-  "updatedAtHkt": "2027-01-02 06:41 HKT",
-  "mode": "daily",
+  "updatedAtUtc": "2027-01-01T23:30:39Z",
+  "updatedAtHkt": "2027-01-02 07:30 HKT",
+  "mode": "hourly",
   "marketSession": {
     "status": "after",
     "label": "盤後交易",
-    "etTime": "2027-01-01 17:41 EST"
+    "etTime": "2027-01-01 18:30 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -965,24 +965,6 @@
       "trend": "偏弱整理"
     },
     {
-      "symbol": "XLE",
-      "name": "Energy Select Sector SPDR",
-      "type": "ETF",
-      "categoryId": "sectors",
-      "categoryName": "其他板塊",
-      "price": 62.74,
-      "prevClose": 62.67,
-      "changePct": 0.11,
-      "change5dPct": 1.95,
-      "dayHigh": 63.4,
-      "dayLow": 62.49,
-      "sma20": 60.86,
-      "rsi14": 55.7,
-      "atr14": 1.15,
-      "volRatio": 0.76,
-      "trend": "上升趨勢"
-    },
-    {
       "symbol": "XLI",
       "name": "Industrial Select Sector SPDR",
       "type": "ETF",
@@ -1075,21 +1057,30 @@
       "urgent": true
     },
     {
+      "category": "Fed & 息率",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 17:38:19 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
       "category": "政治 & 外交",
       "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
       "source": "Mining.com",
       "published": "Fri, 01 Jan 2027 00:52:33 GMT",
       "sentiment": "neutral",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
-      "sentiment": "bearish",
       "urgent": true
     },
     {
@@ -1166,6 +1157,15 @@
     },
     {
       "category": "Crypto 相關",
+      "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5",
+      "source": "Nasdaq",
+      "published": "Thu, 31 Dec 2026 11:22:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
       "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
       "source": "The Motley Fool",
@@ -1179,15 +1179,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm5sd0YtNzNla1RfNnIwWW9FanNqWU0xdmRUNzRCVmJ5RjYxQjZtNUtOdGtBTDBMWi0yOWw4Rkp2dlhNNlc1S184Y2ROUk5hRHg3dUpWdVd3SlZjLXRPdXp3V2lYNnZUQ2ZHdUVFUmJjdkppYjZrZUliWXQ5NVVBNmZuamtnSHZ0SnY5a0hiNlZHVkJJcXpZRS11T0VXU0E?oc=5",
       "source": "Yahoo Finance",
       "published": "Wed, 30 Dec 2026 13:08:41 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
-      "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5",
-      "source": "Nasdaq",
-      "published": "Thu, 31 Dec 2026 11:22:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1206,15 +1197,6 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
       "source": "WSJ",
       "published": "Wed, 30 Dec 2026 19:54:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
-      "source": "Newsweek",
-      "published": "Thu, 31 Dec 2026 14:36:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1282,30 +1264,30 @@
       "urgent": false
     },
     {
-      "category": "醫療保健",
-      "title": "Could Viking Therapeutics Be the Next Eli Lilly? Here's What Has to Go Right in 2027. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEZKel9jUTdQSHBybmtjaG5YUy1EYVZyQ0NZU1FfZjItQ1pncHNkN0RPZjBNanNycVdJVFh6azJVQ01PZmwzWVdYT1ZxZmlXUHRNa2VTdXpPT0xpbTd4enNnNnY1ODNpQjBVVjlSM2habVBDTXN3OGlkelpSMnFRV08tY3B1bFo4NzVsSnVRcWpEX05KaXI2MVpSdHFqMm9GSENLWHJya1gyZnpmTk9Fc2R2ZVVha2hnTVhPeU0zdC1sSzA?oc=5",
-      "source": "The Motley Fool",
-      "published": "Thu, 31 Dec 2026 10:02:02 GMT",
+      "category": "航太 & 衛星",
+      "title": "Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya’s Research Shows - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM0FtVzhNbjJKTmtHc3dQcFExWWFrbkFZR3U2aHZZVWZ6MnhXdG4yeWNnTVlxU1gzM3RkYVp1ZFpPNWE0cnpYV195YjVLNnF2WUN3V1BGWmJpZkNQbFBQblU4TkV3V0NYMnhhSVJYVWk0b2pwNUJfbHpOcnRmcDJDSGFIYkpuRk9NVmNXdm9nS1Y0clBLSjhtQTRzbW0wUGNpNVlPcVRvT20tb2JfR0ZjaHhZRGxZajg3anpLS0lwQ3N4VXZ0MjVHSjhPalNXRGtPbEk1VjJXMENXdlZrU3FZaGp3OTlLUQ?oc=5",
+      "source": "Stocktwits",
+      "published": "Fri, 01 Jan 2027 10:51:50 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "醫療保健",
-      "title": "Eli Lilly’s New Year’s Resolution: Turn January Dieters Into Long-Term GLP-1 Buyers - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU183TVg5QnNjTnZCaHJYSFRZa3R2NGI5SFoyWnJKX2dqQTI0NFpoeU5jbWdQMlpYU3dWRXQ2Y3phWWJpM1dRTXphX194dFBzaGk5NEI0aTdtYUZuZ0pYb2ttOWNYdjFETEg0MUl0blZPNU41NENLdmMwUkVjNFotbGxhT0JibDdTLXJ3Zw?oc=5",
-      "source": "Barron's",
-      "published": "Thu, 31 Dec 2026 13:25:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "醫療保健",
-      "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUNGSTdGbzgydW1nRWFvZWtLUTQxenFmbjVZNDJwVEdBTW9rMV8xdER0SkNpay0tWFBXU1EtX2dZUTlqaE1WSlNKOTJvWndrV21Ud2FnRU1tdk1Ha3dldXhIQWd0WlNtYnF6dVRVS3NmSmNDU3o0WjNzSllOZlhqSnVCMVAySDFteHNkRF9ybWlYeHZQdVJ3LU9HaUI?oc=5",
+      "category": "航太 & 衛星",
+      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW5BdmhGUWRvd3U0X0cyNDhOZ0xud21rSlByT19zUi14VkZZSVcxOTlYMGlmeHFOWWNEVGRaLUp4MU9rcEF3UnhRZDJwOERmZDFkTW45YnFFUm14YnJMbU9vUFdlV3RTalM2UHBYUWJ6aGZWZVVYWEp0T18wZVpGM0diTTNEeDlTRnMtLUMxSDlhU0tEVjlNRQ?oc=5",
       "source": "Yahoo Finance",
-      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
-      "sentiment": "bullish",
+      "published": "Thu, 31 Dec 2026 01:31:48 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "Is SpaceX the Best Space Stock for 2027? Not So Fast. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlRpRGdMUjA1RnRSSHRLZDh3b3FvOE1IMkhib3RpallvbmpfOUszQ2laQjg5bDY0Z2twenhSUGN2bGJZcHI0S1k3WlNnd01jYlB4YmowemtfbThrUm9wSDFKMHFTVkwwZ3FZRUlXWXA4bjhGQ3JFQ1F5TkNGd2paV2s3YWFoR1JiNVdJRUNhUm15YmtydnZ2YVJR?oc=5",
+      "source": "The Motley Fool",
+      "published": "Thu, 31 Dec 2026 01:01:00 GMT",
+      "sentiment": "neutral",
       "urgent": false
     }
   ],
@@ -1334,17 +1316,17 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局鷹派紀要與地緣政治風險夾擊，美股震盪走低",
-    "summary": "最新FOMC會議紀要顯示通脹進展停滯，官員甚至討論進一步加息，疊加特朗普新關稅及中東地緣局勢緊張，令「聖誕升浪」幻滅。VIX飆升逾5%至17.69，國債孳息率跳升，TLT受壓大跌1.74%。大市ETF如SPY、QQQ全面回落，資金轉入防守或避險資產，短線大市面臨較大沽壓，操作上宜保持謹慎，嚴控注碼。",
+    "headline": "聯儲局會議紀錄偏鷹兼華盛頓關稅亂局夾擊，美股大市回吐VIX抽升",
+    "summary": "聯儲局最新FOMC會議紀錄顯示官員憂慮通脹停滯並開口討論進一步加息，加上華盛頓實施精煉金屬關稅及地緣政治局勢緊張（對伊朗憂慮），成功「殺死」聖誕升勢。大市全面回吐，SPY及QQQ分別跌0.85%與1.06%，VIX扯高逾5%至17.69。避險資金流向GLD（+1.44%）及IBIT等Crypto相關資產。短線市場面臨宏觀利率重估與政策摩擦雙重壓頂，操作宜保持防守。",
     "keyDrivers": [
-      "聯儲局最新會議紀要暗示通脹進展停滯，市場憂慮未來將有進一步 rate hikes",
-      "地緣政治風險升溫，市場憂慮美軍對伊朗採取行動，推動油價與孳息率上升",
-      "華府實施精煉金屬銅關稅，打擊市場情緒並增加通脹壓力"
+      "聯儲局12月會議紀錄釋放強烈鷹派信號，市場對通脹憂慮升溫並憂慮進一步Rate Hikes",
+      "川普政府落實對精煉銅等實施關稅，加上中東地緣政治風險升溫推高油價",
+      "AI標杆Anthropic（ANT）因私隱醜聞單日急挫5.65%，拖累科技及AI板塊情緒"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關 (IBIT, MSTR) - 雖整體市場疲弱，但比特幣 ETF 及概念股逆市展現抗跌力與資金流入。",
-      "最弱板塊：AI / 晶片 (ANT, SMH, MU) - Anthropic 隱私醜聞拖累 ANT 大跌逾5%，加上高估值科技股回吐，晶片股普遍顯著受壓。",
-      "其他值得留意輪動：能源 (XLE) 在油價上升支持下表現相對硬淨，而避險情緒下黃金 (GLD) 亦見資金垂青。"
+      "最強板塊與原因：Crypto相關（如 IBIT +2.05%, MSTR +2.69%），資金在宏觀動盪中尋找另類避險與投機出口",
+      "最弱板塊與原因：AI / 晶片與航太衛星（如 ANT -5.65%, ITA -1.87%），受個別股份醜聞及關稅政策與地緣政治拖累",
+      "其他值得留意輪動：黃金與防守類資產（GLD +1.44%），顯示資金短暫撤出高估值股份轉趨保守"
     ],
     "shortTermSetups": [
       {
@@ -1354,26 +1336,12 @@
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.20",
+        "topProfit": "$30.60",
         "stopLoss": "$26.10",
-        "riskReward": "1 : 1.9",
-        "timeframe": "1-5 個交易日",
-        "thesis": "Crypto 板塊逆市有資金流入，IBIT 近期 5 日累積反彈逾 4%，RSI 處於 56.4 健康水平，有望挑戰 $30.60 目標。",
-        "invalidation": "若跌穿 SMA20 約 $26.87 支撐並失守 $26.10 則走勢轉弱。"
-      },
-      {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$62.00 - $62.74",
-        "topProfit": "$65.50",
-        "stopLoss": "$60.50",
-        "riskReward": "1 : 1.8",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受中東地緣局勢及油價上升刺激，能源板塊抗跌力強，短線順勢吸納具防守兼抗通脹概念。",
-        "invalidation": "若油價急回且跌穿 SMA20 約 $60.86 則應止損。"
+        "riskReward": "1 : 2.2",
+        "timeframe": "3-7 個交易日",
+        "thesis": "比特幣ETF近期錄得持續資金流入，在傳統大市受壓之際逆市走強，技術上企穩SMA20上方，短線momentum向好。",
+        "invalidation": "若失守SMA20約 $26.87 或跌穿 $26.10 止蝕位則圖表轉弱"
       },
       {
         "symbol": "GLD",
@@ -1381,30 +1349,44 @@
         "category": "大市 ETF",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$323.00 - $326.88",
+        "entryZone": "$322.00 - $326.88",
         "topProfit": "$336.00",
-        "stopLoss": "$318.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治緊張與通脹憂慮升溫，資金轉向傳統避險資產黃金，GLD 展現相對大市的抗跌與反彈潛力。",
-        "invalidation": "若失守近期重要 Support 區間或跌破 $318 則建倉邏輯失效。"
+        "stopLoss": "$318.50",
+        "riskReward": "1 : 2.5",
+        "timeframe": "5-10 個交易日",
+        "thesis": "地緣政治風險升溫及通脹憂慮推動避險資金流入黃金，RSI處於38.1低位回暖，具備反彈空間。",
+        "invalidation": "若失守 $318.50 或宏觀利率預期進一步推高美債息壓抑金價則失效"
       },
       {
         "symbol": "ANT",
         "name": "Anthropic",
         "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中低",
+        "confidence": "中",
         "entryZone": "$138.00 - $144.70",
         "topProfit": "$156.00",
-        "stopLoss": "$130.00",
-        "riskReward": "1 : 1.7",
-        "timeframe": "3-10 個交易日",
-        "thesis": "因隱私醜聞單日重挫 5.65%，但短線跌至 SMA20（約 $135.56）附近有望出現超賣反彈，適宜先觀察承接力。",
-        "invalidation": "若量比持續低迷且跌穿 $130 則恐有進一步尋底風險。"
+        "stopLoss": "$132.50",
+        "riskReward": "1 : 1.9",
+        "timeframe": "1-5 個交易日",
+        "thesis": "因私隱醜聞單日大跌5.65%跌勢過急，但長線AI地位仍在，留意ATR14為11.52的波動性，等待超賣反彈機會。",
+        "invalidation": "若跌穿 $132.50 或負面消息持續發酵則放棄撈底"
+      },
+      {
+        "symbol": "XLV",
+        "name": "Health Care Select Sector SPDR",
+        "category": "醫療 / 生科",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$178.50 - $179.66",
+        "topProfit": "$184.00",
+        "stopLoss": "$176.50",
+        "riskReward": "1 : 2.0",
+        "timeframe": "5-10 個交易日",
+        "thesis": "防守性板塊抗跌力較強，股價貼近SMA20 ($180.01) 附近整固，適合在大市震盪期間作低風險配置。",
+        "invalidation": "若整體醫療板塊跌破SMA20支撐並放量下行則失效"
       }
     ],
-    "riskWatch": "需密切留意聯儲局官員言論帶來的利率預期變化、中東地緣政治的進一步發展，以及 VIX 波動率指數會否突破 20 關口引發系統性沽壓。",
+    "riskWatch": "聯儲局鷹派轉向與通脹停滯擔憂將持續對債市與股市構成壓力；同時需密切留意華盛頓關稅落實情況及中東地緣政治（如對伊朗行動風險）會否進一步推高油價與VIX波動率。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
