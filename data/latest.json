@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T20:37:04Z",
-  "updatedAtHkt": "2027-01-02 04:37 HKT",
+  "updatedAtUtc": "2027-01-01T21:20:42Z",
+  "updatedAtHkt": "2027-01-02 05:20 HKT",
   "mode": "check",
   "marketSession": {
-    "status": "regular",
-    "label": "美股開市中",
-    "etTime": "2027-01-01 15:37 EST"
+    "status": "after",
+    "label": "盤後交易",
+    "etTime": "2027-01-01 16:20 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1075,6 +1075,15 @@
       "urgent": true
     },
     {
+      "category": "Fed & 息率",
+      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
+      "sentiment": "neutral",
+      "urgent": true
+    },
+    {
       "category": "政治 & 外交",
       "title": "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed - Fortune",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
@@ -1201,15 +1210,6 @@
       "urgent": false
     },
     {
-      "category": "Fed & 息率",
-      "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5",
-      "source": "Newsweek",
-      "published": "Thu, 31 Dec 2026 14:36:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "政治 & 外交",
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
@@ -1283,10 +1283,10 @@
     },
     {
       "category": "航太 & 衛星",
-      "title": "Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya’s Research Shows - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM0FtVzhNbjJKTmtHc3dQcFExWWFrbkFZR3U2aHZZVWZ6MnhXdG4yeWNnTVlxU1gzM3RkYVp1ZFpPNWE0cnpYV195YjVLNnF2WUN3V1BGWmJpZkNQbFBQblU4TkV3V0NYMnhhSVJYVWk0b2pwNUJfbHpOcnRmcDJDSGFIYkpuRk9NVmNXdm9nS1Y0clBLSjhtQTRzbW0wUGNpNVlPcVRvT20tb2JfR0ZjaHhZRGxZajg3anpLS0lwQ3N4VXZ0MjVHSjhPalNXRGtPbEk1VjJXMENXdlZrU3FZaGp3OTlLUQ?oc=5",
+      "title": "Space Stocks Slide: SpaceX’s Starlink Push Adds To Pressure, RKLB Leads Losses, RDW Holds Up Best - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVVqbWJXZElkbVB3OEpZN1RYeVV6dTNTRWFHbExfNUtOTWg1bXpBZUpObE1VRXhKZ0llWEN0X3pUQ09pYmJPMmFOcW1Ddk5TQ0tSYVhhQk9rTXEwZ0I4OEQ3aG1HQjhYZnhXZ1FqdDRhWTFheTI4amYxeVBpd0VlX2VjbGExbFB4LU1xTE5FV0RYM3BWVS1SU2hPbEZpWFNZN1VlNzhrNFQ0NXR6cE96V2RERjVucklMUDBRNS10cW45QlExU1BjOG5NSVVKUnhwZGFOZFA2X1JJU24y?oc=5",
       "source": "Stocktwits",
-      "published": "Fri, 01 Jan 2027 10:51:50 GMT",
+      "published": "Fri, 01 Jan 2027 01:53:55 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1334,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局釋放鷹派信號夾擊地緣政治風險，美股全面回吐",
-    "summary": "美股今日受壓，主要受FOMC會議記錄顯示通脹進展停滯及聯儲局官員暗示進一步加息影響，債息與油價跳升，VIX急升逾5%。華盛頓新關稅及伊朗地緣政治危機令「Santa Rally」幻滅，大市全面回調，SPY與QQQ跌幅均超1%。資金湧入GLD等避險資產，高估值板塊如AI晶片股遭遇回吐，ANT更因私隱醜聞單日重挫逾5%，市場氣氛轉趨防守。",
+    "headline": "FOMC會議紀要顯示通脹停滯憂慮，疊加地緣政治與銅關稅夾擊，美股承壓收跌，VIX飆升。",
+    "summary": "2027年首個交易日盤後，大市受多重宏觀壓力籠罩。最新FOMC會議紀要顯示聯儲局官員對通脹進展停滯感到憂慮，部分甚至持更強鷹派態度考慮進一步加息，推動Treasury Yields抽升，TLT挫1.74%。加上華盛頓地緣政治摩擦（中東局勢、對精煉銅加徵關稅）及Santa Rally幻滅，SPY下跌0.85%，QQQ下滑1.06%，VIX顯著彈升5.17%至17.69。資金避險情緒升溫，晶片及AI相關股份表現偏弱，而Crypto相關與能源板塊則展現相對韌性。",
     "keyDrivers": [
-      "FOMC會議記錄顯示通脹進展停滯，聯儲局官員重申不排除進一步加息",
-      "華盛頓新關稅政策及中東地緣政治風險（憂慮美國對伊朗採取軍事行動）",
-      "VIX恐慌指數顯著彈升超過5%，市場避險情緒升溫"
+      "聯儲局最新會議紀要透露通脹進展停滯，市場憂慮未來有進一步 Rate Hikes 壓力",
+      "華盛頓地緣政治衝突風險升溫，疊加美國對精煉銅加徵 Tariffs 打擊市場風險偏好",
+      "VIX 顯著上升突破 17.5 關口，顯示市場 Short-term 避險與防禦需求增加"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：黃金及防守型資產（GLD +1.44%）受地緣政治與通脹憂慮推動，成避險資金避難所",
-      "最弱板塊與原因：AI晶片板塊（如ANT -5.65%、MU -2.61%）受高位獲利回吐及個別公司醜聞拖累",
-      "其他值得留意輪動：Crypto相關ETF（如IBIT +2.05%、MSTR +2.69%）逆市展現相對韌性"
+      "最強板塊：Crypto 相關 (如 IBIT、MSTR) — 雖整體大市向下，但受惠資金輪動與 ETF 淨流入支撐，逆市錄得升幅。",
+      "最弱板塊：AI / 晶片 (如 ANT、MU、SOXX) — 受到 Anthropic 隱私醜聞拖累及高估值修正， ANT 單日重挫 5.65%，拖累整個科技板塊。",
+      "其他值得留意輪動：能源板塊 (XLE) 在油價上揚與地緣政治避險下表現抗跌，成資金暫時避風港。"
     ],
     "shortTermSetups": [
       {
-        "symbol": "GLD",
-        "name": "黃金 ETF",
-        "category": "大市 ETF",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$325.00 - $327.00",
-        "topProfit": "$336.50",
-        "stopLoss": "$321.50",
-        "riskReward": "1 : 2.5",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治緊張及聯儲局鷹派言論推升通脹對沖需求，GLD逆市上升，短線有力挑戰SMA20阻力。",
-        "invalidation": "若跌破 $320.00 Support 則上升趨勢失效。"
-      },
-      {
         "symbol": "IBIT",
-        "name": "Bitcoin ETF",
+        "name": "IBIT",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$27.50 - $28.00",
+        "confidence": "中高",
+        "entryZone": "$27.20 - $27.80",
         "topProfit": "$30.50",
-        "stopLoss": "$26.50",
-        "riskReward": "1 : 2.3",
-        "timeframe": "2-5 個交易日",
-        "thesis": "大市回調之際Crypto相關標的逆市錄得資金流入，IBIT企穩SMA20上方，短線技術性反彈動能仍在。",
-        "invalidation": "若失守 $26.00 則多頭形態破位。"
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 2.5",
+        "timeframe": "3-7 個交易日",
+        "thesis": "Crypto 板塊逆市走強，IBIT 短期動能改善，突破 SMA20 ($26.87) 後成交配合，有望挑戰向上目標。",
+        "invalidation": "若跌穿 $26.20 或大市崩盤則止損"
       },
       {
         "symbol": "XLE",
-        "name": "能源 ETF",
+        "name": "XLE",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$62.00 - $62.74",
+        "entryZone": "$62.00 - $62.70",
         "topProfit": "$65.50",
-        "stopLoss": "$60.80",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-8 個交易日",
-        "thesis": "地緣政治危機刺激油價上揚，能源板塊受惠於通脹預期及供應憂慮，走勢明顯強於大市。",
-        "invalidation": "若油價急跌令 XLE 跌穿 SMA20 ($60.86) 則止損離場。"
+        "stopLoss": "$60.50",
+        "riskReward": "1 : 2.0",
+        "timeframe": "3-5 個交易日",
+        "thesis": "地緣政治緊張與油價彈升直接利好能源板塊，XLE 處於 SMA20 ($60.86) 上方，具備防禦性反彈空間。",
+        "invalidation": "跌破 $60.00 均線支持則失效"
       },
       {
-        "symbol": "SPY",
-        "name": "標普500 ETF",
+        "symbol": "GLD",
+        "name": "GLD",
         "category": "大市 ETF",
-        "direction": "HEDGE",
+        "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$722.00 - $724.00",
-        "topProfit": "$702.00",
-        "stopLoss": "$733.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "1-3 個交易日",
-        "thesis": "大市受VIX上升及鷹派聯儲局雙重夾擊，SPY失守部分短線均線，短線偏淡可作對沖佈局。",
-        "invalidation": "若企穩重返 $735.00 以上則需解除淡倉。"
+        "entryZone": "$324.00 - $326.80",
+        "topProfit": "$335.00",
+        "stopLoss": "$320.00",
+        "riskReward": "1 : 2.3",
+        "timeframe": "5-10 個交易日",
+        "thesis": "聯儲局鷹派紀要與地緣政治風險令資金尋求避險，黃金 ETF (GLD) 單日逆市漲 1.44%，短線避險情緒支撐買盤。",
+        "invalidation": "跌破 $319.00 支撐線"
+      },
+      {
+        "symbol": "ANT",
+        "name": "ANT",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$138.00 - $144.00",
+        "topProfit": "$156.00",
+        "stopLoss": "$132.50",
+        "riskReward": "1 : 2.2",
+        "timeframe": "5-10 個交易日",
+        "thesis": "因隱私醜聞單日重挫 5.65%，但現價仍高於 SMA20 ($135.56)，關注超跌後的技術性反彈機會，但須嚴控風險。",
+        "invalidation": "跌穿 SMA20 ($135.56) 代表賣壓持續"
       }
     ],
-    "riskWatch": "需密切留意中東地緣政治局勢有否進一步惡化，以及債市孳息率向上突破對高估值科技股帶來的持續估值壓縮壓力。",
+    "riskWatch": "需高度警惕聯儲局持續鷹派言論對美債收益率的推升作用，以及地緣政治突發事件引發 VIX 進一步飆升的系統性風險。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T21:20:42Z",
+    "updatedAtHkt": "2027-01-02 05:20 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要顯示通脹停滯憂慮，疊加地緣政治與銅關稅夾擊，美股承壓收跌，VIX飆升。",
+    "summary": "2027年首個交易日盤後，大市受多重宏觀壓力籠罩。最新FOMC會議紀要顯示聯儲局官員對通脹進展停滯感到憂慮，部分甚至持更強鷹派態度考慮進一步加息，推動Treasury Yields抽升，TLT挫1.74%。加上華盛頓地緣政治摩擦（中東局勢、對精煉銅加徵關稅）及Santa Rally幻滅，SPY下跌0.85%，QQQ下滑1.06%，VIX顯著彈升5.17%至17.69。資金避險情緒升溫，晶片及AI相關股份表現偏弱，而Crypto相關與能源板塊則展現相對韌性。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T19:55:43Z",
     "updatedAtHkt": "2027-01-02 03:55 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T08:53:26Z",
-    "updatedAtHkt": "2026-12-30 16:53 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治升溫夾擊科技晶片股回吐，大市假期前夕偏軟",
-    "summary": "美股在古巴軍事打擊及中國限制措施等政經陰霾下表現反覆，標普SPY及納指QQQ分別收跌0.31%與0.58%。AI晶片股如MU與SOXX顯著受壓，資金避險情緒升溫，VIX微升至15.8。宏觀上市場關注2027年通脹及聯儲局FOMC息率走勢，叠加加密貨幣ETF資金流出（IBIT等出現贖回潮），整體交投相對清淡，資金在能源及部分生科股中尋找庇護。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]
