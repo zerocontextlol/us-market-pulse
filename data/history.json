@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T03:52:48Z",
+    "updatedAtHkt": "2027-01-01 11:52 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局偏鷹言論夾擊地緣關稅風險，美股年結前震盪回吐",
+    "summary": "截至2026年12月31日休市，美股在年底交投中承壓回落。聯儲局FOMC會議紀要顯示官員擔憂通脹停滯並開口討論進一步加息，加上中東伊朗局勢緊張及特朗普突發關稅（油銅大升）引發滯脹憂慮，VIX急彈逾5%至17.69。大市ETF如SPY與QQQ普遍跌逾1%，資金流向防守及避險資產，債市TLT跌勢顯著，高位AI晶片與防禦股同步震盪調整。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T02:50:02Z",
     "updatedAtHkt": "2027-01-01 10:50 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.5,
     "qqqChangePct": -0.78,
     "topSetup": "MRNA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T17:42:57Z",
-    "updatedAtHkt": "2026-12-30 01:42 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治緊張與Fed利率憂慮夾擊，美股開市偏軟，資金湧入能源避險",
-    "summary": "美股於2026年12月29日開市中呈現震盪回吐格局。大市受美國針對古巴軍事打擊引發的地緣政治緊張、中國限制措施，以及聯儲局在政治壓力下加息的滯後影響所壓抑，SPY、QQQ 等主要 ETF 普遍下跌。VIX 微升至 15.79 反映市場避險情緒升溫。AI 晶片股如 MU、NVDA 錄得回調，而能源板塊（XLE）逆市走強（+1.23%），反映資金正從高位科技股流向防守與實物資產。",
-    "spyChangePct": -0.38,
-    "qqqChangePct": -0.39,
-    "topSetup": "XLE",
     "engine": "gemini"
   }
 ]
