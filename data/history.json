@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T10:44:53Z",
+    "updatedAtHkt": "2027-01-01 18:44 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "聯儲局局息率憂慮升溫聯同地緣政治緊張，美股盤前全線受壓回吐。",
+    "summary": "聯儲局最新會議紀要顯示官員憂慮通脹停滯並傾向進一步加息，疊加伊朗地緣衝突及關稅陰霾引發能源價格急升，美股大市受壓。標普500 (SPY) 與納指 (QQQ) 盤前分別回落逾1%及1.06%，VIX恐慌指數飆升逾5%至17.69。資金避險情緒升溫，債市受壓，而地緣與關稅因素帶動油價、銅價及黃金 (GLD) 上揚。AI板塊個別股份（如ANT急挫逾5%）遇壓，短線資金轉趨保守，建議密切留意 Support 位防守情況。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T09:47:42Z",
     "updatedAtHkt": "2027-01-01 17:47 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "SPY",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T22:41:02Z",
-    "updatedAtHkt": "2026-12-30 06:41 HKT",
-    "mode": "daily",
-    "sentiment": "cautious",
-    "sentimentLabel": "波動審慎",
-    "headline": "大市 波動審慎：SPY -0.31% / QQQ -0.58% / VIX 15.55",
-    "summary": "美股整體表現波動審慎，標普 ETF（SPY）變動 -0.31%，納指 ETF（QQQ）變動 -0.58%，恐慌指數 VIX 報 15.55。 目前偵測到 5 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "rule-based"
   }
 ]
