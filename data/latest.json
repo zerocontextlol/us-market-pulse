@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T17:26:49Z",
-  "updatedAtHkt": "2027-01-02 01:26 HKT",
+  "updatedAtUtc": "2027-01-01T18:06:03Z",
+  "updatedAtHkt": "2027-01-02 02:06 HKT",
   "mode": "check",
   "marketSession": {
     "status": "regular",
     "label": "美股開市中",
-    "etTime": "2027-01-01 12:26 EST"
+    "etTime": "2027-01-01 13:06 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1085,15 +1085,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "source": "Reuters",
-      "published": "Thu, 31 Dec 2026 17:38:19 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
       "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
       "source": "Mining.com",
@@ -1148,11 +1139,11 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Anthropic, Micron, Palo Alto Networks and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdHlGT3B5WmY3SU52eUFPMlp2NWlpbDV2WmpHVGJuVnU1S1M1dENvbGg0Y0JhRmNwVHV3UmlNWlp5eTQyb25FQ2FlTjJYUGpTRW5XMkJDQk1zMFF2S2JTLWhab2NFVTBXMm1oajlmTWNZQmkxRTJjMF9OQnBYTlk3YWw3ZGF4c044blhmbUk5OGp3Zm1DX283UmxqeFo2QW4wVkVRZnlCYkxaRHNXX3dMbW5nMURIVkt1ZHVQaHJnbEFLbWlCMGJjMGd6bm9zR0o3a19YWUVuQVFVbTZOeXgwRVlkTHZ0SHVqdkI1ZjhR?oc=5",
-      "source": "Benzinga",
-      "published": "Fri, 01 Jan 2027 13:43:33 GMT",
-      "sentiment": "neutral",
+      "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Wed, 30 Dec 2026 20:34:00 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1233,6 +1224,15 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
       "source": "WSJ",
       "published": "Thu, 31 Dec 2026 20:09:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 11:01:14 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1334,77 +1334,77 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局議息紀要釋放鷹派信號，美股受壓震盪偏軟",
-    "summary": "美股開市中，大市受壓回落，SPY跌0.85%、QQQ跌1.06%，VIX扯高逾5%至17.69，反映市場避險情緒升溫。宏觀面上，聯儲局會議紀要顯示官員憂慮通脹進展停滯，甚至對更大加息幅度持開放態度；疊加中東局勢緊張（伊朗戰爭能源衝擊令油價及通脹預期升溫）及新關稅政策，債市受壓（TLT挫1.74%）。資金流向避險板塊，晶片股（如ANT急挫5.65%）及高估值科技股領跌，短線策略宜嚴控注碼，聚焦防守。",
+    "headline": "通脹憂慮升溫疊加華府關稅干擾，美股開市全線受壓",
+    "summary": "今日美股開市中，大市普遍向下，SPY跌0.85%、QQQ跌1.06%，VIX扯高至17.69（+5.17%），反映市場避險情緒升溫。宏觀面上，交易員預期聯儲局（Fed）因通脹風險及進展停滯，可能於6月前加息三次，會議紀要亦顯示鷹派立場，打擊Santa Rally幻想。同時，華府對精煉金屬實施關稅及地緣政治緊張，進一步衝擊債市與風險資產。資金流向方面，防守及避險資產如GLD逆市上升，晶片及航太板塊則表現疲弱。",
     "keyDrivers": [
-      "聯儲局議釋放更強鷹派訊號，部分官員對進一步加息及更大動作持開放態度",
-      "中東地緣政治緊張（伊朗戰爭與美國潛在打擊憂慮）推高能源價格及通脹預期",
-      "新關稅落地加劇市場對全球貿易與供應鏈成本嘅憂慮"
+      "聯儲局議息會議紀要顯示通脹進展停滯，市場定價預期6月前有三次加息壓力",
+      "華府實施精煉金屬關稅及地緣政治風險升溫，打擊市場情緒並推高VIX",
+      "債息向上、TLT顯著回落（-1.74%），對高估值股份構成壓力"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：XLE（能源）表現相對硬淨，受惠於中東局勢與能源震盪帶動油價上升",
-      "最弱板塊與原因：AI / 晶片板塊（如 ANT、MU、SMH）捱沽，受高估值回調及單日重挫拖累",
-      "其他值得留意輪動：Crypto 相關 ETF（如 IBIT）展現抗跌力逆市微升，顯示部分投機資金短線轉向加密貨幣尋找機會"
+      "最強板塊：黃金/貴金屬（GLD +1.44%）受避險資金追捧逆市走強",
+      "最弱板塊：AI / 晶片板塊（如 MU -2.61%、ANT -5.65%）沽壓顯著，受科技股回調拖累",
+      "其他輪動：Crypto相關ETF（IBIT）及能源板塊表現相對具防守及波動性"
     ],
     "shortTermSetups": [
       {
+        "symbol": "IBIT",
+        "name": "IBIT",
+        "category": "Crypto 相關",
+        "direction": "LONG",
+        "confidence": "中高",
+        "entryZone": "$27.20 - $27.80",
+        "topProfit": "$30.50",
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 2.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短期逆市抗跌並錄得資金流入，突破SMA20（$26.87）後買盤動力仍在，技術上有望挑戰上方阻力。",
+        "invalidation": "若跌穿 $26.20 支撐則候低觀望"
+      },
+      {
         "symbol": "GLD",
-        "name": "黃金 ETF",
+        "name": "GLD",
         "category": "大市 ETF",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$325.00 - $327.50",
+        "entryZone": "$324.00 - $326.50",
         "topProfit": "$336.00",
-        "stopLoss": "$321.50",
-        "riskReward": "1 : 2.4",
-        "timeframe": "1-5 個交易日",
-        "thesis": "地緣政治風險升溫及通脹憂慮推動避險資金流入黃金，現價 $326.88 剛好企在 SMA20 附近，RSI 處於 38.1 嘅合理整理區間，有條件反彈挑戰前阻力。",
-        "invalidation": "若失守 ATR 波動區間並跌穿 $320.00 則避險邏輯暫時失效"
+        "stopLoss": "$319.50",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-7 個交易日",
+        "thesis": "地緣政治風險及通脹隱憂升溫，避險資金流入金市，GLD逆市造好，順勢逢低吸納博避險情緒持續。",
+        "invalidation": "若失守 $319.50 則代表避險情緒消退"
       },
       {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
-        "category": "Crypto 相關",
+        "symbol": "ANT",
+        "name": "ANT",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$140.00 - $144.50",
+        "topProfit": "$156.00",
+        "stopLoss": "$132.50",
+        "riskReward": "1 : 1.9",
+        "timeframe": "3-5 個交易日",
+        "thesis": "單日急跌逾5%至接近SMA20（$135.56）附近，雖然基本面有機構支持，但短線超賣後需觀察是否能在Support位築底。",
+        "invalidation": "若放量跌穿 SMA20（$135.56）則暫停撈底"
+      },
+      {
+        "symbol": "LMT",
+        "name": "LMT",
+        "category": "航太 / 衛星",
         "direction": "LONG",
         "confidence": "中",
-        "entryZone": "$27.50 - $27.90",
-        "topProfit": "$30.00",
-        "stopLoss": "$26.50",
-        "riskReward": "1 : 1.7",
-        "timeframe": "1-5 個交易日",
-        "thesis": "大市弱勢下逆市上升（+2.05%），突破 SMA20（$26.87），配合資金流入與市場 sentiment washouts 完畢後嘅短線反彈動能。",
-        "invalidation": "跌穿 SMA20 支撐位（約 $26.80）代表短期升勢中止"
-      },
-      {
-        "symbol": "XLE",
-        "name": "能源 ETF",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$62.00 - $62.80",
-        "topProfit": "$65.00",
-        "stopLoss": "$61.00",
+        "entryZone": "$622.00 - $628.00",
+        "topProfit": "$650.00",
+        "stopLoss": "$610.00",
         "riskReward": "1 : 1.8",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受中東戰事及能源衝擊新聞刺激，油價與能源板塊抗跌力強，現價 $62.74 穩企 SMA20（$60.86）之上，順勢捕捉資金避險轉板塊效應。",
-        "invalidation": "失守 SMA20 支撑或地緣局勢突發緩和"
-      },
-      {
-        "symbol": "XLE",
-        "name": "能源 ETF",
-        "category": "其他板塊",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$62.00 - $62.80",
-        "topProfit": "$65.00",
-        "stopLoss": "$61.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受中東戰事及能源衝擊新聞刺激，油價與能源板塊抗跌力強，現價 $62.74 穩企 SMA20（$60.86）之上，順勢捕捉資金避險轉板塊效應。",
-        "invalidation": "失守 SMA20 支撑或地緣局勢突發緩和"
+        "timeframe": "2-5 個交易日",
+        "thesis": "地緣政治緊張刺激國防需求，LMT守穩SMA20（$614.09）上方，走勢相對大市硬淨，具防守性抗跌力。",
+        "invalidation": "若跌穿 $610.00 或 SMA20 則走勢轉弱"
       }
     ],
-    "riskWatch": "VIX 扯高至 17.69（單日升逾 5%），聯儲局鷹派紀要與中東地緣政治隨時引發市場劇烈波動，需防範大市（如 SPY、QQQ）進一步向下試探 Support。",
+    "riskWatch": "需高度警惕利率期貨對聯儲局加息預期的進一步定價、VIX波動率指數持續攀升帶來的系統性沽壓，以及中東地緣局勢對油價及環球市場的即時衝擊。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }

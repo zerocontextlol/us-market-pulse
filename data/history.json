@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T18:06:03Z",
+    "updatedAtHkt": "2027-01-02 02:06 HKT",
+    "mode": "check",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "通脹憂慮升溫疊加華府關稅干擾，美股開市全線受壓",
+    "summary": "今日美股開市中，大市普遍向下，SPY跌0.85%、QQQ跌1.06%，VIX扯高至17.69（+5.17%），反映市場避險情緒升溫。宏觀面上，交易員預期聯儲局（Fed）因通脹風險及進展停滯，可能於6月前加息三次，會議紀要亦顯示鷹派立場，打擊Santa Rally幻想。同時，華府對精煉金屬實施關稅及地緣政治緊張，進一步衝擊債市與風險資產。資金流向方面，防守及避險資產如GLD逆市上升，晶片及航太板塊則表現疲弱。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T16:43:51Z",
     "updatedAtHkt": "2027-01-02 00:43 HKT",
     "mode": "check",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T05:50:15Z",
-    "updatedAtHkt": "2026-12-30 13:50 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治緊張升溫拖累大市，美股全線偏軟呈震盪觀望",
-    "summary": "截至2026年12月30日休市，美股受美國針對古巴之軍事打擊及中美地緣緊張局勢拖累，市場 Risk-off 情緒升溫，大市收低。SPY與QQQ分別跌0.31%及0.58%，資金避險令美元走強，黃金（GLD）重挫1.45%。晶片股（SOXX、MU）捱沽，AI與Crypto板塊資金流出明顯；惟能源板塊（XLE）逆市向好。短期市場焦點轉向Fed 2027年息率路徑及通脹憂慮，VIX微升但仍在低位，建議短線保持謹慎。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "gemini"
   }
 ]
