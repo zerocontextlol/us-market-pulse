@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T12:48:33Z",
+    "updatedAtHkt": "2027-01-01 20:48 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "中東地緣政治衝擊推高能源價，通脹升溫與加息憂慮拖累美股震盪偏軟",
+    "summary": "盤前市場受伊朗戰事引發之能源震盪影響，推高燃油及通脹預期，聯儲局（Fed）會議紀要顯示官員憂慮通脹進展停滯甚至考慮進一步加息。美股大市（SPY、QQQ）受壓，VIX 抽升逾 5%，避險情緒升溫，國債孳息率上升（TLT 跌 1.74%）。板塊方面，地緣與關稅憂慮夾擊，資金流向防守或避險資產，加密貨幣相關 ETF（如 IBIT）逆勢錄得資金流入，表現相對抗跌。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T11:40:43Z",
     "updatedAtHkt": "2027-01-01 19:40 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.32,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T00:51:07Z",
-    "updatedAtHkt": "2026-12-30 08:51 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "古巴空襲與中國限制政策拖累美股期貨，大市震盪回吐",
-    "summary": "今日美股受地緣政治（古巴軍事打擊）及中國出口限制等宏觀消息衝擊，大市期貨表現受壓，標普 500 (SPY) 與納指 (QQQ) 偏軟。AI 及晶片板塊如 SOXX、MU 出現明顯回吐，而資金則流向能源 (XLE) 等防守或資源板塊。VIX 微升至 15.55，市場觀望情緒濃厚，等待 FOMC 會議紀要與進一步外交動向。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "SPY",
-    "engine": "gemini"
   }
 ]

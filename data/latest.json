@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-01T11:40:43Z",
-  "updatedAtHkt": "2027-01-01 19:40 HKT",
+  "updatedAtUtc": "2027-01-01T12:48:33Z",
+  "updatedAtHkt": "2027-01-01 20:48 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "pre",
     "label": "盤前交易",
-    "etTime": "2027-01-01 06:40 EST"
+    "etTime": "2027-01-01 07:48 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1058,15 +1058,6 @@
   "news": [
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-      "source": "CNBC",
-      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "Fed & 息率",
       "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm5vOTdFbEl0RVVuUzFqaVNfQi1YcVR6SV9IcHMwS01zemlRbXBFWUthYTNPMUVFZ0NUcEp4UmdFRGVZWWJwVzhyUUNxaS03Z1pwVHd1bm5YdEZLYVJTT2ZWUTQyb1pEdHVxWUdJNHlUd1lFUUE0RkpRSzhEdDRod2htRmxaMVFLNlpsZC1faEY4LXRldFdzX3V5SzRFdzlQQ0IzVUVUTDXSAa4BQVVfeXFMUE8zcXVCMER6Y2dNRHVhVWh4LXdUdUV3aEoxb0l4aUJVZUFkX09iRHQtUFM0c2J1V1ZqSkg2Y2ljaklfUFVRRGFlbzNqX18tak9tQmRlSkhsbnZMeFZQYkxLMU9seEFodUQ1UEFVSlpJMlVNTVU5TTUxWHd2WkJzZHdRNC04a3Z5QTExWU03Vl82Tkd5VUlOVm41MUdIVXE1T0VkNGdfRGhyNE9oaldR?oc=5",
       "source": "Fox Business",
@@ -1076,20 +1067,20 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
-      "sentiment": "neutral",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
+      "sentiment": "bearish",
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "source": "Reuters",
-      "published": "Thu, 31 Dec 2026 03:10:00 GMT",
-      "sentiment": "neutral",
+      "category": "Fed & 息率",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
+      "sentiment": "bearish",
       "urgent": true
     },
     {
@@ -1107,15 +1098,6 @@
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
       "source": "Mining.com",
       "published": "Fri, 01 Jan 2027 00:52:33 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
-      "category": "美股大市",
-      "title": "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of",
-      "link": "https://finance.yahoo.com/economy/articles/wall-street-suffered-nasty-surprises-080000502.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 08:00:00 +0000",
       "sentiment": "neutral",
       "urgent": true
     },
@@ -1139,19 +1121,19 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlY1UzdXRWhDbjJFSkJnZDlDUFBLQUZXNlA3b2tjNVFSN2lGVkZsRnB4bTVKRVcwREw0dDRQdlhqYUp6ajR3ZngzY01TaVdtQ0tyaHEzX2lhajNIRlJSOXNqd0dxVjVKREJjNmtZd2hjMldnT3loRDYtUzhpTlVSR1hKWQ?oc=5",
-      "source": "The Motley Fool",
-      "published": "Fri, 01 Jan 2027 09:06:02 GMT",
+      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
+      "source": "Nasdaq",
+      "published": "Tue, 29 Dec 2026 18:23:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
       "category": "AI & 晶片",
-      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
-      "source": "Nasdaq",
-      "published": "Tue, 29 Dec 2026 18:23:00 GMT",
+      "title": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlY1UzdXRWhDbjJFSkJnZDlDUFBLQUZXNlA3b2tjNVFSN2lGVkZsRnB4bTVKRVcwREw0dDRQdlhqYUp6ajR3ZngzY01TaVdtQ0tyaHEzX2lhajNIRlJSOXNqd0dxVjVKREJjNmtZd2hjMldnT3loRDYtUzhpTlVSR1hKWQ?oc=5",
+      "source": "The Motley Fool",
+      "published": "Fri, 01 Jan 2027 09:06:02 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1229,6 +1211,15 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 09:46:50 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
       "source": "Yahoo Finance",
@@ -1242,6 +1233,24 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
       "source": "WSJ",
       "published": "Thu, 31 Dec 2026 20:09:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "How Much Further Could Take-Two Stock Fall?",
+      "link": "https://www.trefis.com/stock/ttwo/articles/640645/how-much-further-could-take-two-stock-fall/2026-12-31?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 12:32:43 +0000",
+      "sentiment": "bearish",
+      "urgent": false
+    },
+    {
+      "category": "美股大市",
+      "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+      "link": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Fri, 01 Jan 2027 12:32:43 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1269,15 +1278,6 @@
       "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
       "source": "美股大市",
       "published": "Fri, 01 Jan 2027 08:35:01 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "美股大市",
-      "title": "Our five-step guide to smart investing in 2027",
-      "link": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 06:00:00 +0000",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1328,23 +1328,23 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（Fed & 息率）：Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CN"
+      "message": "重要宏觀/突發消息（Fed & 息率）：Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business"
     }
   ],
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "FOMC會議紀要暗示加息憂慮升溫，美股盤前承壓回調",
-    "summary": "今日盤前美股整體偏弱，SPY跌0.85%、QQQ跌1.06%，VIX扯高逾5%至17.69，反映市場避險情緒升溫。核心驅動來自FOMC最新會議紀要顯示通脹進展停滯，官員甚至對未來進一步加息及更大動作持開放態度；疊加中東局勢引發能源衝擊及川普新關稅政策，導致國債收益率受壓、TLT急挫1.74%。資金轉入黃金（GLD漲1.44%）及加密貨幣相關資產（IBIT、MSTR逆市造好），AI與晶片股則遭遇回吐壓力，短線大市以震盪防守為主。",
+    "headline": "中東地緣政治衝擊推高能源價，通脹升溫與加息憂慮拖累美股震盪偏軟",
+    "summary": "盤前市場受伊朗戰事引發之能源震盪影響，推高燃油及通脹預期，聯儲局（Fed）會議紀要顯示官員憂慮通脹進展停滯甚至考慮進一步加息。美股大市（SPY、QQQ）受壓，VIX 抽升逾 5%，避險情緒升溫，國債孳息率上升（TLT 跌 1.74%）。板塊方面，地緣與關稅憂慮夾擊，資金流向防守或避險資產，加密貨幣相關 ETF（如 IBIT）逆勢錄得資金流入，表現相對抗跌。",
     "keyDrivers": [
-      "FOMC會議紀要釋放鷹派訊號，官員憂慮通脹停滯並開口討論更多加息可能",
-      "地緣政治緊張（伊朗局勢及能源震盪）聯同川普新關稅政策推高通脹預期",
-      "VIX恐慌指數顯著彈升，市場避險情緒擴散，資金流向黃金與加密貨幣資產"
+      "伊朗戰事引發能源價格震盪，2026年通脹復燃並推高汽油價格",
+      "FOMC 會議紀要顯示聯儲局官員擔憂通脹停滯，市場憂慮未來進一步加息",
+      "新關稅落地與地緣政治緊張（美對伊朗動武憂慮）加劇年結市場波動"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關（如 IBIT、MSTR）— 資金趁低吸納尋求避險或投機回報，逆市錄得超過2%至2.6%升幅",
-      "最弱板塊：AI / 晶片（如 ANT、MU、AVGO）— 受到Anthropic安全醜聞與高位獲利回吐拖累，板塊整體跌幅顯著",
-      "其他值得留意輪動：避險資金流入黃金（GLD +1.44%），而債市（TLT -1.74%）持續受壓"
+      "最強板塊與原因：Crypto 相關（如 IBIT、MSTR），受惠於資金避險與 ETF 資金流入，逆勢錄得正回報",
+      "最弱板塊與原因：AI / 晶片板塊（如 ANT 受 Claude 隱私醜聞及 CEO 優先考慮安全影響重挫，MU 續跌），受個股利淡及大市迴避風險拖累",
+      "其他值得留意輪動：能源（XLE）與黃金（GLD）受通脹及地緣政治避險需求支持，表現相對硬淨"
     ],
     "shortTermSetups": [
       {
@@ -1353,58 +1353,58 @@
         "category": "Crypto 相關",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$27.50 - $27.90",
+        "entryZone": "$27.20 - $27.90",
         "topProfit": "$30.50",
-        "stopLoss": "$26.30",
-        "riskReward": "1 : 2.1",
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 2.2",
         "timeframe": "1-5 個交易日",
-        "thesis": "短期市場風險偏好轉向，Crypto相關ETF如IBIT獲得資金流入且價格企穩於sma20（$26.87）之上，RSI處於健康嘅56.4，具備短線反彈動能。",
-        "invalidation": "若跌穿 $26.30 或失守 sma20 則短線勢頭失效"
+        "thesis": "短期市場情緒雖然波動，但 IBIT 錄得資金流入，技術上企穩在 sma20 ($26.87) 之上，短線有望挑戰 $30 心理關口。",
+        "invalidation": "若跌穿 sma20 或 $26.20 支撐則短線勢頭失效"
       },
       {
         "symbol": "GLD",
         "name": "SPDR Gold Shares",
         "category": "大市 ETF",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$325.00 - $327.00",
+        "confidence": "中",
+        "entryZone": "$324.00 - $327.00",
         "topProfit": "$336.00",
-        "stopLoss": "$320.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "2-5 個交易日",
-        "thesis": "通脹憂慮與地緣政治風險升溫，推動資金流入避險黃金，GLD 盤前逆市漲逾1.4%，短線受惠於宏觀避險需求。",
-        "invalidation": "若失守 $320.00 支援位則需止損"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA",
-        "category": "Mag 7",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$132.00 - $135.00",
-        "topProfit": "$142.00",
-        "stopLoss": "$126.00",
-        "riskReward": "1 : 1.3",
+        "stopLoss": "$320.50",
+        "riskReward": "1 : 2.3",
         "timeframe": "3-7 個交易日",
-        "thesis": "股價貼近 sma20（$134.68）震盪，雖受整體AI板塊回調拖累，但基本面未變，可觀察於支撐位附近之築底情況。",
-        "invalidation": "若跌穿atr14衍生之止損位 $126.00 則放棄觀察"
+        "thesis": "地緣政治局勢緊張（伊朗戰事危機）加上通脹升溫，黃金作為傳統避險資產受到資金青睞，走勢轉強。",
+        "invalidation": "若失守 $320 關口顯示避險情緒消退"
       },
       {
-        "symbol": "UNH",
-        "name": "UnitedHealth",
-        "category": "醫療 / 生科",
+        "symbol": "XLE",
+        "name": "Energy Select Sector SPDR Fund",
+        "category": "其他板塊",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$348.00 - $350.50",
-        "topProfit": "$362.00",
-        "stopLoss": "$341.00",
-        "riskReward": "1 : 1.6",
+        "confidence": "中高",
+        "entryZone": "$62.00 - $62.75",
+        "topProfit": "$65.00",
+        "stopLoss": "$60.70",
+        "riskReward": "1 : 1.9",
+        "timeframe": "2-5 個交易日",
+        "thesis": "中東能源衝擊直接推高油氣價格，能源股順勢成為資金追捧的通脹對沖工具，企穩在 sma20 ($60.86) 上方。",
+        "invalidation": "若油價急速回落或跌破 sma20 則作別論"
+      },
+      {
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$138.00 - $144.00",
+        "topProfit": "$156.00",
+        "stopLoss": "$132.50",
+        "riskReward": "1 : 2.1",
         "timeframe": "3-5 個交易日",
-        "thesis": "醫療防守板塊相對抗跌，UNH 價格企穩於 sma20（$349.96）附近，RSI處於54.5中性偏好區域，適合大市調整時嘅防守性部署。",
-        "invalidation": "若跌穿 $341.00 則破位向下"
+        "thesis": "受私隱醜聞及高層策略調整影響單日急挫 -5.65%，但基於其長遠 AI 產業地位及機構持倉，留意於 sma20 ($135.56) 附近之超跌反彈機會。",
+        "invalidation": "若跌破 sma20 支撐代表恐慌情緒持續擴散"
       }
     ],
-    "riskWatch": "須密切留意聯儲局官員言論帶來嘅利率預期變化、中東局勢引發嘅能源價格波動，以及 VIX 是否突破 20 關口引發程式盤拋售。",
+    "riskWatch": "地緣政治（中東局勢/伊朗衝突）隨時可能進一步惡化，推升油價與通脹，加上聯儲局官員暗示進一步加息的陰霾，VIX 抽升下大市隨時有向下突破之風險，須嚴格執行 Stop Loss。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
