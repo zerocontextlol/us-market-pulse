@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-01T11:40:43Z",
+    "updatedAtHkt": "2027-01-01 19:40 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "FOMC會議紀要暗示加息憂慮升溫，美股盤前承壓回調",
+    "summary": "今日盤前美股整體偏弱，SPY跌0.85%、QQQ跌1.06%，VIX扯高逾5%至17.69，反映市場避險情緒升溫。核心驅動來自FOMC最新會議紀要顯示通脹進展停滯，官員甚至對未來進一步加息及更大動作持開放態度；疊加中東局勢引發能源衝擊及川普新關稅政策，導致國債收益率受壓、TLT急挫1.74%。資金轉入黃金（GLD漲1.44%）及加密貨幣相關資產（IBIT、MSTR逆市造好），AI與晶片股則遭遇回吐壓力，短線大市以震盪防守為主。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T10:44:53Z",
     "updatedAtHkt": "2027-01-01 18:44 HKT",
     "mode": "hourly",
@@ -761,19 +774,6 @@
     "sentimentLabel": "震盪觀望",
     "headline": "古巴空襲與中國限制政策拖累美股期貨，大市震盪回吐",
     "summary": "今日美股受地緣政治（古巴軍事打擊）及中國出口限制等宏觀消息衝擊，大市期貨表現受壓，標普 500 (SPY) 與納指 (QQQ) 偏軟。AI 及晶片板塊如 SOXX、MU 出現明顯回吐，而資金則流向能源 (XLE) 等防守或資源板塊。VIX 微升至 15.55，市場觀望情緒濃厚，等待 FOMC 會議紀要與進一步外交動向。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "SPY",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-29T23:32:33Z",
-    "updatedAtHkt": "2026-12-30 07:32 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治升溫夾擊科技股回調，大市盤後震盪觀望",
-    "summary": "美股受古巴軍事打擊、晶片法案及通脹憂慮升溫影響，大市ETF如 SPY 及 QQQ 呈現回吐。AI與晶片板塊（如 MU、SOXX）受壓，資金流向防守或能源板塊（XLE）。Fed貨幣政策與政治壓力持續左右 Treasury Yields，VIX 微升反映市場避險情緒升溫，短線操作宜保持審慎，嚴控倉位。",
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "SPY",
