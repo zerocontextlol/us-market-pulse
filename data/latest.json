@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-02T04:43:54Z",
-  "updatedAtHkt": "2027-01-02 12:43 HKT",
+  "updatedAtUtc": "2027-01-02T05:39:29Z",
+  "updatedAtHkt": "2027-01-02 13:39 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
-    "label": "休市",
-    "etTime": "2027-01-01 23:43 EST"
+    "label": "休市（週末）",
+    "etTime": "2027-01-02 00:39 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1130,10 +1130,10 @@
     },
     {
       "category": "AI & 晶片",
-      "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much in the Next 12 Months - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHRTQk5CWWJDZ3ZtQWFVM09hWEFNVDVpY1ZtVENSa2NQSkVkWXpFSjh1cnZmNVB4YnV4SmVzdHkyNjd5TURqcHFzRDVrVUdPS2JTdGFLZ05YODhOaHBNZEE5amNuNTdOSGxnUXc3clUyYUpqVTZWOEpnQlVKc1lXaV92b3R3RnhQQnl2eVlLNS0yY0JZckxILTdlN1BaMFlXQjE4YmdKeUtsX29Ta2RNMk1kZl9ETHFCaGFtbnRCQXFmSG1GQ0xkQk41a3lVWXMxamtpRGs3emJDb0U?oc=5",
+      "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcmgtWTQ3MXRaVERZNURkS3RkODNxWDR6MmlhVWZrSzc2TmxPRHBndlpESjFSMmJ1ZllJaXpDcmNlSmpnYjVrVThYMktOSTcyNktSOHdwY2l2WmZOeDJnamhSM3NDNm16WW9ZREpHczFXSUVuRGZfS3JXeG9Fdm85cWtLaTlPVFNjNENqYk5kaUUyRnVXdDNod3Y1MTh1U2I0VERCWjh2TmdFQ2ZucEZsdnhhdUJQODU5YjFyVENuM1F2RUEzVFFjR0xMNmxTWEpZd1dxU252dC1QaEpFRldCcnNQeGV0dkpLRF9ITmFWOFc4MkJxXzZB?oc=5",
       "source": "The Motley Fool",
-      "published": "Wed, 30 Dec 2026 14:31:01 GMT",
+      "published": "Wed, 30 Dec 2026 20:00:02 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1157,20 +1157,20 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
-      "source": "The Motley Fool",
-      "published": "Tue, 29 Dec 2026 20:00:02 GMT",
-      "sentiment": "bullish",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "IBIT ETF Price Forecast — IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow - TradingNEWS",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDNlc2VjNm9nMDVQelpDUS1WdHFfR3NUVkxMSWxlMmVJczZ4RG1STEljZ0w2NTBSSV9iN1k2M0hwNHZuSFN3SXhNTFVEc09oeXBnMzI1SnBobG5LSUVMVjVwQjJOYmFLcWZsMlg0ckUwazZwNHJlcjBZWl84S192NXhhekZud2RTVXFVMTlvMUIxNThYcG9ldW02WDFDcjUxZTJzb0tvRXNSMGxYcHZ3ak42RmhJNmI3WWpN?oc=5",
       "source": "TradingNEWS",
       "published": "Fri, 01 Jan 2027 21:23:59 GMT",
       "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZHRQMDRDNUJvQjU3dGJVZ0ZETlFnV1VpYUczTVptZFYxd1ZlNTd3Wlc1a29JdnZGdi1FbkVCMl9CTTI3WVYtaDNDYlNmZlVRSzZNX2M5eVBadXQ1RE9BdmpwX1liVVVBaXJvZnVCemNETmQtT3hhcXhlSmNHVG9JbkpNMDlyWU5fcXdEVnpDN1NJTHJ1WkYtQVF5cVZsMkZaaHVqWDZrRkVxQndhcnQtLTJpMS1xckhJM0JRRU5wSHN2Y3ZqS0ZaWUhVaGMyN2VCRWVTdzNqclhLWkNkLUpodWdObmREODA?oc=5",
+      "source": "The Motley Fool",
+      "published": "Tue, 29 Dec 2026 20:00:02 GMT",
+      "sentiment": "bullish",
       "urgent": false
     },
     {
@@ -1286,7 +1286,7 @@
       "title": "Space Stocks Slide: SpaceX’s Starlink Push Adds To Pressure, RKLB Leads Losses, RDW Holds Up Best - Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVVqbWJXZElkbVB3OEpZN1RYeVV6dTNTRWFHbExfNUtOTWg1bXpBZUpObE1VRXhKZ0llWEN0X3pUQ09pYmJPMmFOcW1Ddk5TQ0tSYVhhQk9rTXEwZ0I4OEQ3aG1HQjhYZnhXZ1FqdDRhWTFheTI4amYxeVBpd0VlX2VjbGExbFB4LU1xTE5FV0RYM3BWVS1SU2hPbEZpWFNZN1VlNzhrNFQ0NXR6cE96V2RERjVucklMUDBRNS10cW45QlExU1BjOG5NSVVKUnhwZGFOZFA2X1JJU24y?oc=5",
       "source": "Stocktwits",
-      "published": "Fri, 01 Jan 2027 14:46:43 GMT",
+      "published": "Fri, 01 Jan 2027 01:53:55 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1334,17 +1334,17 @@
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "聯儲局暗示加息陰霾籠罩，中東地緣政治升溫夾擊美股年初開局",
-    "summary": "2027年開局面臨重重挑戰，聯儲局最新會議紀要顯示官員憂慮通脹進展停滯，甚至開口討論進一步加息，加上伊朗戰事再起與新關稅政策，導致美股大市普遍受壓。VIX 抽升至 17.69，反映市場避險情緒升溫。資金由風險資產撤出，債息與油價跳升，科技股與晶片板塊全線回吐，唯獨黃金與部分 Crypto 相關 ETF 展現抗跌力。",
+    "headline": "中東地緣政治緊張與聯儲局鷹派紀要夾擊，美股步入震盪回調期",
+    "summary": "踏入2027年初，市場受多重不利因素夾擊。聯儲局12月FOMC會議紀要顯示通脹進展停滯，官員甚至持加息開放態度，拖累TLT暴跌及債息向上；疊加中東局勢升溫（伊朗危機）及新關稅措施，刺激VIX飆升至17.69。大市ETF（SPY、QQQ）全面回吐，資金避險情緒升溫，科技股與晶片股錄得明顯跌幅，投資者宜維持防守姿態。",
     "keyDrivers": [
-      "FOMC 會議紀要顯示通脹進展停滯，市場憂慮未來聯儲局有機會加息",
-      "伊朗戰事再起及川普落實新關稅，地緣政治風險令環球市場震盪",
-      "VIX 波動指數顯著抽升 5.17%，避險情緒主導短線資金流向"
+      "聯儲局FOMC會議紀要暗示通脹進展停滯，甚至不排除未來有加息可能",
+      "中東地緣政治危機再起（伊朗戰雲），刺激油價與避險資產波動",
+      "新關稅落地引發供應鏈與通脹憂慮，VIX恐慌指數顯著彈升超過5%"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關 (如 IBIT、MSTR) 逆市造好，受惠資金短期避險及ETF淨流入支持",
-      "最弱板塊：航太國防及 AI 晶片相關 (如 ITA、ANT、MU)，受地緣局勢反覆及 ANT 私隱醜聞拖累下跌",
-      "其他值得留意輪動：能源板塊 (XLE) 於油價上升帶動下相對大市硬淨，具防守配置價值"
+      "最強板塊與原因：能源板塊（XLE）逆市微升，受惠中東地緣政治緊張帶動油價及能源商品預期",
+      "最弱板塊與原因：晶片/AI板塊（如SMH、MU、ANT）錄得較大回調，因前期升幅過急且面臨隱私醜聞及高息環境壓抑估值",
+      "其他值得留意輪動：黃金（GLD）與比特幣相關ETF（IBIT）展現資金避險與加密資產的相對抗跌力"
     ],
     "shortTermSetups": [
       {
@@ -1354,12 +1354,26 @@
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.60",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.0",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線資金尋求另類避險與反彈機會，IBIT 5天表現向上，配合 4.9億美元資金流入預期，上望 $30.60 目標。",
-        "invalidation": "失守 SMA20（約 $26.87）或跌穿 $26.20 止損"
+        "topProfit": "$30.20",
+        "stopLoss": "$26.10",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-7 個交易日",
+        "thesis": "雖大市受壓，但加密貨幣相關ETF錄得資金淨流入，IBIT企穩SMA20（$26.87）之上，短線技術形態偏強，有望測試$30心理關口。",
+        "invalidation": "若失守SMA20或跌穿$26.10即告失效"
+      },
+      {
+        "symbol": "GLD",
+        "name": "SPDR Gold Shares",
+        "category": "大市 ETF",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$324.00 - $326.88",
+        "topProfit": "$336.00",
+        "stopLoss": "$318.50",
+        "riskReward": "1 : 1.7",
+        "timeframe": "5-10 個交易日",
+        "thesis": "受中東地緣政治衝突及聯儲局通脹憂慮升溫刺激，資金湧入避險黃金，GLD逆市造好，短線具備防守兼反彈動能。",
+        "invalidation": "若地緣局勢迅速降溫或跌破$318.50則需止損"
       },
       {
         "symbol": "XLE",
@@ -1367,44 +1381,30 @@
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
-        "entryZone": "$61.50 - $62.74",
+        "entryZone": "$62.00 - $62.74",
         "topProfit": "$65.50",
-        "stopLoss": "$60.00",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-7 個交易日",
-        "thesis": "中東局勢緊張推高油價，能源股成為避險資金流入的核心板塊，突破短線橫行區。",
-        "invalidation": "跌穿 SMA20 ($60.86) 或 $60.00 支撐"
+        "stopLoss": "$60.50",
+        "riskReward": "1 : 1.8",
+        "timeframe": "3-5 個交易日",
+        "thesis": "受美伊衝突及油價上升刺激，能源板塊逆市展現相對強勢，突破近期整固區，短線受惠資金板塊輪動。",
+        "invalidation": "若油價急跌或失守SMA20（$60.86）則失效"
       },
       {
         "symbol": "ANT",
         "name": "Anthropic",
         "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$138.00 - $144.70",
-        "topProfit": "$156.00",
-        "stopLoss": "$133.00",
-        "riskReward": "1 : 2.0",
-        "timeframe": "1-5 個交易日",
-        "thesis": "受私隱醜聞影響單日急挫 5.65%，現報 $144.70 接近 SMA20 ($135.56) 潛在 Support，跌幅過龍後有望迎來技術性反彈。",
-        "invalidation": "跌穿 $133.00 代表沽壓持續擴大"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA",
-        "category": "Mag 7",
-        "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$132.00 - $134.85",
-        "topProfit": "$142.00",
-        "stopLoss": "$128.50",
-        "riskReward": "1 : 2.1",
-        "timeframe": "2-5 個交易日",
-        "thesis": "隨大市回調測試 SMA20 ($134.68)，作為 AI 龍頭，在支撐位附近具備值博率與觀望價值。",
-        "invalidation": "失守 $128.50 則放棄短多部署"
+        "confidence": "中低",
+        "entryZone": "$135.00 - $140.00",
+        "topProfit": "$155.00",
+        "stopLoss": "$130.00",
+        "riskReward": "1 : 2.5",
+        "timeframe": "5-10 個交易日",
+        "thesis": "ANT單日急回5.65%至$144.7，受隱私醜聞拖累出現恐慌性拋售，但遠期基本面與機構持倉仍在，靠近SMA20（$135.56）附近可留意超跌反彈機會。",
+        "invalidation": "若跌穿$130或負面消息發酵擴大則放棄觀察"
       }
     ],
-    "riskWatch": "須高度防範中東地緣政治進一步惡化帶來的油價暴衝風險，同時密切留意聯儲局官員對未來加息路徑的最新言論及宏觀數據對債市（TLT 跌勢）的衝擊。",
+    "riskWatch": "需密切留意中東地緣政治局勢會否進一步惡化推高油價，以及聯儲局官員對未來利率路徑的持續發言，當前 VIX 處於 17.69 震盪區間，波幅隨時擴大。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
