@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-02T10:30:48Z",
+    "updatedAtHkt": "2027-01-02 18:30 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪偏淡",
+    "headline": "通脹憂慮升溫聯儲局料再加息，債市受壓VIX抽升大市回檔",
+    "summary": "美國債市受通脹風險加劇及聯儲局預期加息打擊，TLT重挫1.74%，VIX急升逾5%，反映市場避險情緒升溫。大市ETF如SPY與QQQ普遍下跌約1%，AI與晶片股受個別企業負面消息（如Anthropic私隱醜聞拖累ANT瀉5.65%）影響持續回調。雖然Crypto板塊逆市展現相對韌性，但整體資金面在宏觀利率壓力下轉趨保守，短線操作宜控制倉位並密切留意Support防守力度。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-02T09:35:06Z",
     "updatedAtHkt": "2027-01-02 17:35 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.75,
     "topSetup": "MARA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T22:00:00Z",
-    "updatedAtHkt": "2026-12-31 06:00 HKT",
-    "mode": "check",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "FOMC會議紀要偏鷹派加息預期升溫，VIX急彈拖累美股連續回落",
-    "summary": "今日美股受壓，主要受12月FOMC會議紀要顯示Fed官員對通脹受阻感到憂慮、傾向2027年採取更進取加息步伐所影響。美股三大指數連跌，標普SPY收報729.61（跌0.9%），納指QQQ跌0.75%。恐慌指數VIX急升8.17%至16.82，反映市場避險情緒升溫。加上地緣政治 tensions（如古巴軍事行動）及晶片法案落地等因素，資金流向防守或觀望，Crypto相關板塊如MARA、COIN同步回調，市場短線面臨較大震盪壓力。",
-    "spyChangePct": -0.9,
-    "qqqChangePct": -0.75,
-    "topSetup": "LMT",
-    "engine": "gemini"
   }
 ]

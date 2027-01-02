@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-02T09:35:06Z",
-  "updatedAtHkt": "2027-01-02 17:35 HKT",
+  "updatedAtUtc": "2027-01-02T10:30:48Z",
+  "updatedAtHkt": "2027-01-02 18:30 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2027-01-02 04:35 EST"
+    "etTime": "2027-01-02 05:30 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1075,24 +1075,6 @@
       "urgent": true
     },
     {
-      "category": "政治 & 外交",
-      "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
-      "source": "Barron's",
-      "published": "Sat, 02 Jan 2027 00:38:00 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-      "source": "Mining.com",
-      "published": "Fri, 01 Jan 2027 00:52:33 GMT",
-      "sentiment": "neutral",
-      "urgent": true
-    },
-    {
       "category": "AI & 晶片",
       "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURWRXpoZ2NYamZ4eVhycXdEYXRyaVdIRndzS2hBYW9IaWlOM3VnX3R6SVdrNGdWNUhKQlRkZGVjUXhPcDVPakVrVW0wQ09HOVdrbWhubXVUNWNyWDVwYWl3VjVSQUNTWDFQbTlFWXQzMlFHZW9PRDZRdjdHVGRQRTMtNk9yclY2NGZjWnhMLTZoRXBlMWRlcUZR?oc=5",
@@ -1210,30 +1192,12 @@
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-      "source": "WSJ",
-      "published": "Thu, 31 Dec 2026 20:09:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "政治 & 外交",
-      "title": "U.S., Israel Launch Iran Attacks; How Will Futures Open? - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
-      "source": "Investor's Business Daily",
-      "published": "Sat, 02 Jan 2027 03:59:00 GMT",
-      "sentiment": "neutral",
+      "category": "美股大市",
+      "title": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
+      "link": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
+      "source": "美股大市",
+      "published": "Sat, 02 Jan 2027 10:13:02 +0000",
+      "sentiment": "bearish",
       "urgent": false
     },
     {
@@ -1273,15 +1237,6 @@
       "urgent": false
     },
     {
-      "category": "美股大市",
-      "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
-      "link": "https://www.fool.com/investing/2027/01/01/the-s-and-p-500-just-fell-4-months-in-a-row-to-end-the-year-that-hasn-t-happened-since-1941/?.tsrc=rss",
-      "source": "美股大市",
-      "published": "Fri, 01 Jan 2027 20:12:24 +0000",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
       "category": "航太 & 衛星",
       "title": "Space Stocks Slide: SpaceX’s Starlink Push Adds To Pressure, RKLB Leads Losses, RDW Holds Up Best - Stocktwits",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWVVqbWJXZElkbVB3OEpZN1RYeVV6dTNTRWFHbExfNUtOTWg1bXpBZUpObE1VRXhKZ0llWEN0X3pUQ09pYmJPMmFOcW1Ddk5TQ0tSYVhhQk9rTXEwZ0I4OEQ3aG1HQjhYZnhXZ1FqdDRhWTFheTI4amYxeVBpd0VlX2VjbGExbFB4LU1xTE5FV0RYM3BWVS1SU2hPbEZpWFNZN1VlNzhrNFQ0NXR6cE96V2RERjVucklMUDBRNS10cW45QlExU1BjOG5NSVVKUnhwZGFOZFA2X1JJU24y?oc=5",
@@ -1305,6 +1260,51 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW5BdmhGUWRvd3U0X0cyNDhOZ0xud21rSlByT19zUi14VkZZSVcxOTlYMGlmeHFOWWNEVGRaLUp4MU9rcEF3UnhRZDJwOERmZDFkTW45YnFFUm14YnJMbU9vUFdlV3RTalM2UHBYUWJ6aGZWZVVYWEp0T18wZVpGM0diTTNEeDlTRnMtLUMxSDlhU0tEVjlNRQ?oc=5",
       "source": "Yahoo Finance",
       "published": "Thu, 31 Dec 2026 01:31:48 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "Space Exploration Technologies Corp. Class a Common Stock (SPCX) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uOWlUWlhwRmI4bXNROU9mZXRUN3hfenFKVk81NldtbFNCTF9qbGx0Mlg2SjZ5WUM5MFA0MzF5Y09SVG9yMVZGLTVkN0lKM2lWblVVcC13RXlFRkRuQ0dzRldlSm9kYmlj?oc=5",
+      "source": "Business Insider",
+      "published": "Thu, 31 Dec 2026 21:15:01 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "航太 & 衛星",
+      "title": "SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVzExcnVhaVRVRkM4X2kzLXhuMjlkZThFc0VkZ2hycVNhVVhiY3FScGZQRlNBSjFRZllEY0pna1dKWFpWNlRoX1BIUUlrYXdQX3VhTjZZamJMZUxtTmhVWHZGNjg1WWJ0VHpXY0VFZEtfLTA1bnRZU3hwd2xIbzhNUXB5dDBfdW9GWURxWkpUYXZzYUhITGFvZEZMRlE3Y2JWbE9ic05HVEV4QlNkUHkybFlmenA5a0VNWW01ckRvcmI2YUZILTN0aHVVbG5Xd0owaFlmV1ZCQnFWRmw4MlFiMDBPOGRSbmlKZUdtTTlyV2I2aF9ISGw2SEhrZVlRY2lYUUpB?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 05:09:22 GMT",
+      "sentiment": "bullish",
+      "urgent": false
+    },
+    {
+      "category": "醫療保健",
+      "title": "Could Viking Therapeutics Be the Next Eli Lilly? Here's What Has to Go Right in 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEZKel9jUTdQSHBybmtjaG5YUy1EYVZyQ0NZU1FfZjItQ1pncHNkN0RPZjBNanNycVdJVFh6azJVQ01PZmwzWVdYT1ZxZmlXUHRNa2VTdXpPT0xpbTd4enNnNnY1ODNpQjBVVjlSM2habVBDTXN3OGlkelpSMnFRV08tY3B1bFo4NzVsSnVRcWpEX05KaXI2MVpSdHFqMm9GSENLWHJya1gyZnpmTk9Fc2R2ZVVha2hnTVhPeU0zdC1sSzA?oc=5",
+      "source": "The Motley Fool",
+      "published": "Thu, 31 Dec 2026 10:02:02 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "醫療保健",
+      "title": "Eli Lilly’s New Year’s Resolution: Turn January Dieters Into Long-Term GLP-1 Buyers - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU183TVg5QnNjTnZCaHJYSFRZa3R2NGI5SFoyWnJKX2dqQTI0NFpoeU5jbWdQMlpYU3dWRXQ2Y3phWWJpM1dRTXphX194dFBzaGk5NEI0aTdtYUZuZ0pYb2ttOWNYdjFETEg0MUl0blZPNU41NENLdmMwUkVjNFotbGxhT0JibDdTLXJ3Zw?oc=5",
+      "source": "Barron's",
+      "published": "Thu, 31 Dec 2026 13:25:00 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "醫療保健",
+      "title": "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnp5eWc4Smx0VzVhSW9hc2ZfR25iSHc0dDJlakJNREdyVGVLTmVENGFCY3FvTW5MY3d2Q0txcG9nV3lRQlN3U3ZRVmtkOVlsSFVjdHFIZkNYNWxpeDZmOXlYMmZOa1JHVFk0eWtsSTlzc1dMVmllR2E0emI5cHE1VTVVZmJ3djgtQ0VVOWl1eVdGTXladXNVdmp3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 28 Dec 2026 06:14:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     }
@@ -1332,93 +1332,80 @@
     }
   ],
   "analysis": {
-    "engine": "rule-based",
-    "model": "quantitative-fallback",
-    "sentiment": "bearish",
-    "sentimentLabel": "偏淡避險",
-    "headline": "大市 偏淡避險：SPY -0.85% / QQQ -1.06% / VIX 17.69",
-    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.85%，納指 ETF（QQQ）變動 -1.06%，恐慌指數 VIX 報 17.69。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪偏淡",
+    "headline": "通脹憂慮升溫聯儲局料再加息，債市受壓VIX抽升大市回檔",
+    "summary": "美國債市受通脹風險加劇及聯儲局預期加息打擊，TLT重挫1.74%，VIX急升逾5%，反映市場避險情緒升溫。大市ETF如SPY與QQQ普遍下跌約1%，AI與晶片股受個別企業負面消息（如Anthropic私隱醜聞拖累ANT瀉5.65%）影響持續回調。雖然Crypto板塊逆市展現相對韌性，但整體資金面在宏觀利率壓力下轉趨保守，短線操作宜控制倉位並密切留意Support防守力度。",
     "keyDrivers": [
-      "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-      "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-      "The Iran War Reignites. Markets Face a Rocky Start to 2027. - Barron's"
+      "市場交易員與聯儲局議息紀要預期通脹風險升溫，甚至重燃加息預期，債市TLT急挫。",
+      "VIX恐慌指數顯著上升，市場避險情緒與波動性加劇。",
+      "AI板塊受Anthropic私隱醜聞拖累，ANT及相關晶片股沽壓沉重。"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto 相關（平均 +1.44%）",
-      "最弱板塊：AI / 晶片（平均 -2.21%）"
+      "最弱板塊：AI / 晶片（受Anthropic私隱風波及高估值回吐拖累，ANT單日大跌5.65%，連帶整體半導體板塊5日表現疲弱）。",
+      "最強板塊：Crypto 相關（雖然板塊內部個別分化，但IBIT與MSTR逆市錄得超過2%至4%的5日及單日反彈，資金趁低吸納）。",
+      "其他值得留意輪動：XLE能源板塊抗跌力較強，5日錄得正數回報，成資金暫時避風港。"
     ],
     "shortTermSetups": [
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$135.48 - $141.24",
-        "topProfit": "$161.98",
-        "stopLoss": "$125.11",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$135.56），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $125.11 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "TLT",
-        "name": "iShares 20+ Year Treasury Bond",
-        "category": "大市 ETF",
-        "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$77.01 - $78.18",
-        "topProfit": "$79.04",
-        "stopLoss": "$77.16",
-        "riskReward": "1 : 0.8",
-        "timeframe": "1-5 個交易日",
-        "thesis": "RSI 17.0 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
-        "invalidation": "有效跌穿 $77.16 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "CRWV",
-        "name": "CoreWeave",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$48.03 - $50.24",
-        "topProfit": "$58.20",
-        "stopLoss": "$44.05",
-        "riskReward": "1 : 1.3",
-        "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$49.95），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $44.05 或放量跌破關鍵支撐"
-      },
-      {
-        "symbol": "MSTR",
-        "name": "Strategy (MicroStrategy)",
+        "symbol": "IBIT",
+        "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
         "direction": "LONG",
-        "confidence": "中低",
-        "entryZone": "$62.32 - $64.10",
-        "topProfit": "$72.36",
-        "stopLoss": "$58.40",
-        "riskReward": "1 : 1.4",
+        "confidence": "中高",
+        "entryZone": "$27.20 - $27.86",
+        "topProfit": "$30.60",
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 2.1",
         "timeframe": "1-5 個交易日",
-        "thesis": "股價站穩 20 日均線（$62.32）上方，量比 1.11x，順勢留意回踩承接。",
-        "invalidation": "有效跌穿 $58.40 或放量跌破關鍵支撐"
+        "thesis": "比特幣 ETF 近期持續錄得資金流入，突破20日均線（$26.87），短線 momentum 向好，具備挑戰 $30.60 目標潛力。",
+        "invalidation": "若跌穿 $26.20 或 SMA20 支撐則候低再看。"
       },
       {
-        "symbol": "RKLB",
-        "name": "Rocket Lab",
-        "category": "航太 / 衛星",
-        "direction": "WATCH",
-        "confidence": "中低",
-        "entryZone": "$48.97 - $50.83",
-        "topProfit": "$57.53",
-        "stopLoss": "$45.62",
-        "riskReward": "1 : 1.3",
+        "symbol": "XLE",
+        "name": "Energy Select Sector SPDR",
+        "category": "其他板塊",
+        "direction": "LONG",
+        "confidence": "中",
+        "entryZone": "$61.50 - $62.74",
+        "topProfit": "$65.50",
+        "stopLoss": "$60.20",
+        "riskReward": "1 : 2.0",
         "timeframe": "1-5 個交易日",
-        "thesis": "短線仍受制 20 日均線（$56.36），暫列觀察，待企穩或回落至支撐區再部署。",
-        "invalidation": "有效跌穿 $45.62 或放量跌破關鍵支撐"
+        "thesis": "大市回調之際能源板塊抗跌，5日逆市上升近 2%，處於上升軌道中，適合做防守性配置。",
+        "invalidation": "跌穿 SMA20（$60.86）或止損位 $60.20。"
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase Global",
+        "category": "Crypto 相關",
+        "direction": "WATCH",
+        "confidence": "中",
+        "entryZone": "$92.00 - $94.46",
+        "topProfit": "$102.00",
+        "stopLoss": "$88.50",
+        "riskReward": "1 : 2.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "隨 Crypto 相關資產回暖，COIN 步入築底階段，等待量比配合即可順勢切入。",
+        "invalidation": "跌破 $88.50 則放棄觀望。"
+      },
+      {
+        "symbol": "ITA",
+        "name": "iShares U.S. Aerospace & Defense ETF",
+        "category": "航太 / 衛星",
+        "direction": "HEDGE",
+        "confidence": "中低",
+        "entryZone": "$72.50 - $73.43",
+        "topProfit": "$76.00",
+        "stopLoss": "$71.00",
+        "riskReward": "1 : 1.7",
+        "timeframe": "1-5 個交易日",
+        "thesis": "國防航太板塊於大市震盪時具備防守屬性，現價貼近 SMA20（$73.41），可視為對沖高beta科技股風險之選。",
+        "invalidation": "跌破 $71.00 支援位。"
       }
     ],
-    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
+    "riskWatch": "需高度警惕宏觀通脹預期升溫及聯儲局加息路徑對股市估值的壓抑，加上 VIX 抽升反映市場避險情緒，應嚴控倉位並緊盯各主要 Support 位的防守情況。",
+    "engine": "gemini",
+    "model": "gemini-3.5-flash-lite"
   }
 }
