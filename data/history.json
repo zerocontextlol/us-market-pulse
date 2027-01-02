@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-02T08:40:47Z",
+    "updatedAtHkt": "2027-01-02 16:40 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "中東地緣政治緊張升溫疊加通脹憂慮，美股開局震盪受壓",
+    "summary": "步入2027年開局，市場同時面對地緣政治風險（中東局勢再起風雲）與通脹重燃壓力。交易員預期Fed今年6月前或加息三次，引發債市急挫、TLT創低。大市ETF普遍回吐，SPY與QQQ跌逾1%，VIX急彈逾5%至17.69，資金轉向防守或避險資產，短線操作宜保持高度審慎。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-02T07:50:20Z",
     "updatedAtHkt": "2027-01-02 15:50 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.89,
     "qqqChangePct": -0.75,
     "topSetup": "MARA",
-    "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T20:16:09Z",
-    "updatedAtHkt": "2026-12-31 04:16 HKT",
-    "mode": "check",
-    "sentiment": "bearish",
-    "sentimentLabel": "偏淡避險",
-    "headline": "大市 偏淡避險：SPY -1.14% / QQQ -1.13% / VIX 17.34",
-    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -1.14%，納指 ETF（QQQ）變動 -1.13%，恐慌指數 VIX 報 17.34。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": -1.14,
-    "qqqChangePct": -1.13,
-    "topSetup": "ASTS",
     "engine": "rule-based"
   }
 ]

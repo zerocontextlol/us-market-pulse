@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-02T07:50:20Z",
-  "updatedAtHkt": "2027-01-02 15:50 HKT",
+  "updatedAtUtc": "2027-01-02T08:40:47Z",
+  "updatedAtHkt": "2027-01-02 16:40 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2027-01-02 02:50 EST"
+    "etTime": "2027-01-02 03:40 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1058,20 +1058,20 @@
   "news": [
     {
       "category": "Fed & 息率",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-      "source": "CNBC",
-      "published": "Wed, 30 Dec 2026 19:12:29 GMT",
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 31 Dec 2026 19:20:48 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 30 Dec 2026 20:50:41 GMT",
-      "sentiment": "neutral",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+      "source": "The Guardian",
+      "published": "Wed, 30 Dec 2026 21:20:00 GMT",
+      "sentiment": "bearish",
       "urgent": true
     },
     {
@@ -1079,7 +1079,16 @@
       "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027. - Barron's",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
       "source": "Barron's",
-      "published": "Sat, 02 Jan 2027 06:36:54 GMT",
+      "published": "Sat, 02 Jan 2027 00:38:00 GMT",
+      "sentiment": "bearish",
+      "urgent": true
+    },
+    {
+      "category": "政治 & 外交",
+      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+      "source": "The Washington Post",
+      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
       "sentiment": "bearish",
       "urgent": true
     },
@@ -1175,19 +1184,10 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Sentiment Washout For Bitcoin? - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GY2RfY2NHWGozMUFVV1dDQWcyN2VCSlVzeFpBRWJ4VHo0R1pkdjVVQXllUU9RaklwTnVuQ0xhNGN3Mno2ekFOSU4xWHdaTFNUeWlUeU00T05qeUN6dnBsRWxjRFY5UWw1ZjJHVmEyOEowbFdfM1lHQlVn?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Wed, 30 Dec 2026 17:40:00 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Fed & 息率",
-      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
-      "source": "The New York Times",
-      "published": "Wed, 30 Dec 2026 19:49:34 GMT",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
+      "source": "CoinDesk",
+      "published": "Wed, 30 Dec 2026 15:11:40 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1202,19 +1202,19 @@
     },
     {
       "category": "Fed & 息率",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 30 Dec 2026 19:54:00 GMT",
+      "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Thu, 31 Dec 2026 20:30:30 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
     {
-      "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "category": "Fed & 息率",
+      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+      "source": "CBS News",
+      "published": "Tue, 29 Dec 2026 19:29:14 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1229,11 +1229,11 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
-      "source": "Newsweek",
-      "published": "Wed, 30 Dec 2026 12:36:00 GMT",
-      "sentiment": "bullish",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "sentiment": "neutral",
       "urgent": false
     },
     {
@@ -1328,83 +1328,83 @@
     {
       "symbol": "MACRO",
       "severity": "medium",
-      "message": "重要宏觀/突發消息（Fed & 息率）：Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CN"
+      "message": "重要宏觀/突發消息（Fed & 息率）：Traders expect three Fed rate hikes by June as inflation risks rise - Reuters"
     }
   ],
   "analysis": {
     "sentiment": "cautious",
     "sentimentLabel": "謹慎偏淡",
-    "headline": "中東地緣政治升溫疊加FOMC鷹派紀要，美股期初受壓震盪",
-    "summary": "踏入2027年首個交易日前夕，市場同時面對地緣政治風險急升（伊朗戰事重燃）及聯儲局（Fed）最新會議紀要透露的通脹停滯與潛在加息壓力。大市ETF如SPY、QQQ全線回調，VIX攀升至17.69，反映避險情緒升溫。資金由風險資產流向黃金（GLD）等避險工具，晶片股與AI相關板塊普遍受壓，Anthropic（ANT）因私隱漏洞與消息面衝擊跌逾5%，短線市場氣氛審慎觀望，資金切入高防守性或逆勢板塊。",
+    "headline": "中東地緣政治緊張升溫疊加通脹憂慮，美股開局震盪受壓",
+    "summary": "步入2027年開局，市場同時面對地緣政治風險（中東局勢再起風雲）與通脹重燃壓力。交易員預期Fed今年6月前或加息三次，引發債市急挫、TLT創低。大市ETF普遍回吐，SPY與QQQ跌逾1%，VIX急彈逾5%至17.69，資金轉向防守或避險資產，短線操作宜保持高度審慎。",
     "keyDrivers": [
-      "聯儲局December會議紀要顯示官員憂慮通脹進展停滯，部分更對進一步加息持開放態度",
-      "伊朗戰事重燃推動油價與美債收益率抽升，地緣政治風險主導短期宏觀氣氛",
-      "特朗普對精煉金屬實施關稅，銅價飆升，引發供應鏈及關稅相關板塊波動"
+      "通脹風險升溫，市場預期Fed有進一步加息壓力",
+      "中東局勢緊張（伊朗戰爭憂慮）引發油價及避險情緒升溫",
+      "美債收益率抽升，利率敏感資產與科網股遭遇回吐壓力"
     ],
     "sectorHighlights": [
-      "最強板塊：Crypto相關（如IBIT、MSTR）逆市造好，比特幣相關ETF獲資金流入，短線表現強韌",
-      "最弱板塊：AI / 晶片股及航太板塊（如ANT單日急挫、ITA下跌）受個別事件與宏觀情緒拖累集體回吐",
-      "其他值得留意輪動：能源板塊（XLE）在油價帶動下相對抗跌，防守資金流向明顯"
+      "最強板塊與原因：能源與大宗商品（如XLE受惠油價及關稅推動，表現相對企穩）",
+      "最弱板塊與原因：AI / 晶片板塊（受Anthropic私隱醜聞及高估值修正拖累，整體顯著回檔）",
+      "其他值得留意輪動：Crypto相關ETF（如IBIT逆市反彈，但整體波動極高）"
     ],
     "shortTermSetups": [
       {
         "symbol": "IBIT",
         "name": "iShares Bitcoin Trust",
         "category": "Crypto 相關",
-        "direction": "LONG",
-        "confidence": "中高",
+        "direction": "WATCH",
+        "confidence": "中",
         "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.60",
-        "stopLoss": "$25.70",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "近期加密貨幣ETF持續錄得淨流入，IBIT突破SMA20（$26.87）後展現韌性，短線動能偏強，有望上試$30.60目標。",
-        "invalidation": "若跌穿20天線 $26.87 且量比轉弱則多頭邏輯失效"
+        "topProfit": "$30.50",
+        "stopLoss": "$26.20",
+        "riskReward": "1 : 2.0",
+        "timeframe": "1-5 個交易日",
+        "thesis": "Bitcoin相關ETF獲資金流入支持，短期技術面在SMA20 ($26.87) 上方企穩並呈反彈動力。",
+        "invalidation": "若量比萎縮且跌穿 $26.20 支持位"
       },
       {
         "symbol": "XLE",
-        "name": "Energy Select Sector SPDR Fund",
+        "name": "Energy Select Sector SPDR",
         "category": "其他板塊",
         "direction": "LONG",
         "confidence": "中高",
         "entryZone": "$62.00 - $62.74",
-        "topProfit": "$66.00",
-        "stopLoss": "$60.30",
-        "riskReward": "1 : 1.9",
-        "timeframe": "3-10 個交易日",
-        "thesis": "中東地緣政治緊張推升原油期貨，能源板塊逆市展現相對強勢，企穩於SMA20（$60.86）之上，迎合資金避險輪動需求。",
-        "invalidation": "若回吐並跌破SMA20支撐位 $60.86"
+        "topProfit": "$65.50",
+        "stopLoss": "$60.80",
+        "riskReward": "1 : 2.1",
+        "timeframe": "3-7 個交易日",
+        "thesis": "地緣政治危機與中東局勢推動能源股造好，XLE企穩於SMA20之上，動能轉強。",
+        "invalidation": "若中東局勢急速緩和或跌穿SMA20 ($60.86)"
       },
       {
-        "symbol": "GLD",
-        "name": "SPDR Gold Shares",
-        "category": "大市 ETF",
+        "symbol": "ITA",
+        "name": "iShares U.S. Aerospace & Defense ETF",
+        "category": "航太 / 衛星",
         "direction": "LONG",
-        "confidence": "中",
-        "entryZone": "$324.00 - $326.88",
-        "topProfit": "$336.00",
-        "stopLoss": "$318.50",
-        "riskReward": "1 : 1.7",
-        "timeframe": "5-10 個交易日",
-        "thesis": "地緣政治危機加劇與利率前景不明朗推高避險需求，黃金ETF（GLD）單日漲1.44%，短線可順勢吸納作防守配置。",
-        "invalidation": "若失守 $318.50 關鍵支撐區"
+        "confidence": "中高",
+        "entryZone": "$72.50 - $73.43",
+        "topProfit": "$76.50",
+        "stopLoss": "$71.20",
+        "riskReward": "1 : 2.2",
+        "timeframe": "3-10 個交易日",
+        "thesis": "受地緣政治與國防需求刺激，國防航太板塊具備避險防守買盤支撐，於SMA20附近具Support。",
+        "invalidation": "若跌穿 $71.20 關鍵防守線"
       },
       {
-        "symbol": "ANT",
-        "name": "Anthropic",
-        "category": "AI / 晶片",
-        "direction": "WATCH",
+        "symbol": "NVDA",
+        "name": "NVIDIA",
+        "category": "Mag 7",
+        "direction": "HEDGE",
         "confidence": "中",
-        "entryZone": "$135.50 - $144.70",
-        "topProfit": "$158.00",
-        "stopLoss": "$128.00",
-        "riskReward": "1 : 1.8",
-        "timeframe": "5-15 個交易日",
-        "thesis": "ANT因私隱漏洞與消息面衝擊單日大跌5.65%，跌至SMA20（$135.56）附近。雖然短期利淡消息消化中，但需觀察能否在$135建立Support築底。",
-        "invalidation": "若跌穿 $135 並且量比放大顯示拋壓未完"
+        "entryZone": "$133.00 - $134.85",
+        "topProfit": "$125.00",
+        "stopLoss": "$138.50",
+        "riskReward": "1 : 2.1",
+        "timeframe": "1-5 個交易日",
+        "thesis": "大市氣氛疲弱加上晶片板塊受壓，NVDA跌近SMA20，短線若失守恐引發進一步沽壓。",
+        "invalidation": "若重上 $138.50 且大市回穩"
       }
     ],
-    "riskWatch": "需密切留意中東地緣政治局勢（伊朗戰事）的進一步發展對油價及全球供應鏈的衝擊；同時聯儲局鷹派紀要後，債息及VIX波動（現報17.69）可能繼續加劇股市回調壓力。",
+    "riskWatch": "需密切監察中東局勢發展、美債收益率走勢及市場對Fed加息預期的最新變化，VIX短線抽升反映市場避險情緒升溫，慎防黑天鵝事件。",
     "engine": "gemini",
     "model": "gemini-3.5-flash-lite"
   }
