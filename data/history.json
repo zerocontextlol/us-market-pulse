@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-02T09:35:06Z",
+    "updatedAtHkt": "2027-01-02 17:35 HKT",
+    "mode": "hourly",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.85% / QQQ -1.06% / VIX 17.69",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.85%，納指 ETF（QQQ）變動 -1.06%，恐慌指數 VIX 報 17.69。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "ANT",
+    "engine": "rule-based"
+  },
+  {
     "updatedAtUtc": "2027-01-02T08:40:47Z",
     "updatedAtHkt": "2027-01-02 16:40 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.75,
     "topSetup": "LMT",
     "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T21:14:42Z",
-    "updatedAtHkt": "2026-12-31 05:14 HKT",
-    "mode": "check",
-    "sentiment": "bearish",
-    "sentimentLabel": "偏淡避險",
-    "headline": "大市 偏淡避險：SPY -0.89% / QQQ -0.75% / VIX 16.86",
-    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.89%，納指 ETF（QQQ）變動 -0.75%，恐慌指數 VIX 報 16.86。 目前偵測到 8 項顯著異動，建議控制倉位並嚴守止蝕。",
-    "spyChangePct": -0.89,
-    "qqqChangePct": -0.75,
-    "topSetup": "MARA",
-    "engine": "rule-based"
   }
 ]

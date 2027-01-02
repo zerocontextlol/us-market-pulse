@@ -1,11 +1,11 @@
 {
-  "updatedAtUtc": "2027-01-02T08:40:47Z",
-  "updatedAtHkt": "2027-01-02 16:40 HKT",
+  "updatedAtUtc": "2027-01-02T09:35:06Z",
+  "updatedAtHkt": "2027-01-02 17:35 HKT",
   "mode": "hourly",
   "marketSession": {
     "status": "closed",
     "label": "休市（週末）",
-    "etTime": "2027-01-02 03:40 EST"
+    "etTime": "2027-01-02 04:35 EST"
   },
   "isSeedData": false,
   "dashboardUrl": "https://zerocontextlol.github.io/us-market-pulse/",
@@ -1085,15 +1085,6 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-      "source": "The Washington Post",
-      "published": "Fri, 01 Jan 2027 03:24:49 GMT",
-      "sentiment": "bearish",
-      "urgent": true
-    },
-    {
-      "category": "政治 & 外交",
       "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
       "source": "Mining.com",
@@ -1166,15 +1157,6 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "IBIT ETF Price Forecast — IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow - TradingNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDNlc2VjNm9nMDVQelpDUS1WdHFfR3NUVkxMSWxlMmVJczZ4RG1STEljZ0w2NTBSSV9iN1k2M0hwNHZuSFN3SXhNTFVEc09oeXBnMzI1SnBobG5LSUVMVjVwQjJOYmFLcWZsMlg0ckUwazZwNHJlcjBZWl84S192NXhhekZud2RTVXFVMTlvMUIxNThYcG9ldW02WDFDcjUxZTJzb0tvRXNSMGxYcHZ3ak42RmhJNmI3WWpN?oc=5",
-      "source": "TradingNEWS",
-      "published": "Fri, 01 Jan 2027 21:23:59 GMT",
-      "sentiment": "neutral",
-      "urgent": false
-    },
-    {
-      "category": "Crypto 相關",
       "title": "Why Coinbase Through ETFs Looks Different After The Court Block - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm5sd0YtNzNla1RfNnIwWW9FanNqWU0xdmRUNzRCVmJ5RjYxQjZtNUtOdGtBTDBMWi0yOWw4Rkp2dlhNNlc1S184Y2ROUk5hRHg3dUpWdVd3SlZjLXRPdXp3V2lYNnZUQ2ZHdUVFUmJjdkppYjZrZUliWXQ5NVVBNmZuamtnSHZ0SnY5a0hiNlZHVkJJcXpZRS11T0VXU0E?oc=5",
       "source": "Yahoo Finance",
@@ -1184,10 +1166,19 @@
     },
     {
       "category": "Crypto 相關",
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds - CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
-      "source": "CoinDesk",
-      "published": "Wed, 30 Dec 2026 15:11:40 GMT",
+      "title": "IBIT ETF Price Forecast — IBIT ($27.86) $30.60 Upside Target on $490M Five-Day Bitcoin ETF Inflow - TradingNEWS",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDNlc2VjNm9nMDVQelpDUS1WdHFfR3NUVkxMSWxlMmVJczZ4RG1STEljZ0w2NTBSSV9iN1k2M0hwNHZuSFN3SXhNTFVEc09oeXBnMzI1SnBobG5LSUVMVjVwQjJOYmFLcWZsMlg0ckUwazZwNHJlcjBZWl84S192NXhhekZud2RTVXFVMTlvMUIxNThYcG9ldW02WDFDcjUxZTJzb0tvRXNSMGxYcHZ3ak42RmhJNmI3WWpN?oc=5",
+      "source": "TradingNEWS",
+      "published": "Fri, 01 Jan 2027 21:23:59 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "Crypto 相關",
+      "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHVMczVNZXdjN0UyUnpydlJURm1nU1dnTzZUdmtJYVVuQ0NPZUtjTnlEWE5wME10bEhxczRvNWVsTS1YNXM0eEJZVWh4TDhLejJXNjRQNkM4b1pMY0FlU0NTVDZkRmI1M2FqRnZ5V3NSWTZHNjdVcDhjUjcyYjlLY1FHUEtTZ1FJZ095RmdlTEtmamR2VjRqWXBabkFEWlVueW1SaVZScGVyYXNxQ3BUMlV2N18yUU5vVGJRX0thdzV4SURWYWxjU1RRZTNWeEpQQUg5X3pWTEp0S1ROb0txeEZYUWdIN19WNmhiMVcxUGUxdmc?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 31 Dec 2026 09:13:12 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1220,6 +1211,15 @@
     },
     {
       "category": "政治 & 外交",
+      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "sentiment": "neutral",
+      "urgent": false
+    },
+    {
+      "category": "政治 & 外交",
       "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
       "source": "WSJ",
@@ -1229,10 +1229,10 @@
     },
     {
       "category": "政治 & 外交",
-      "title": "In 2026, geopolitics took a front seat for investors - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 31 Dec 2026 19:31:55 GMT",
+      "title": "U.S., Israel Launch Iran Attacks; How Will Futures Open? - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
+      "source": "Investor's Business Daily",
+      "published": "Sat, 02 Jan 2027 03:59:00 GMT",
       "sentiment": "neutral",
       "urgent": false
     },
@@ -1332,80 +1332,93 @@
     }
   ],
   "analysis": {
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "中東地緣政治緊張升溫疊加通脹憂慮，美股開局震盪受壓",
-    "summary": "步入2027年開局，市場同時面對地緣政治風險（中東局勢再起風雲）與通脹重燃壓力。交易員預期Fed今年6月前或加息三次，引發債市急挫、TLT創低。大市ETF普遍回吐，SPY與QQQ跌逾1%，VIX急彈逾5%至17.69，資金轉向防守或避險資產，短線操作宜保持高度審慎。",
+    "engine": "rule-based",
+    "model": "quantitative-fallback",
+    "sentiment": "bearish",
+    "sentimentLabel": "偏淡避險",
+    "headline": "大市 偏淡避險：SPY -0.85% / QQQ -1.06% / VIX 17.69",
+    "summary": "美股整體表現偏淡避險，標普 ETF（SPY）變動 -0.85%，納指 ETF（QQQ）變動 -1.06%，恐慌指數 VIX 報 17.69。 目前偵測到 4 項顯著異動，建議控制倉位並嚴守止蝕。",
     "keyDrivers": [
-      "通脹風險升溫，市場預期Fed有進一步加息壓力",
-      "中東局勢緊張（伊朗戰爭憂慮）引發油價及避險情緒升溫",
-      "美債收益率抽升，利率敏感資產與科網股遭遇回吐壓力"
+      "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
+      "The Iran War Reignites. Markets Face a Rocky Start to 2027. - Barron's"
     ],
     "sectorHighlights": [
-      "最強板塊與原因：能源與大宗商品（如XLE受惠油價及關稅推動，表現相對企穩）",
-      "最弱板塊與原因：AI / 晶片板塊（受Anthropic私隱醜聞及高估值修正拖累，整體顯著回檔）",
-      "其他值得留意輪動：Crypto相關ETF（如IBIT逆市反彈，但整體波動極高）"
+      "最強板塊：Crypto 相關（平均 +1.44%）",
+      "最弱板塊：AI / 晶片（平均 -2.21%）"
     ],
     "shortTermSetups": [
       {
-        "symbol": "IBIT",
-        "name": "iShares Bitcoin Trust",
-        "category": "Crypto 相關",
+        "symbol": "ANT",
+        "name": "Anthropic",
+        "category": "AI / 晶片",
         "direction": "WATCH",
-        "confidence": "中",
-        "entryZone": "$27.20 - $27.86",
-        "topProfit": "$30.50",
-        "stopLoss": "$26.20",
-        "riskReward": "1 : 2.0",
+        "confidence": "中低",
+        "entryZone": "$135.48 - $141.24",
+        "topProfit": "$161.98",
+        "stopLoss": "$125.11",
+        "riskReward": "1 : 1.3",
         "timeframe": "1-5 個交易日",
-        "thesis": "Bitcoin相關ETF獲資金流入支持，短期技術面在SMA20 ($26.87) 上方企穩並呈反彈動力。",
-        "invalidation": "若量比萎縮且跌穿 $26.20 支持位"
+        "thesis": "短線仍受制 20 日均線（$135.56），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $125.11 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "XLE",
-        "name": "Energy Select Sector SPDR",
-        "category": "其他板塊",
+        "symbol": "TLT",
+        "name": "iShares 20+ Year Treasury Bond",
+        "category": "大市 ETF",
         "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$62.00 - $62.74",
-        "topProfit": "$65.50",
-        "stopLoss": "$60.80",
-        "riskReward": "1 : 2.1",
-        "timeframe": "3-7 個交易日",
-        "thesis": "地緣政治危機與中東局勢推動能源股造好，XLE企穩於SMA20之上，動能轉強。",
-        "invalidation": "若中東局勢急速緩和或跌穿SMA20 ($60.86)"
+        "confidence": "中",
+        "entryZone": "$77.01 - $78.18",
+        "topProfit": "$79.04",
+        "stopLoss": "$77.16",
+        "riskReward": "1 : 0.8",
+        "timeframe": "1-5 個交易日",
+        "thesis": "RSI 17.0 處於偏低反彈區，留意守穩短期支撐後短炒反彈。",
+        "invalidation": "有效跌穿 $77.16 或放量跌破關鍵支撐"
       },
       {
-        "symbol": "ITA",
-        "name": "iShares U.S. Aerospace & Defense ETF",
+        "symbol": "CRWV",
+        "name": "CoreWeave",
+        "category": "AI / 晶片",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$48.03 - $50.24",
+        "topProfit": "$58.20",
+        "stopLoss": "$44.05",
+        "riskReward": "1 : 1.3",
+        "timeframe": "1-5 個交易日",
+        "thesis": "短線仍受制 20 日均線（$49.95），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $44.05 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "MSTR",
+        "name": "Strategy (MicroStrategy)",
+        "category": "Crypto 相關",
+        "direction": "LONG",
+        "confidence": "中低",
+        "entryZone": "$62.32 - $64.10",
+        "topProfit": "$72.36",
+        "stopLoss": "$58.40",
+        "riskReward": "1 : 1.4",
+        "timeframe": "1-5 個交易日",
+        "thesis": "股價站穩 20 日均線（$62.32）上方，量比 1.11x，順勢留意回踩承接。",
+        "invalidation": "有效跌穿 $58.40 或放量跌破關鍵支撐"
+      },
+      {
+        "symbol": "RKLB",
+        "name": "Rocket Lab",
         "category": "航太 / 衛星",
-        "direction": "LONG",
-        "confidence": "中高",
-        "entryZone": "$72.50 - $73.43",
-        "topProfit": "$76.50",
-        "stopLoss": "$71.20",
-        "riskReward": "1 : 2.2",
-        "timeframe": "3-10 個交易日",
-        "thesis": "受地緣政治與國防需求刺激，國防航太板塊具備避險防守買盤支撐，於SMA20附近具Support。",
-        "invalidation": "若跌穿 $71.20 關鍵防守線"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA",
-        "category": "Mag 7",
-        "direction": "HEDGE",
-        "confidence": "中",
-        "entryZone": "$133.00 - $134.85",
-        "topProfit": "$125.00",
-        "stopLoss": "$138.50",
-        "riskReward": "1 : 2.1",
+        "direction": "WATCH",
+        "confidence": "中低",
+        "entryZone": "$48.97 - $50.83",
+        "topProfit": "$57.53",
+        "stopLoss": "$45.62",
+        "riskReward": "1 : 1.3",
         "timeframe": "1-5 個交易日",
-        "thesis": "大市氣氛疲弱加上晶片板塊受壓，NVDA跌近SMA20，短線若失守恐引發進一步沽壓。",
-        "invalidation": "若重上 $138.50 且大市回穩"
+        "thesis": "短線仍受制 20 日均線（$56.36），暫列觀察，待企穩或回落至支撐區再部署。",
+        "invalidation": "有效跌穿 $45.62 或放量跌破關鍵支撐"
       }
     ],
-    "riskWatch": "需密切監察中東局勢發展、美債收益率走勢及市場對Fed加息預期的最新變化，VIX短線抽升反映市場避險情緒升溫，慎防黑天鵝事件。",
-    "engine": "gemini",
-    "model": "gemini-3.5-flash-lite"
+    "riskWatch": "（目前未偵測或未設定 GEMINI_API_KEY，已自動使用量化規則版分析。設定 Key 後將自動升級為 Gemini AI 深度解讀。）"
   }
 }
