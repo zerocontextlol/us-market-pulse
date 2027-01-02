@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-02T01:53:08Z",
+    "updatedAtHkt": "2027-01-02 09:53 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "震盪觀望 / 謹慎偏淡",
+    "headline": "地緣政局摩擦升溫夾雜Fed加息預期，美股休市前夕高位震盪回落",
+    "summary": "踏入2027年開局，宏觀環境受伊朗戰雲及新一輪關稅衝擊，避險情緒推動VIX反彈至17.69，美股大市及主要科技股錄得普遍調整。聯儲局（Fed）官員暗示今年或有「jumbo hikes」以壓抑通脹，債市TLT繼續受壓，長息上揚。資金在板塊間加速輪動，防守性資產與加密貨幣相關ETF（如IBIT）展現抗跌及逆市反彈力，整體短線操作需密切留意外交動態與利率走向。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-02T00:51:01Z",
     "updatedAtHkt": "2027-01-02 08:51 HKT",
     "mode": "hourly",
@@ -765,18 +778,5 @@
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
     "engine": "rule-based"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T13:28:26Z",
-    "updatedAtHkt": "2026-12-30 21:28 HKT",
-    "mode": "daily",
-    "sentiment": "cautious",
-    "sentimentLabel": "震盪觀望",
-    "headline": "地緣政治緊張與通脹憂慮升溫，美股盤前偏軟觀望",
-    "summary": "美國對古巴進行軍事打擊引發地緣政治擔憂，疊加市場對2027年聯儲局（Fed）利率及通脹路徑的猜測，美股大市盤前偏軟。SPY及QQQ期貨受壓，科技股如NVDA、GOOGL回調，AI概念股分化，而防守性板塊與能源股（XLE）相對抗跌。資金在假期交投清淡下呈觀望態勢，VIX維持在15.56水平，整體短線策略宜嚴控倉位。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "MRNA",
-    "engine": "gemini"
   }
 ]
