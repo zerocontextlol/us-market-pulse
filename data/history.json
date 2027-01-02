@@ -1,5 +1,18 @@
 [
   {
+    "updatedAtUtc": "2027-01-02T00:51:01Z",
+    "updatedAtHkt": "2027-01-02 08:51 HKT",
+    "mode": "hourly",
+    "sentiment": "cautious",
+    "sentimentLabel": "謹慎偏淡",
+    "headline": "Fed釋出2027年加息預期疊加私隱醜聞，美股盤後承壓震盪",
+    "summary": "聯儲局官員暗示2027年將進行「漸進式」甚至更大幅度的加息（jumbo hikes），打壓市場風險偏好，債市TLT重挫且VIX抽升逾5%。標普500期指與大市ETF如SPY、QQQ全面回落。板塊方面，AI晶片股ANT因Claude私隱醜聞重挫5.65%，而Crypto相關標的如IBIT逆勢反彈。整體市場處於短線震盪與高息壓力的交織期，資金正尋求防守避險。",
+    "spyChangePct": -0.85,
+    "qqqChangePct": -1.06,
+    "topSetup": "IBIT",
+    "engine": "gemini"
+  },
+  {
     "updatedAtUtc": "2027-01-01T23:30:39Z",
     "updatedAtHkt": "2027-01-02 07:30 HKT",
     "mode": "hourly",
@@ -764,19 +777,6 @@
     "spyChangePct": -0.31,
     "qqqChangePct": -0.58,
     "topSetup": "MRNA",
-    "engine": "gemini"
-  },
-  {
-    "updatedAtUtc": "2026-12-30T12:49:45Z",
-    "updatedAtHkt": "2026-12-30 20:49 HKT",
-    "mode": "hourly",
-    "sentiment": "cautious",
-    "sentimentLabel": "謹慎偏淡",
-    "headline": "地緣政治升溫夾擊FOMC息率陰霾，大市盤前震盪偏軟",
-    "summary": "今日美股盤前承壓，主要受美國對古巴軍事行動引發的地緣政治緊張局勢，以及中國相關限制措施影響，市場情緒轉趨審慎。宏觀層面上，投資者正密切關注即將公佈的FOMC會議紀要，以尋找關於1月可能加息的線索，加上通脹憂慮再起，壓抑了風險胃納。大市ETF如SPY與QQQ在盤前溫和回吐，資金在板塊間輪動，能源股（XLE）受惠油價表現相對硬淨，而晶片與Crypto相關資產則出現較明顯調整。",
-    "spyChangePct": -0.31,
-    "qqqChangePct": -0.58,
-    "topSetup": "XLE",
     "engine": "gemini"
   }
 ]
